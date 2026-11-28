@@ -25,7 +25,7 @@ use_repo(python, "python_3_11_x86_64-unknown-linux-gnu")
 
 #: THE ENVIRONMENT (fsla-devtools' environment extension): the pinned uv; `results_env`, the standard library and
 #: fsla_devtools (the store's check and the declaration check import nothing else); the tracked tree
-environment = use_extension("@fsla_devtools//bazel:environment.bzl", "environment")
+environment = use_extension("@fsla_devtools//bazel:extensions.bzl", "environment")
 environment.pinned(
     name = "uv",
     build = 'exports_files(["{binary}"], visibility = ["//visibility:public"])\n',

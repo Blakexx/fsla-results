@@ -3,7 +3,7 @@ environment (`results_env`) and tracked tree."""
 
 load("@results_env//:flags.bzl", "VENV")
 load("@results_tree//:tree.bzl", "TRACKED")
-load("@fsla_devtools//bazel:rules.bzl", _docrefs_test = "docrefs_test", _tool_run = "tool_run", _tree_part = "tree_part",
+load("@fsla_devtools//bazel:defs.bzl", _docrefs_test = "docrefs_test", _tool_run = "tool_run", _tree_part = "tree_part",
      _tree_test = "tree_test")
 
 def tree_test(**kwargs):
