@@ -11,7 +11,7 @@ bazel_dep(name = "bazel_skylib", version = "1.9.2")
 bazel_dep(name = "fsla_devtools", version = "0.1.0")
 git_override(
     module_name = "fsla_devtools",
-    commit = "6781f2a752a4a95ce7566fd2b05942e0c27ffcb1",
+    commit = "5709a37056cbd161234b923ad158b3e3e046bf95",
     remote = "https://github.com/Blakexx/fsla-devtools.git",
 )
 
@@ -23,8 +23,9 @@ python = use_extension("@rules_python//python/extensions:python.bzl", "python")
 python.toolchain(python_version = "3.11")
 use_repo(python, "python_3_11_x86_64-unknown-linux-gnu")
 
-#: THE ENVIRONMENT (fsla-devtools' environment extension): the pinned uv; `results_env`, the standard library and
-#: fsla_devtools (the store's check and the declaration check import nothing else); the tracked tree
+#: THE ENVIRONMENT (fsla-devtools' environment extension): the pinned uv, which compiles the lock; `results_env`, composed
+#: in the graph from the standard library and fsla_devtools (the store's check and the declaration check import nothing
+#: else; the lock holds no package, so no wheel hub); the tracked tree
 environment = use_extension("@fsla_devtools//bazel:extensions.bzl", "environment")
 environment.pinned(
     name = "uv",
@@ -35,8 +36,6 @@ environment.python(
     name = "results_env",
     interpreter = "@python_3_11_x86_64-unknown-linux-gnu//:python",
     lock = "//:requirements.lock",
-    uv = "@uv//:uv",
-    uv_pin = "@fsla_devtools//pins:uv_pin.json",
 )
 environment.tree(name = "results_tree")
 environment.docrefs(name = "docrefs")
