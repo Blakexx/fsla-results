@@ -1,0 +1,164 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: the profile of 'void step<1>(long long *, float *, int, unsigned int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void step<1>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<1>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: the profile of 'void step<2>(long long *, float *, int, unsigned int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void step<2>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<2>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: the profile of 'void step<3>(long long *, float *, int, unsigned int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void step<3>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<3>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: the profile of 'void step<4>(long long *, float *, int, unsigned int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void step<4>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<4>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: profile rule profiler_verdicts not run on 'void step<5>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<5>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: the profile of 'void step<6>(long long *, float *, int, unsigned int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void step<6>(long long *, float *, int, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void step<6>(long long *, float *, int, unsigned int)': the profile has no source page",
+  "note: the profile of 'void adds<7>(long long *, float *, int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void adds<7>(long long *, float *, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void adds<7>(long long *, float *, int)': the profile has no source page",
+  "note: the profile of 'void adds<8>(long long *, float *, int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void adds<8>(long long *, float *, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void adds<8>(long long *, float *, int)': the profile has no source page",
+  "note: the profile of 'void adds<9>(long long *, float *, int)' matches no place ('void step<5>(long long *, float *, int, unsigned int)')",
+  "note: profile rule profiler_verdicts not run on 'void adds<9>(long long *, float *, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void adds<9>(long long *, float *, int)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void step<5>(long long *, float *, int, unsigned int)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum": 8448,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 8666996,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_atom.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 16896,
+     "l1tex__m_xbar2l1tex_read_bytes_mem_lg_op_ld.sum": 0,
+     "lts__t_requests_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 541400,
+     "sass__inst_executed_per_opcode": 24150192,
+     "sm__cycles_elapsed.avg": 197636.86,
+     "sm__cycles_elapsed.sum": 26088066,
+     "sm__inst_executed_pipe_alu.sum": 3802128,
+     "sm__inst_executed_pipe_fma.sum": 12369456,
+     "sm__inst_executed_pipe_fmaheavy.sum": 8765856,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 2162160,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0,
+     "sm__inst_executed_pipe_xu.sum": 0,
+     "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed": 7.29,
+     "sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_elapsed": 11.87,
+     "sm__pipe_fmaheavy_cycles_active.avg.pct_of_peak_sustained_elapsed": 16.83,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_access.sum": 0,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_bypass.sum": 0,
+     "sm__sass_inst_executed_op_shared_atom.sum": 0,
+     "sm__sass_inst_executed_op_shared_st.sum": 8448,
+     "smsp__inst_executed.sum": 24150192,
+     "smsp__issue_active.avg.pct_of_peak_sustained_elapsed": 23.14,
+     "smsp__warp_issue_stalled_barrier_per_warp_active.pct": 42.63,
+     "smsp__warp_issue_stalled_branch_resolving_per_warp_active.pct": 0.04,
+     "smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct": 5.05,
+     "smsp__warp_issue_stalled_drain_per_warp_active.pct": 3.91,
+     "smsp__warp_issue_stalled_imc_miss_per_warp_active.pct": 0.04,
+     "smsp__warp_issue_stalled_lg_throttle_per_warp_active.pct": 3.95,
+     "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_membar_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_misc_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_no_instruction_per_warp_active.pct": 1.62,
+     "smsp__warp_issue_stalled_not_selected_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": 0.1,
+     "smsp__warp_issue_stalled_sleeping_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_wait_per_warp_active.pct": 13.64
+    },
+    "instances": {
+     "sass__inst_executed_per_opcode": {
+      "IMAD": 6590496,
+      "FFMA": 5765760,
+      "WARPGROUP": 4324848,
+      "F2FP": 2882880,
+      "HGMMA": 2162160,
+      "ISETP": 730224,
+      "BRA": 730224,
+      "UIADD3": 721248,
+      "SHF": 61248,
+      "LEA": 50688,
+      "LOP3": 41712,
+      "STG": 17952,
+      "VIADD": 13200,
+      "I2FP": 12672,
+      "CS2R": 9504,
+      "STS": 8448,
+      "IADD3": 8448,
+      "PRMT": 4224,
+      "LDC": 2640,
+      "UMOV": 1584,
+      "ULOP3": 1056,
+      "ULDC": 1056,
+      "S2UR": 1056,
+      "S2R": 1056,
+      "BSYNC": 1056,
+      "BSSY": 1056,
+      "USHF": 528,
+      "ULEA": 528,
+      "MOV": 528,
+      "MEMBAR": 528,
+      "FENCE": 528,
+      "EXIT": 528,
+      "BAR": 528
+     }
+    }
+   },
+   "rules": {}
+  },
+  {
+   "place": "void step<1>(long long *, float *, int, unsigned int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void step<2>(long long *, float *, int, unsigned int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void step<3>(long long *, float *, int, unsigned int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void step<4>(long long *, float *, int, unsigned int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void step<6>(long long *, float *, int, unsigned int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void adds<7>(long long *, float *, int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void adds<8>(long long *, float *, int)",
+   "kernel": false,
+   "rules": {}
+  },
+  {
+   "place": "void adds<9>(long long *, float *, int)",
+   "kernel": false,
+   "rules": {}
+  }
+ ]
+}

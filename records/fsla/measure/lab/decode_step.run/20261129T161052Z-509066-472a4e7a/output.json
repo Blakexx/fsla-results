@@ -1,0 +1,41 @@
+{
+ "experiment": "decode_step",
+ "question": "(no QUESTION in the header)",
+ "arch": "sm_90a",
+ "git": {
+  "sha": "181d5a7765de34c3c80c6ed827cefd10f5bb5fa4",
+  "dirty": false
+ },
+ "date": "2026-11-29T16:10:52+00:00",
+ "metrics": [
+  "dram__bytes_read.sum",
+  "dram__bytes_write.sum"
+ ],
+ "inputs": {},
+ "kernels": {
+  "void fill<64>(unsigned char *, long long)": {
+   "dram__bytes_read.sum": 590034816.0,
+   "dram__bytes_write.sum": 2617758208.0
+  },
+  "void timed<64, 2, 0>(fsla::DecodeParams, long long *, unsigned long long *)": {
+   "dram__bytes_read.sum": 71435008.0,
+   "dram__bytes_write.sum": 23808.0
+  },
+  "void fill<32>(unsigned char *, long long)": {
+   "dram__bytes_read.sum": 212860032.0,
+   "dram__bytes_write.sum": 639213824.0
+  },
+  "void timed<32, 2, 0>(fsla::DecodeParams, long long *, unsigned long long *)": {
+   "dram__bytes_read.sum": 56738560.0,
+   "dram__bytes_write.sum": 46848.0
+  },
+  "void timed<64, 2, 1>(fsla::DecodeParams, long long *, unsigned long long *)": {
+   "dram__bytes_read.sum": 71504128.0,
+   "dram__bytes_write.sum": 175360.0
+  },
+  "void timed<32, 2, 1>(fsla::DecodeParams, long long *, unsigned long long *)": {
+   "dram__bytes_read.sum": 56806400.0,
+   "dram__bytes_write.sum": 150272.0
+  }
+ }
+}

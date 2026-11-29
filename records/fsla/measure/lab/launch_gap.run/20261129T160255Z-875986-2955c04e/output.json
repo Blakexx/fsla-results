@@ -1,0 +1,3760 @@
+{
+ "experiment": "launch_gap",
+ "question": "what gap does the device leave between two dependent kernels -- a planning launch (one CTA searching, every other CTA writing its range's words) and a carry-shaped kernel that reads the plan -- launched one after the other on a stream, captured in a CUDA graph, and with programmatic dependent launch (the consumer launched early, its prologue overlapping the producer, `griddepcontrol.wait` holding its first read of the plan until the producer's grid has ended), eager and in a graph?",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 0 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 0 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 16 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 16 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 128 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 128 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 0 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 0 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 16 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 16 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, plain launch, the search 128 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, plain launch, the search 128 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  },
+  {
+   "lab": "check",
+   "variant": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps",
+   "ok": true,
+   "detail": "0 reads by a consumer thread of a plan word or a range word the producer had not written, or stamps a CTA left unwritten, over the chains"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "181d5a7765de34c3c80c6ed827cefd10f5bb5fa4",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T16:02:55+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1792.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2560.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2816.0,
+    2560.0,
+    2816.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2816.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1536.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    512.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61696.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61696.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    64877.714286,
+    64841.142857,
+    64841.142857,
+    64841.142857,
+    64877.714286,
+    64841.142857,
+    64804.571429
+   ],
+   "median": 64841.142857,
+   "min": 64804.571429,
+   "max": 64877.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    66.07375,
+    65.850875,
+    66.098625,
+    66.067875,
+    66.05325,
+    65.935125,
+    66.073
+   ],
+   "median": 66.067875,
+   "min": 65.850875,
+   "max": 66.098625,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 256.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1024.0
+   ],
+   "median": 1280.0,
+   "min": 1024.0,
+   "max": 1280.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1280.0
+   ],
+   "median": 1280.0,
+   "min": 1280.0,
+   "max": 1280.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    256.0,
+    512.0,
+    256.0,
+    256.0,
+    512.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61696.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61696.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63488.0,
+    63488.0,
+    63488.0,
+    63488.0,
+    63488.0,
+    63488.0,
+    63524.571429
+   ],
+   "median": 63488.0,
+   "min": 63488.0,
+   "max": 63524.571429,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.719625,
+    64.80075,
+    64.816875,
+    64.754,
+    64.660625,
+    64.819125,
+    64.814125
+   ],
+   "median": 64.80075,
+   "min": 64.660625,
+   "max": 64.819125,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    512.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63232.0,
+    63268.571429,
+    63232.0,
+    63232.0,
+    63268.571429,
+    63232.0,
+    63232.0
+   ],
+   "median": 63232.0,
+   "min": 63232.0,
+   "max": 63268.571429,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.18125,
+    64.13875,
+    64.115875,
+    64.123125,
+    64.163125,
+    64.087875,
+    64.10225
+   ],
+   "median": 64.123125,
+   "min": 64.087875,
+   "max": 64.18125,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    256.0,
+    256.0,
+    256.0,
+    512.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1536.0,
+    1280.0,
+    1280.0
+   ],
+   "median": 1280.0,
+   "min": 1280.0,
+   "max": 1536.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1280.0,
+    1280.0,
+    1280.0,
+    1536.0,
+    1280.0,
+    1280.0
+   ],
+   "median": 1280.0,
+   "min": 1280.0,
+   "max": 1536.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    512.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143
+   ],
+   "median": 63414.857143,
+   "min": 63414.857143,
+   "max": 63414.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.169375,
+    64.142,
+    64.1985,
+    64.141375,
+    64.149125,
+    64.14,
+    64.175
+   ],
+   "median": 64.149125,
+   "min": 64.14,
+   "max": 64.1985,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1536.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2560.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2560.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    1024.0,
+    1024.0,
+    768.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 768.0,
+   "max": 1024.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    65426.285714,
+    65462.857143,
+    65389.714286,
+    65426.285714,
+    65426.285714,
+    65389.714286,
+    65426.285714
+   ],
+   "median": 65426.285714,
+   "min": 65389.714286,
+   "max": 65462.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    66.51375,
+    66.5615,
+    66.4065,
+    66.66325,
+    66.52425,
+    66.54925,
+    66.5
+   ],
+   "median": 66.52425,
+   "min": 66.4065,
+   "max": 66.66325,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0
+   ],
+   "median": -512.0,
+   "min": -512.0,
+   "max": -512.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    512.0,
+    768.0,
+    512.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 1024.0,
+   "max": 1024.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61696.0,
+    61696.0,
+    61696.0,
+    61696.0,
+    61696.0,
+    61696.0
+   ],
+   "median": 61696.0,
+   "min": 61440.0,
+   "max": 61696.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63670.857143,
+    63670.857143,
+    63670.857143,
+    63670.857143,
+    63634.285714,
+    63634.285714,
+    63634.285714
+   ],
+   "median": 63670.857143,
+   "min": 63634.285714,
+   "max": 63670.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.848875,
+    64.957,
+    64.89325,
+    64.917,
+    64.853,
+    64.89725,
+    64.86625
+   ],
+   "median": 64.89325,
+   "min": 64.848875,
+   "max": 64.957,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    512.0,
+    768.0,
+    768.0,
+    768.0,
+    512.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1536.0,
+    1792.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 1024.0,
+   "max": 1024.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61696.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61696.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63744.0,
+    63744.0,
+    63707.428571,
+    63707.428571,
+    63744.0,
+    63744.0,
+    63744.0
+   ],
+   "median": 63744.0,
+   "min": 63707.428571,
+   "max": 63744.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.594125,
+    64.5955,
+    64.611875,
+    64.590125,
+    64.5735,
+    64.588125,
+    64.6215
+   ],
+   "median": 64.594125,
+   "min": 64.5735,
+   "max": 64.6215,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0
+   ],
+   "median": -256.0,
+   "min": -256.0,
+   "max": -256.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 1024.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    1024.0,
+    768.0,
+    768.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 768.0,
+   "max": 1024.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143,
+    63414.857143
+   ],
+   "median": 63414.857143,
+   "min": 63414.857143,
+   "max": 63414.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    64.17675,
+    64.145,
+    64.165875,
+    64.142,
+    64.169,
+    64.151625,
+    64.153375
+   ],
+   "median": 64.153375,
+   "min": 64.142,
+   "max": 64.17675,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2816.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2816.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2816.0,
+    2560.0,
+    2816.0,
+    2560.0,
+    2560.0,
+    2560.0,
+    2560.0
+   ],
+   "median": 2560.0,
+   "min": 2560.0,
+   "max": 2816.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0
+   ],
+   "median": 6400.0,
+   "min": 6400.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    70875.428571,
+    70838.857143,
+    70838.857143,
+    70875.428571,
+    70875.428571,
+    70838.857143,
+    70875.428571
+   ],
+   "median": 70875.428571,
+   "min": 70838.857143,
+   "max": 70875.428571,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    71.91225,
+    71.86625,
+    71.905,
+    71.839125,
+    71.92975,
+    71.953125,
+    71.970875
+   ],
+   "median": 71.91225,
+   "min": 71.839125,
+   "max": 71.970875,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -5888.0,
+    -5888.0,
+    -5888.0,
+    -5888.0,
+    -5888.0,
+    -5888.0,
+    -5888.0
+   ],
+   "median": -5888.0,
+   "min": -5888.0,
+   "max": -5888.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0
+   ],
+   "median": 6400.0,
+   "min": 6400.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    67072.0,
+    67072.0,
+    67072.0,
+    67072.0,
+    67072.0,
+    67072.0,
+    67072.0
+   ],
+   "median": 67072.0,
+   "min": 67072.0,
+   "max": 67072.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69010.285714,
+    69046.857143,
+    69046.857143,
+    69010.285714,
+    68973.714286,
+    69010.285714,
+    69010.285714
+   ],
+   "median": 69010.285714,
+   "min": 68973.714286,
+   "max": 69046.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    69.994,
+    69.993125,
+    70.012375,
+    69.997125,
+    69.986625,
+    69.9605,
+    70.0
+   ],
+   "median": 69.994,
+   "min": 69.9605,
+   "max": 70.012375,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    512.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1536.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0
+   ],
+   "median": 6400.0,
+   "min": 6400.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0,
+    61440.0
+   ],
+   "median": 61440.0,
+   "min": 61440.0,
+   "max": 61440.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69120.0,
+    69120.0,
+    69120.0,
+    69120.0,
+    69120.0,
+    69120.0,
+    69120.0
+   ],
+   "median": 69120.0,
+   "min": 69120.0,
+   "max": 69120.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    69.98425,
+    69.975,
+    69.979625,
+    69.99375,
+    69.980375,
+    69.954125,
+    69.959375
+   ],
+   "median": 69.979625,
+   "min": 69.954125,
+   "max": 69.99375,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0
+   ],
+   "median": -5632.0,
+   "min": -5632.0,
+   "max": -5632.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    256.0,
+    256.0,
+    512.0
+   ],
+   "median": 512.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0
+   ],
+   "median": 512.0,
+   "min": 512.0,
+   "max": 512.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0
+   ],
+   "median": 6400.0,
+   "min": 6400.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    66560.0,
+    66304.0,
+    66560.0,
+    66560.0,
+    66560.0,
+    66304.0,
+    66560.0
+   ],
+   "median": 66560.0,
+   "min": 66304.0,
+   "max": 66560.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    68461.714286,
+    68498.285714,
+    68461.714286,
+    68461.714286,
+    68461.714286,
+    68461.714286,
+    68461.714286
+   ],
+   "median": 68461.714286,
+   "min": 68461.714286,
+   "max": 68498.285714,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 64 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    69.210875,
+    69.209625,
+    69.201875,
+    69.210375,
+    69.192,
+    69.2045,
+    69.196625
+   ],
+   "median": 69.2045,
+   "min": 69.192,
+   "max": 69.210875,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1792.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    8960.0
+   ],
+   "median": 9216.0,
+   "min": 8960.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0
+   ],
+   "median": 9216.0,
+   "min": 9216.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    512.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    71387.428571,
+    71387.428571,
+    71424.0,
+    71387.428571,
+    71387.428571,
+    71387.428571,
+    71387.428571
+   ],
+   "median": 71387.428571,
+   "min": 71387.428571,
+   "max": 71424.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 0 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    72.604625,
+    72.465125,
+    72.543375,
+    72.465375,
+    72.5345,
+    72.5225,
+    72.528875
+   ],
+   "median": 72.528875,
+   "min": 72.465125,
+   "max": 72.604625,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    0.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 0.0,
+   "max": 256.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7936.0,
+    7680.0,
+    7680.0,
+    7680.0,
+    7680.0,
+    7680.0,
+    7680.0
+   ],
+   "median": 7680.0,
+   "min": 7680.0,
+   "max": 7936.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7936.0,
+    7936.0,
+    7680.0,
+    7680.0,
+    7936.0,
+    7680.0,
+    7936.0
+   ],
+   "median": 7936.0,
+   "min": 7680.0,
+   "max": 7936.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    512.0,
+    512.0,
+    256.0,
+    512.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69997.714286,
+    70034.285714,
+    70034.285714,
+    70034.285714,
+    69997.714286,
+    70034.285714,
+    70034.285714
+   ],
+   "median": 70034.285714,
+   "min": 69997.714286,
+   "max": 70034.285714,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 0 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    71.316625,
+    71.252875,
+    71.290125,
+    71.3155,
+    71.286125,
+    71.210375,
+    71.300375
+   ],
+   "median": 71.290125,
+   "min": 71.210375,
+   "max": 71.316625,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8448.0,
+    8192.0,
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0
+   ],
+   "median": 8448.0,
+   "min": 8192.0,
+   "max": 8448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0,
+    8448.0
+   ],
+   "median": 8448.0,
+   "min": 8448.0,
+   "max": 8448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    512.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69814.857143,
+    69814.857143,
+    69814.857143,
+    69814.857143,
+    69778.285714,
+    69778.285714,
+    69814.857143
+   ],
+   "median": 69814.857143,
+   "min": 69778.285714,
+   "max": 69814.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 0 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    70.669,
+    70.662875,
+    70.66675,
+    70.68025,
+    70.669375,
+    70.655875,
+    70.66325
+   ],
+   "median": 70.66675,
+   "min": 70.655875,
+   "max": 70.68025,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    256.0,
+    256.0,
+    512.0,
+    512.0,
+    256.0,
+    256.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0
+   ],
+   "median": 7936.0,
+   "min": 7936.0,
+   "max": 7936.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0,
+    7936.0
+   ],
+   "median": 7936.0,
+   "min": 7936.0,
+   "max": 7936.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    256.0,
+    256.0,
+    256.0,
+    256.0,
+    512.0,
+    256.0
+   ],
+   "median": 256.0,
+   "min": 256.0,
+   "max": 512.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69997.714286,
+    69961.142857,
+    69961.142857,
+    69961.142857,
+    69961.142857,
+    69997.714286,
+    69961.142857
+   ],
+   "median": 69961.142857,
+   "min": 69961.142857,
+   "max": 69997.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 0 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    70.738,
+    70.732875,
+    70.736125,
+    70.743375,
+    70.71275,
+    70.71575,
+    70.73375
+   ],
+   "median": 70.73375,
+   "min": 70.71275,
+   "max": 70.743375,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1536.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    8960.0,
+    9216.0
+   ],
+   "median": 9216.0,
+   "min": 8960.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0
+   ],
+   "median": 9216.0,
+   "min": 9216.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 1024.0,
+   "max": 1024.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    67840.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 67840.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    71972.571429,
+    71972.571429,
+    71972.571429,
+    72009.142857,
+    71972.571429,
+    71972.571429,
+    72009.142857
+   ],
+   "median": 71972.571429,
+   "min": 71972.571429,
+   "max": 72009.142857,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 16 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    72.9765,
+    73.10275,
+    73.05175,
+    72.990875,
+    72.969625,
+    73.08925,
+    73.114375
+   ],
+   "median": 73.05175,
+   "min": 72.969625,
+   "max": 73.114375,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0,
+    -512.0
+   ],
+   "median": -512.0,
+   "min": -512.0,
+   "max": -512.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7168.0,
+    6912.0,
+    6912.0,
+    6912.0,
+    6912.0,
+    6912.0,
+    6912.0
+   ],
+   "median": 6912.0,
+   "min": 6912.0,
+   "max": 7168.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7168.0,
+    7168.0,
+    7168.0,
+    7168.0,
+    7168.0,
+    7168.0,
+    6912.0
+   ],
+   "median": 7168.0,
+   "min": 6912.0,
+   "max": 7168.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1536.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1280.0
+   ],
+   "median": 1024.0,
+   "min": 1024.0,
+   "max": 1280.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    67840.0
+   ],
+   "median": 68096.0,
+   "min": 67840.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69961.142857,
+    69997.714286,
+    69997.714286
+   ],
+   "median": 69997.714286,
+   "min": 69961.142857,
+   "max": 69997.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 16 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    71.182625,
+    71.2,
+    71.299,
+    71.25975,
+    71.14575,
+    71.22675,
+    71.237375
+   ],
+   "median": 71.22675,
+   "min": 71.14575,
+   "max": 71.299,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    768.0,
+    768.0,
+    768.0,
+    512.0,
+    512.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0
+   ],
+   "median": 8192.0,
+   "min": 8192.0,
+   "max": 8192.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8192.0,
+    8448.0
+   ],
+   "median": 8192.0,
+   "min": 8192.0,
+   "max": 8448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    768.0
+   ],
+   "median": 1024.0,
+   "min": 768.0,
+   "max": 1024.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    67840.0,
+    67840.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 67840.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    70290.285714,
+    70326.857143,
+    70326.857143,
+    70326.857143,
+    70290.285714,
+    70290.285714,
+    70290.285714
+   ],
+   "median": 70290.285714,
+   "min": 70290.285714,
+   "max": 70326.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 16 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    71.164875,
+    71.159375,
+    71.163,
+    71.174,
+    71.149625,
+    71.161,
+    71.161125
+   ],
+   "median": 71.161125,
+   "min": 71.149625,
+   "max": 71.174,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0,
+    -256.0
+   ],
+   "median": -256.0,
+   "min": -256.0,
+   "max": -256.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0
+   ],
+   "median": 7424.0,
+   "min": 7424.0,
+   "max": 7424.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0,
+    7424.0
+   ],
+   "median": 7424.0,
+   "min": 7424.0,
+   "max": 7424.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0,
+    1024.0
+   ],
+   "median": 1024.0,
+   "min": 1024.0,
+   "max": 1024.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69997.714286
+   ],
+   "median": 69997.714286,
+   "min": 69997.714286,
+   "max": 69997.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 16 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    70.7605,
+    70.747,
+    70.7915,
+    70.729,
+    70.737125,
+    70.740875,
+    70.753875
+   ],
+   "median": 70.747,
+   "min": 70.729,
+   "max": 70.7915,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1536.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0
+   ],
+   "median": 9216.0,
+   "min": 9216.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0,
+    9216.0
+   ],
+   "median": 9216.0,
+   "min": 9216.0,
+   "max": 9216.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6144.0
+   ],
+   "median": 6400.0,
+   "min": 6144.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    77385.142857,
+    77348.571429,
+    77421.714286,
+    77385.142857,
+    77385.142857,
+    77348.571429,
+    77385.142857
+   ],
+   "median": 77385.142857,
+   "min": 77348.571429,
+   "max": 77421.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, plain launch, the search 128 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    78.472125,
+    78.340875,
+    78.4495,
+    78.3895,
+    78.43775,
+    78.409125,
+    78.541625
+   ],
+   "median": 78.43775,
+   "min": 78.340875,
+   "max": 78.541625,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -6144.0,
+    -6144.0,
+    -6144.0,
+    -6144.0,
+    -6144.0,
+    -6144.0,
+    -6144.0
+   ],
+   "median": -6144.0,
+   "min": -6144.0,
+   "max": -6144.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1536.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0,
+    1536.0
+   ],
+   "median": 1536.0,
+   "min": 1536.0,
+   "max": 1536.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1536.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1536.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1536.0,
+   "max": 1792.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6656.0,
+    6656.0,
+    6656.0,
+    6656.0,
+    6656.0,
+    6656.0,
+    6656.0
+   ],
+   "median": 6656.0,
+   "min": 6656.0,
+   "max": 6656.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    67840.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 67840.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    70034.285714,
+    69961.142857,
+    69997.714286,
+    69997.714286,
+    69961.142857,
+    69961.142857,
+    69997.714286
+   ],
+   "median": 69997.714286,
+   "min": 69961.142857,
+   "max": 70034.285714,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "eager, programmatic launch, the search 128 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    71.347875,
+    71.315375,
+    71.33375,
+    72.43575,
+    71.25225,
+    71.365875,
+    71.3385
+   ],
+   "median": 71.3385,
+   "min": 71.25225,
+   "max": 72.43575,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    512.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 512.0,
+   "max": 768.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8192.0,
+    8192.0,
+    8192.0,
+    8448.0,
+    8192.0,
+    8192.0,
+    8192.0
+   ],
+   "median": 8192.0,
+   "min": 8192.0,
+   "max": 8448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    8448.0,
+    8448.0,
+    8192.0,
+    8448.0,
+    8192.0,
+    8448.0,
+    8192.0
+   ],
+   "median": 8448.0,
+   "min": 8192.0,
+   "max": 8448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    1024.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 1024.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6144.0,
+    6400.0,
+    6400.0,
+    6144.0,
+    6144.0,
+    6144.0,
+    6144.0
+   ],
+   "median": 6144.0,
+   "min": 6144.0,
+   "max": 6400.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    75666.285714,
+    75702.857143,
+    75666.285714,
+    75666.285714,
+    75702.857143,
+    75702.857143,
+    75702.857143
+   ],
+   "median": 75702.857143,
+   "min": 75666.285714,
+   "max": 75702.857143,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, plain launch, the search 128 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    76.531375,
+    76.527125,
+    76.546125,
+    76.552625,
+    76.548625,
+    76.54425,
+    76.53675
+   ],
+   "median": 76.54425,
+   "min": 76.527125,
+   "max": 76.552625,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's first entry after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0,
+    -5632.0
+   ],
+   "median": -5632.0,
+   "min": -5632.0,
+   "max": -5632.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's first plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0,
+    1792.0
+   ],
+   "median": 1792.0,
+   "min": 1792.0,
+   "max": 1792.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's last plan read after the producer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    2048.0,
+    2048.0,
+    1792.0,
+    2048.0,
+    1792.0,
+    1792.0,
+    2048.0
+   ],
+   "median": 2048.0,
+   "min": 1792.0,
+   "max": 2048.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the next producer's first entry after the consumer's last exit",
+   "unit": "nanoseconds",
+   "samples": [
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0,
+    768.0
+   ],
+   "median": 768.0,
+   "min": 768.0,
+   "max": 768.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the producer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6400.0,
+    6656.0,
+    6400.0
+   ],
+   "median": 6400.0,
+   "min": 6400.0,
+   "max": 6656.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: the consumer's span",
+   "unit": "nanoseconds",
+   "samples": [
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0,
+    68096.0
+   ],
+   "median": 68096.0,
+   "min": 68096.0,
+   "max": 68096.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: a pair's device span",
+   "unit": "nanoseconds",
+   "samples": [
+    69997.714286,
+    69997.714286,
+    69961.142857,
+    69997.714286,
+    69997.714286,
+    69997.714286,
+    69961.142857
+   ],
+   "median": 69997.714286,
+   "min": 69961.142857,
+   "max": 69997.714286,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "a graph, programmatic launch, the search 128 rounds, the prologue 512 steps: a pair's wall time",
+   "unit": "microseconds",
+   "samples": [
+    70.7495,
+    70.770375,
+    70.729,
+    70.73725,
+    70.751875,
+    70.737875,
+    70.74975
+   ],
+   "median": 70.7495,
+   "min": 70.729,
+   "max": 70.770375,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "launch_gap::carry(const unsigned int *, const unsigned int *, unsigned long long *, int *, int *, unsigned int, unsigned int, int, int)": {
+   "regs": 22,
+   "ops": {
+    "NOP": 13,
+    "IMAD": 8,
+    "BRA": 6,
+    "ISETP.NE.AND": 5,
+    "LDC": 4,
+    "LDC.64": 4,
+    "CS2R": 3,
+    "S2R": 3,
+    "IMAD.MOV.U32": 3,
+    "IMAD.MOV": 3,
+    "LOP3.LUT": 3,
+    "STG.E.64": 3
+   }
+  },
+  "launch_gap::plan(unsigned int *, unsigned int *, unsigned long long *, unsigned int, int)": {
+   "regs": 18,
+   "ops": {
+    "NOP": 10,
+    "BRA": 6,
+    "IMAD": 5,
+    "ISETP.NE.AND": 4,
+    "IMAD.MOV.U32": 4,
+    "IADD3": 4,
+    "LOP3.LUT": 3,
+    "STG.E": 3,
+    "LDC.64": 3,
+    "LDC": 2,
+    "CS2R": 2,
+    "S2R": 2
+   }
+  }
+ },
+ "counters": {
+  "plan": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 51824,
+   "alu": 19016,
+   "fma": 18608,
+   "fmaheavy": 18608,
+   "xu": 0,
+   "wavefronts": 663,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 17033,
+   "elapsed": 5001.32,
+   "elapsed_sum": 660174,
+   "busy_issue": 2,
+   "busy_alu": 1.44,
+   "busy_fma": 0.73,
+   "busy_fmaheavy": 1.46,
+   "stalls": {
+    "long_scoreboard": 1.58,
+    "short_scoreboard": 12.45,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 1.41,
+    "wait": 17.67,
+    "not_selected": 0,
+    "lg_throttle": 0,
+    "dispatch_stall": 0.28,
+    "branch_resolving": 3.58,
+    "no_instruction": 32.19,
+    "membar": 0,
+    "drain": 1.35,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 17.33,
+    "misc": 0.08
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "carry": {
+   "hmma": 528,
+   "imma": 0,
+   "inst": 8825520,
+   "alu": 4370256,
+   "fma": 2208096,
+   "fmaheavy": 2208096,
+   "xu": 1584,
+   "wavefronts": 1848,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 84480,
+   "l2_read": 2248,
+   "red_requests": 0,
+   "l2_write": 2376,
+   "elapsed": 126695.74,
+   "elapsed_sum": 16723838,
+   "busy_issue": 13.2,
+   "busy_alu": 13.07,
+   "busy_fma": 3.3,
+   "busy_fmaheavy": 6.61,
+   "stalls": {
+    "long_scoreboard": 0.83,
+    "short_scoreboard": 0.25,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0.03,
+    "wait": 61.45,
+    "not_selected": 0,
+    "lg_throttle": 0,
+    "dispatch_stall": 0,
+    "branch_resolving": 10.21,
+    "no_instruction": 13.71,
+    "membar": 0,
+    "drain": 0.02,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.11,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}
