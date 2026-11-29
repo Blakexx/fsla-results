@@ -1,0 +1,32 @@
+{
+ "format": 2,
+ "key": "27680503159a97b1b6d1f313",
+ "label": "@fsla//measure:store_oracle_tier",
+ "ok": true,
+ "output": "20261129T183121Z-846385-d33fb2b3/output.json",
+ "provenance": {
+  "checkouts": {
+   "//measure:oracle_tier": {
+    "branch": "t143-gpu-third",
+    "checkout": "t143-fsla",
+    "diff_sha256": null,
+    "git_sha": "42bd040e1558deb2253c4d9d1c1bc6d1e683c458"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261129T183121Z-846385-d33fb2b3",
+ "semantics": {
+  "args": [],
+  "file": "measure/oracle_tier.json",
+  "inputs": {
+   "//:library": "0651d55a78baa61432463ff8f22daae62597f7abbb375471a1bb46aca1ce81e7",
+   "//:tree": "f699fd025358eb78a1bd27f79d84dd90205461ea66027fe30b01aff572073ad3",
+   "//measure:oracle_tier.py": "b423969cd39f581af66c8b3b497f0e9c5c0de8b0d0277af4314f43bea38821cc",
+   "@fsla_env//:venv": "8c67679ff227c37c4f1c2bf36aceee03e7de19d43310778d51c313d1a97579a8"
+  },
+  "source": "//measure:oracle_tier"
+ },
+ "utc": "2026-11-29T18:31:21Z",
+ "wall_s": null
+}

@@ -1,0 +1,784 @@
+{
+ "experiment": "stream_rate",
+ "question": "what does the H100 stream, a CTA an SM, from HBM and from L2: the read rate, the write rate and a copy's, in bytes a cycle an SM and in GB/s the device? The producer's floors (its outputs to HBM, its weights from L2) are priced on these and no lab row recorded either.",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "HBM read, a CTA its own slice of a 1 GiB table",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "HBM write, a CTA its own slice of a 1 GiB table",
+   "ok": true,
+   "detail": "0 of 8650752 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "HBM copy, a CTA its own slice of 512 MB into 512 MB",
+   "ok": true,
+   "detail": "0 of 8650752 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read, a CTA its own 128 KB slice 64 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read, every CTA one 4 MB table 4 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read past L1 (ld.global.cg), every CTA one 4 MB table 4 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times, half the SMs",
+   "ok": true,
+   "detail": "0 of 33792 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB interleaved over the table 64 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "L2 read past L1 (ld.global.cg), every CTA one 128 KB slice 64 times",
+   "ok": true,
+   "detail": "0 of 67584 words differ"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T18:57:12+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "HBM read, a CTA its own slice of a 1 GiB table: the device",
+   "unit": "GB/s",
+   "samples": [
+    3164.510943,
+    3169.297987,
+    3169.897246,
+    3162.719389,
+    3183.141624,
+    3174.099535,
+    3173.498406
+   ],
+   "median": 3169.897246,
+   "min": 3162.719389,
+   "max": 3183.141624,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "HBM read, a CTA its own slice of a 1 GiB table: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    12.835492,
+    12.893272,
+    12.868174,
+    12.849874,
+    12.891583,
+    12.884618,
+    12.879361
+   ],
+   "median": 12.879361,
+   "min": 12.835492,
+   "max": 12.893272,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "HBM write, a CTA its own slice of a 1 GiB table: the device",
+   "unit": "GB/s",
+   "samples": [
+    3187.985243,
+    3179.518557,
+    3158.249781,
+    3190.108894,
+    3179.518557,
+    3198.021695,
+    3201.687077
+   ],
+   "median": 3187.985243,
+   "min": 3158.249781,
+   "max": 3201.687077,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "HBM write, a CTA its own slice of a 1 GiB table: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    13.12347,
+    13.101506,
+    13.144378,
+    13.135691,
+    13.090122,
+    13.121173,
+    13.131732
+   ],
+   "median": 13.12347,
+   "min": 13.090122,
+   "max": 13.144378,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "HBM copy, a CTA its own slice of 512 MB into 512 MB: the device",
+   "unit": "GB/s",
+   "samples": [
+    2868.777456,
+    2867.30503,
+    2859.966196,
+    2862.40822,
+    2861.675198,
+    2857.041125,
+    2866.079429
+   ],
+   "median": 2862.40822,
+   "min": 2857.041125,
+   "max": 2868.777456,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "HBM copy, a CTA its own slice of 512 MB into 512 MB: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    12.178206,
+    12.68043,
+    12.464743,
+    12.612072,
+    12.521631,
+    12.692263,
+    12.517356
+   ],
+   "median": 12.521631,
+   "min": 12.178206,
+   "max": 12.692263,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read, a CTA its own 128 KB slice 64 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    15257.057931,
+    15351.82299,
+    15468.487898,
+    15468.487898,
+    15551.914088,
+    15530.97329,
+    15447.771016
+   ],
+   "median": 15468.487898,
+   "min": 15257.057931,
+   "max": 15551.914088,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read, a CTA its own 128 KB slice 64 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    63.255999,
+    63.282931,
+    63.259309,
+    63.389393,
+    63.384564,
+    63.390344,
+    63.387144
+   ],
+   "median": 63.384564,
+   "min": 63.255999,
+   "max": 63.390344,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read, every CTA one 4 MB table 4 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    10192.344014,
+    10210.389022,
+    10309.252897,
+    10274.052152,
+    10190.843492,
+    10237.576656,
+    10272.527477
+   ],
+   "median": 10237.576656,
+   "min": 10190.843492,
+   "max": 10309.252897,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read, every CTA one 4 MB table 4 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    42.512146,
+    42.99066,
+    42.711954,
+    42.906888,
+    42.592162,
+    42.56813,
+    42.911838
+   ],
+   "median": 42.711954,
+   "min": 42.512146,
+   "max": 42.99066,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    7328.040506,
+    7328.040506,
+    7274.123824,
+    7309.464851,
+    7277.183415,
+    7311.009584,
+    7351.392903
+   ],
+   "median": 7311.009584,
+   "min": 7274.123824,
+   "max": 7351.392903,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    30.600401,
+    30.599625,
+    30.662221,
+    30.661881,
+    30.574506,
+    30.625397,
+    30.664635
+   ],
+   "median": 30.625397,
+   "min": 30.574506,
+   "max": 30.664635,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), every CTA one 4 MB table 4 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    10061.938616,
+    10171.371954,
+    10205.871432,
+    10141.561834,
+    10195.347085,
+    10132.652634,
+    10202.862159
+   ],
+   "median": 10171.371954,
+   "min": 10061.938616,
+   "max": 10205.871432,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), every CTA one 4 MB table 4 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    41.985871,
+    42.090153,
+    41.997216,
+    42.57859,
+    42.203138,
+    41.82107,
+    42.062803
+   ],
+   "median": 42.062803,
+   "min": 41.82107,
+   "max": 42.57859,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times, half the SMs: the device",
+   "unit": "GB/s",
+   "samples": [
+    5299.082473,
+    5363.144644,
+    5260.414878,
+    5338.322742,
+    5244.469274,
+    5343.268725,
+    5313.729546
+   ],
+   "median": 5313.729546,
+   "min": 5244.469274,
+   "max": 5363.144644,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB slice 64 times, half the SMs: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    51.930396,
+    52.166903,
+    51.917672,
+    52.000671,
+    51.881971,
+    52.263492,
+    51.618285
+   ],
+   "median": 51.930396,
+   "min": 51.618285,
+   "max": 52.263492,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB interleaved over the table 64 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    7318.740892,
+    7280.245582,
+    7337.363784,
+    7314.10029,
+    7290.983847,
+    7320.289548,
+    7287.912642
+   ],
+   "median": 7314.10029,
+   "min": 7280.245582,
+   "max": 7337.363784,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), a CTA its own 128 KB interleaved over the table 64 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    30.42164,
+    30.389975,
+    30.424986,
+    30.438708,
+    30.434457,
+    30.437006,
+    30.412604
+   ],
+   "median": 30.424986,
+   "min": 30.389975,
+   "max": 30.438708,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), every CTA one 128 KB slice 64 times: the device",
+   "unit": "GB/s",
+   "samples": [
+    12877.933894,
+    12940.541003,
+    13142.046208,
+    12959.927729,
+    13162.041866,
+    13087.37011,
+    13202.21628
+   ],
+   "median": 13087.37011,
+   "min": 12877.933894,
+   "max": 13202.21628,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "L2 read past L1 (ld.global.cg), every CTA one 128 KB slice 64 times: a CTA",
+   "unit": "bytes a cycle an SM",
+   "samples": [
+    55.197391,
+    55.29524,
+    55.092096,
+    55.28311,
+    55.116785,
+    55.269845,
+    55.437433
+   ],
+   "median": 55.269845,
+   "min": 55.092096,
+   "max": 55.437433,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void stream_rate::stream<(int)3>(long long *, const uint4 *, uint4 *, unsigned int *, stream_rate::Walk, int)": {
+   "regs": 84,
+   "ops": {
+    "LOP3.LUT": 129,
+    "IMAD": 83,
+    "LEA": 65,
+    "LEA.HI.X": 65,
+    "SEL": 64,
+    "IMAD.IADD": 49,
+    "IMAD.WIDE.U32": 33,
+    "ISETP.LT.U32.AND": 32,
+    "ISETP.LT.AND.EX": 32,
+    "LDG.E.128.STRONG.GPU": 32,
+    "IADD3": 32,
+    "IMAD.X": 16
+   }
+  },
+  "void stream_rate::stream<(int)2>(long long *, const uint4 *, uint4 *, unsigned int *, stream_rate::Walk, int)": {
+   "regs": 128,
+   "ops": {
+    "LOP3.LUT": 193,
+    "IMAD": 99,
+    "LEA": 97,
+    "LEA.HI.X": 97,
+    "SEL": 96,
+    "IMAD.WIDE.U32": 49,
+    "IMAD.IADD": 49,
+    "ISETP.LT.U32.AND": 48,
+    "ISETP.LT.AND.EX": 48,
+    "LDG.E.128": 32,
+    "IADD3": 31,
+    "IMAD.X": 31
+   }
+  },
+  "void stream_rate::stream<(int)1>(long long *, const uint4 *, uint4 *, unsigned int *, stream_rate::Walk, int)": {
+   "regs": 72,
+   "ops": {
+    "VIADD": 65,
+    "LOP3.LUT": 65,
+    "IMAD": 51,
+    "LEA": 33,
+    "LEA.HI.X": 33,
+    "SEL": 32,
+    "IMAD.WIDE.U32": 17,
+    "IMAD.IADD": 17,
+    "ISETP.LT.U32.AND": 16,
+    "IADD3": 16,
+    "ISETP.LT.AND.EX": 16,
+    "IMAD.X": 16
+   }
+  },
+  "void stream_rate::stream<(int)0>(long long *, const uint4 *, uint4 *, unsigned int *, stream_rate::Walk, int)": {
+   "regs": 84,
+   "ops": {
+    "LOP3.LUT": 129,
+    "IMAD": 83,
+    "LEA": 65,
+    "LEA.HI.X": 65,
+    "SEL": 64,
+    "IMAD.IADD": 49,
+    "IMAD.WIDE.U32": 33,
+    "ISETP.LT.U32.AND": 32,
+    "ISETP.LT.AND.EX": 32,
+    "LDG.E.128": 32,
+    "IADD3": 32,
+    "IMAD.X": 16
+   }
+  },
+  "stream_rate::fill(uint4 *, long long)": {
+   "regs": 32,
+   "ops": {
+    "IADD3": 28,
+    "IMAD": 19,
+    "VIADD": 17,
+    "IMAD.WIDE.U32": 12,
+    "IMAD.HI.U32": 11,
+    "NOP": 11,
+    "IADD3.X": 10,
+    "IMAD.X": 9,
+    "SEL": 8,
+    "ISETP.GE.U32.AND": 7,
+    "BRA": 6,
+    "IMAD.MOV.U32": 6
+   }
+  }
+ },
+ "counters": {
+  "fill": {
+   "hmma": 2112,
+   "imma": 0,
+   "inst": 20070912,
+   "alu": 7921408,
+   "fma": 9480128,
+   "fmaheavy": 9480128,
+   "xu": 6336,
+   "wavefronts": 2112,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 33554432,
+   "elapsed": 678575.86,
+   "elapsed_sum": 89572014,
+   "busy_issue": 5.6,
+   "busy_alu": 4.42,
+   "busy_fma": 3.09,
+   "busy_fmaheavy": 6.17,
+   "stalls": {
+    "long_scoreboard": 60.72,
+    "short_scoreboard": 0.03,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0.23,
+    "barrier": 0,
+    "wait": 0.68,
+    "not_selected": 0.72,
+    "lg_throttle": 35.76,
+    "dispatch_stall": 0.1,
+    "branch_resolving": 0.19,
+    "no_instruction": 0.13,
+    "membar": 0,
+    "drain": 0.17,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.01,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "stream<0>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 2196480,
+   "alu": 1385472,
+   "fma": 646272,
+   "fmaheavy": 646272,
+   "xu": 0,
+   "wavefronts": 2112,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 34603008,
+   "l2_read": 1081344,
+   "red_requests": 0,
+   "l2_write": 10579,
+   "elapsed": 29901.88,
+   "elapsed_sum": 3947048,
+   "busy_issue": 14.03,
+   "busy_alu": 17.55,
+   "busy_fma": 4.78,
+   "busy_fmaheavy": 9.55,
+   "stalls": {
+    "long_scoreboard": 82.9,
+    "short_scoreboard": 0.03,
+    "mio_throttle": 0.06,
+    "math_pipe_throttle": 2.98,
+    "barrier": 0,
+    "wait": 3.33,
+    "not_selected": 3.11,
+    "lg_throttle": 1.34,
+    "dispatch_stall": 1.11,
+    "branch_resolving": 0.14,
+    "no_instruction": 2,
+    "membar": 0,
+    "drain": 0.11,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.88,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "stream<1>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 1748736,
+   "alu": 914496,
+   "fma": 703296,
+   "fmaheavy": 703296,
+   "xu": 0,
+   "wavefronts": 2112,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 1090968,
+   "elapsed": 23195.29,
+   "elapsed_sum": 3061778,
+   "busy_issue": 14.41,
+   "busy_alu": 14.93,
+   "busy_fma": 6.35,
+   "busy_fmaheavy": 12.69,
+   "stalls": {
+    "long_scoreboard": 66.61,
+    "short_scoreboard": 1.12,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 4.05,
+    "barrier": 0,
+    "wait": 3.18,
+    "not_selected": 4.07,
+    "lg_throttle": 9.29,
+    "dispatch_stall": 0.66,
+    "branch_resolving": 0.17,
+    "no_instruction": 1.9,
+    "membar": 0,
+    "drain": 2.87,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.13,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "stream<2>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 3265152,
+   "alu": 2190144,
+   "fma": 838464,
+   "fmaheavy": 838464,
+   "xu": 0,
+   "wavefronts": 2112,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 34666624,
+   "l2_read": 1083492,
+   "red_requests": 0,
+   "l2_write": 1091692,
+   "elapsed": 43049.2,
+   "elapsed_sum": 5682494,
+   "busy_issue": 14.45,
+   "busy_alu": 19.27,
+   "busy_fma": 4.46,
+   "busy_fmaheavy": 8.92,
+   "stalls": {
+    "long_scoreboard": 67.54,
+    "short_scoreboard": 0.09,
+    "mio_throttle": 0.04,
+    "math_pipe_throttle": 3.25,
+    "barrier": 0,
+    "wait": 2.85,
+    "not_selected": 3.55,
+    "lg_throttle": 12.06,
+    "dispatch_stall": 1.54,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.29,
+    "membar": 0,
+    "drain": 1.29,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.52,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "stream<3>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 2196480,
+   "alu": 1385472,
+   "fma": 646272,
+   "fmaheavy": 646272,
+   "xu": 0,
+   "wavefronts": 2112,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 51904512,
+   "l2_read": 1216948,
+   "red_requests": 0,
+   "l2_write": 10637,
+   "elapsed": 26447.02,
+   "elapsed_sum": 3491006,
+   "busy_issue": 15.87,
+   "busy_alu": 19.84,
+   "busy_fma": 5.4,
+   "busy_fmaheavy": 10.8,
+   "stalls": {
+    "long_scoreboard": 76.97,
+    "short_scoreboard": 0.03,
+    "mio_throttle": 0.07,
+    "math_pipe_throttle": 3.34,
+    "barrier": 0,
+    "wait": 3.66,
+    "not_selected": 3.76,
+    "lg_throttle": 1.48,
+    "dispatch_stall": 1.24,
+    "branch_resolving": 0.16,
+    "no_instruction": 2.07,
+    "membar": 0,
+    "drain": 0.12,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.9,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

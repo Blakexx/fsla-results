@@ -1,0 +1,78 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void first<1>(uint4 *, unsigned int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void first<1>(uint4 *, unsigned int)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void first<1>(uint4 *, unsigned int)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 1056,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_atom.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 0,
+     "l1tex__m_xbar2l1tex_read_bytes_mem_lg_op_ld.sum": 0,
+     "lts__t_requests_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 270336,
+     "sass__inst_executed_per_opcode": 98208,
+     "sm__cycles_elapsed.avg": 8907.58,
+     "sm__cycles_elapsed.sum": 1175800,
+     "sm__inst_executed_pipe_alu.sum": 35904,
+     "sm__inst_executed_pipe_fma.sum": 35904,
+     "sm__inst_executed_pipe_fmaheavy.sum": 35904,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 1056,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0,
+     "sm__inst_executed_pipe_xu.sum": 0,
+     "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed": 1.53,
+     "sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_elapsed": 0.79,
+     "sm__pipe_fmaheavy_cycles_active.avg.pct_of_peak_sustained_elapsed": 1.57,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_access.sum": 0,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_bypass.sum": 0,
+     "sm__sass_inst_executed_op_shared_atom.sum": 0,
+     "sm__sass_inst_executed_op_shared_st.sum": 0,
+     "smsp__inst_executed.sum": 98208,
+     "smsp__issue_active.avg.pct_of_peak_sustained_elapsed": 2.16,
+     "smsp__warp_issue_stalled_barrier_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_branch_resolving_per_warp_active.pct": 0.24,
+     "smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct": 0.07,
+     "smsp__warp_issue_stalled_drain_per_warp_active.pct": 44.61,
+     "smsp__warp_issue_stalled_imc_miss_per_warp_active.pct": 4.39,
+     "smsp__warp_issue_stalled_lg_throttle_per_warp_active.pct": 15.02,
+     "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": 22.45,
+     "smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct": 0.38,
+     "smsp__warp_issue_stalled_membar_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_misc_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_no_instruction_per_warp_active.pct": 9.48,
+     "smsp__warp_issue_stalled_not_selected_per_warp_active.pct": 0.55,
+     "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": 0.73,
+     "smsp__warp_issue_stalled_sleeping_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_wait_per_warp_active.pct": 0.91
+    },
+    "instances": {
+     "sass__inst_executed_per_opcode": {
+      "VIADD": 33792,
+      "IADD3": 32736,
+      "STG": 16896,
+      "ULDC": 3168,
+      "LEA": 3168,
+      "S2R": 2112,
+      "IMAD": 2112,
+      "PREEXIT": 1056,
+      "LDC": 1056,
+      "HFMA2": 1056,
+      "EXIT": 1056
+     }
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

@@ -1,0 +1,5448 @@
+{
+ "experiment": "newton_row",
+ "question": "(no QUESTION in the header)",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 108549 nonzero digits against fp64's 108549; 0 capped; the threshold within 8.26e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 31221 nonzero digits against fp64's 31221; 0 capped; the threshold within 1.02e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 62638 nonzero digits against fp64's 62638; 0 capped; the threshold within 1.02e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 108549 nonzero digits against fp64's 108549; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 31221 nonzero digits against fp64's 31221; 0 capped; the threshold within 1.02e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 62638 nonzero digits against fp64's 62638; 0 capped; the threshold within 1.02e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 108549 nonzero digits against fp64's 108549; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 31221 nonzero digits against fp64's 31221; 0 capped; the threshold within 5.96e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 62638 nonzero digits against fp64's 62638; 0 capped; the threshold within 7.15e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 105606 nonzero digits against fp64's 105606; 0 capped; the threshold within 1.42e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 1.51e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 30562 nonzero digits against fp64's 30562; 0 capped; the threshold within 9.37e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 60888 nonzero digits against fp64's 60888; 0 capped; the threshold within 9.37e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 105606 nonzero digits against fp64's 105606; 0 capped; the threshold within 1.09e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 30562 nonzero digits against fp64's 30562; 0 capped; the threshold within 9.37e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 60888 nonzero digits against fp64's 60888; 0 capped; the threshold within 9.37e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 105606 nonzero digits against fp64's 105606; 0 capped; the threshold within 1.09e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 30562 nonzero digits against fp64's 30562; 0 capped; the threshold within 7.66e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 60888 nonzero digits against fp64's 60888; 0 capped; the threshold within 7.66e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 8448 nonzero digits against fp64's 8448; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 19923 nonzero digits against fp64's 19923; 0 capped; the threshold within 2.40e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.40e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 1 warpgroup a CTA",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 13152 nonzero digits against fp64's 13152; 0 capped; the threshold within 3.97e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 2 warpgroups a CTA",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 26352 nonzero digits against fp64's 26352; 0 capped; the threshold within 3.97e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 19923 nonzero digits against fp64's 19923; 0 capped; the threshold within 2.40e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 13152 nonzero digits against fp64's 13152; 0 capped; the threshold within 3.97e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 26352 nonzero digits against fp64's 26352; 0 capped; the threshold within 3.97e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 19923 nonzero digits against fp64's 19923; 0 capped; the threshold within 2.29e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.29e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 2162688 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 13152 nonzero digits against fp64's 13152; 0 capped; the threshold within 1.99e-08 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 26352 nonzero digits against fp64's 26352; 0 capped; the threshold within 2.38e-08 of fp64"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T19:11:18+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    7319.187145,
+    7319.407907,
+    7319.939276,
+    7317.281368,
+    7316.63151,
+    7316.445904,
+    7316.834162
+   ],
+   "median": 7317.281368,
+   "min": 7316.445904,
+   "max": 7319.939276,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.293916
+   ],
+   "median": 4.293916,
+   "min": 4.293916,
+   "max": 4.293916,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.587121
+   ],
+   "median": 5.587121,
+   "min": 5.587121,
+   "max": 5.587121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    5.992424
+   ],
+   "median": 5.992424,
+   "min": 5.992424,
+   "max": 5.992424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6334.996567,
+    6333.682055,
+    6334.308179,
+    6334.485736,
+    6335.502486,
+    6334.339311,
+    6334.675426
+   ],
+   "median": 6334.485736,
+   "min": 6333.682055,
+   "max": 6335.502486,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.299183
+   ],
+   "median": 4.299183,
+   "min": 4.299183,
+   "max": 4.299183,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.607955
+   ],
+   "median": 5.607955,
+   "min": 5.607955,
+   "max": 5.607955,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.007576
+   ],
+   "median": 6.007576,
+   "min": 6.007576,
+   "max": 6.007576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    5639.646544,
+    5638.876184,
+    5637.789299,
+    5637.065223,
+    5636.739938,
+    5637.500237,
+    5637.864702
+   ],
+   "median": 5637.789299,
+   "min": 5636.739938,
+   "max": 5639.646544,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.599669
+   ],
+   "median": 2.599669,
+   "min": 2.599669,
+   "max": 2.599669,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.039773
+   ],
+   "median": 4.039773,
+   "min": 4.039773,
+   "max": 4.039773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.393939
+   ],
+   "median": 4.393939,
+   "min": 4.393939,
+   "max": 4.393939,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4045.945549,
+    4046.075047,
+    4042.819366,
+    4042.264619,
+    4043.370206,
+    4047.934126,
+    4044.229344
+   ],
+   "median": 4044.229344,
+   "min": 4042.264619,
+   "max": 4047.934126,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.602569
+   ],
+   "median": 2.602569,
+   "min": 2.602569,
+   "max": 2.602569,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.025568
+   ],
+   "median": 4.025568,
+   "min": 4.025568,
+   "max": 4.025568,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.382576
+   ],
+   "median": 4.382576,
+   "min": 4.382576,
+   "max": 4.382576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6844.516454,
+    6844.085464,
+    6843.979167,
+    6841.992661,
+    6844.811435,
+    6843.331084,
+    6845.596828
+   ],
+   "median": 6844.085464,
+   "min": 6841.992661,
+   "max": 6845.596828,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.293916
+   ],
+   "median": 4.293916,
+   "min": 4.293916,
+   "max": 4.293916,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.587121
+   ],
+   "median": 5.587121,
+   "min": 5.587121,
+   "max": 5.587121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    5.992424
+   ],
+   "median": 5.992424,
+   "min": 5.992424,
+   "max": 5.992424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6039.517696,
+    6036.843928,
+    6041.560784,
+    6040.384351,
+    6042.135121,
+    6043.001302,
+    6043.545573
+   ],
+   "median": 6041.560784,
+   "min": 6036.843928,
+   "max": 6043.545573,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.299183
+   ],
+   "median": 4.299183,
+   "min": 4.299183,
+   "max": 4.299183,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.607955
+   ],
+   "median": 5.607955,
+   "min": 5.607955,
+   "max": 5.607955,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.007576
+   ],
+   "median": 6.007576,
+   "min": 6.007576,
+   "max": 6.007576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4580.155421,
+    4584.877604,
+    4591.711884,
+    4590.294981,
+    4591.396662,
+    4584.334991,
+    4591.193655
+   ],
+   "median": 4590.294981,
+   "min": 4580.155421,
+   "max": 4591.711884,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.599669
+   ],
+   "median": 2.599669,
+   "min": 2.599669,
+   "max": 2.599669,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.039773
+   ],
+   "median": 4.039773,
+   "min": 4.039773,
+   "max": 4.039773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.393939
+   ],
+   "median": 4.393939,
+   "min": 4.393939,
+   "max": 4.393939,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3964.093395,
+    3965.674479,
+    3965.200343,
+    3962.639382,
+    3965.178977,
+    3967.612985,
+    3967.621804
+   ],
+   "median": 3965.200343,
+   "min": 3962.639382,
+   "max": 3967.621804,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.602569
+   ],
+   "median": 2.602569,
+   "min": 2.602569,
+   "max": 2.602569,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.025568
+   ],
+   "median": 4.025568,
+   "min": 4.025568,
+   "max": 4.025568,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.382576
+   ],
+   "median": 4.382576,
+   "min": 4.382576,
+   "max": 4.382576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    8713.32919,
+    8712.063329,
+    8712.726207,
+    8712.647727,
+    8713.007339,
+    8712.243963,
+    8712.255919
+   ],
+   "median": 8712.647727,
+   "min": 8712.063329,
+   "max": 8713.32919,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.293916
+   ],
+   "median": 4.293916,
+   "min": 4.293916,
+   "max": 4.293916,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.587121
+   ],
+   "median": 5.587121,
+   "min": 5.587121,
+   "max": 5.587121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    5.992424
+   ],
+   "median": 5.992424,
+   "min": 5.992424,
+   "max": 5.992424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6690.654534,
+    6691.744259,
+    6691.34304,
+    6689.965495,
+    6688.606475,
+    6690.857955,
+    6690.118904
+   ],
+   "median": 6690.654534,
+   "min": 6688.606475,
+   "max": 6691.744259,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    4.299183
+   ],
+   "median": 4.299183,
+   "min": 4.299183,
+   "max": 4.299183,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.607955
+   ],
+   "median": 5.607955,
+   "min": 5.607955,
+   "max": 5.607955,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.007576
+   ],
+   "median": 6.007576,
+   "min": 6.007576,
+   "max": 6.007576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4978.023556,
+    4975.792259,
+    4975.958452,
+    4975.677912,
+    4975.809067,
+    4974.732363,
+    4975.965436
+   ],
+   "median": 4975.809067,
+   "min": 4974.732363,
+   "max": 4978.023556,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.599669
+   ],
+   "median": 2.599669,
+   "min": 2.599669,
+   "max": 2.599669,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.039773
+   ],
+   "median": 4.039773,
+   "min": 4.039773,
+   "max": 4.039773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.393939
+   ],
+   "median": 4.393939,
+   "min": 4.393939,
+   "max": 4.393939,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4116.303504,
+    4116.457209,
+    4118.211944,
+    4117.746982,
+    4116.220821,
+    4118.114643,
+    4116.910215
+   ],
+   "median": 4116.910215,
+   "min": 4116.220821,
+   "max": 4118.211944,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.602569
+   ],
+   "median": 2.602569,
+   "min": 2.602569,
+   "max": 2.602569,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    4.025568
+   ],
+   "median": 4.025568,
+   "min": 4.025568,
+   "max": 4.025568,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.382576
+   ],
+   "median": 4.382576,
+   "min": 4.382576,
+   "max": 4.382576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, random, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    8058.779948,
+    8058.826231,
+    8057.261482,
+    8057.197325,
+    8056.893939,
+    8057.006037,
+    8056.876065
+   ],
+   "median": 8057.197325,
+   "min": 8056.876065,
+   "max": 8058.826231,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.344815
+   ],
+   "median": 3.344815,
+   "min": 3.344815,
+   "max": 3.344815,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.55303
+   ],
+   "median": 5.55303,
+   "min": 5.55303,
+   "max": 5.55303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.659091
+   ],
+   "median": 6.659091,
+   "min": 6.659091,
+   "max": 6.659091,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6714.025687,
+    6713.666016,
+    6714.792614,
+    6714.592921,
+    6713.335227,
+    6713.796046,
+    6713.1759
+   ],
+   "median": 6713.796046,
+   "min": 6713.1759,
+   "max": 6714.792614,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.341442
+   ],
+   "median": 3.341442,
+   "min": 3.341442,
+   "max": 3.341442,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.50947
+   ],
+   "median": 5.50947,
+   "min": 5.50947,
+   "max": 5.50947,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.590909
+   ],
+   "median": 6.590909,
+   "min": 6.590909,
+   "max": 6.590909,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    5459.277344,
+    5459.387547,
+    5458.601562,
+    5457.884825,
+    5457.564867,
+    5458.307173,
+    5457.650213
+   ],
+   "median": 5458.307173,
+   "min": 5457.564867,
+   "max": 5459.387547,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.19768
+   ],
+   "median": 2.19768,
+   "min": 2.19768,
+   "max": 2.19768,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.581439
+   ],
+   "median": 3.581439,
+   "min": 3.581439,
+   "max": 3.581439,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.212121
+   ],
+   "median": 4.212121,
+   "min": 4.212121,
+   "max": 4.212121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3940.315755,
+    3940.896721,
+    3940.213009,
+    3942.043501,
+    3942.207682,
+    3941.065045,
+    3941.058061
+   ],
+   "median": 3941.058061,
+   "min": 3940.213009,
+   "max": 3942.207682,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.1962
+   ],
+   "median": 2.1962,
+   "min": 2.1962,
+   "max": 2.1962,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.567235
+   ],
+   "median": 3.567235,
+   "min": 3.567235,
+   "max": 3.567235,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.155303
+   ],
+   "median": 4.155303,
+   "min": 4.155303,
+   "max": 4.155303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    7544.766335,
+    7545.542377,
+    7545.668916,
+    7541.067827,
+    7544.477509,
+    7544.054806,
+    7545.285038
+   ],
+   "median": 7544.766335,
+   "min": 7541.067827,
+   "max": 7545.668916,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.344934
+   ],
+   "median": 3.344934,
+   "min": 3.344934,
+   "max": 3.344934,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.554924
+   ],
+   "median": 5.554924,
+   "min": 5.554924,
+   "max": 5.554924,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.666667
+   ],
+   "median": 6.666667,
+   "min": 6.666667,
+   "max": 6.666667,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6380.092744,
+    6379.674598,
+    6379.767519,
+    6381.51746,
+    6381.744673,
+    6379.339548,
+    6380.42004
+   ],
+   "median": 6380.092744,
+   "min": 6379.339548,
+   "max": 6381.744673,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.341383
+   ],
+   "median": 3.341383,
+   "min": 3.341383,
+   "max": 3.341383,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.508523
+   ],
+   "median": 5.508523,
+   "min": 5.508523,
+   "max": 5.508523,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.594697
+   ],
+   "median": 6.594697,
+   "min": 6.594697,
+   "max": 6.594697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4443.508168,
+    4447.621567,
+    4452.792969,
+    4450.920099,
+    4450.814986,
+    4449.691525,
+    4451.266098
+   ],
+   "median": 4450.814986,
+   "min": 4443.508168,
+   "max": 4452.792969,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.19768
+   ],
+   "median": 2.19768,
+   "min": 2.19768,
+   "max": 2.19768,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.581439
+   ],
+   "median": 3.581439,
+   "min": 3.581439,
+   "max": 3.581439,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.212121
+   ],
+   "median": 4.212121,
+   "min": 4.212121,
+   "max": 4.212121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3823.02326,
+    3822.900095,
+    3823.361861,
+    3822.454782,
+    3824.156901,
+    3824.249349,
+    3823.375533
+   ],
+   "median": 3823.361861,
+   "min": 3822.454782,
+   "max": 3824.249349,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.1962
+   ],
+   "median": 2.1962,
+   "min": 2.1962,
+   "max": 2.1962,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.567235
+   ],
+   "median": 3.567235,
+   "min": 3.567235,
+   "max": 3.567235,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.155303
+   ],
+   "median": 4.155303,
+   "min": 4.155303,
+   "max": 4.155303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    9606.430753,
+    9606.785275,
+    9604.433357,
+    9604.012784,
+    9604.97526,
+    9604.388613,
+    9604.365057
+   ],
+   "median": 9604.433357,
+   "min": 9604.012784,
+   "max": 9606.785275,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.344934
+   ],
+   "median": 3.344934,
+   "min": 3.344934,
+   "max": 3.344934,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.554924
+   ],
+   "median": 5.554924,
+   "min": 5.554924,
+   "max": 5.554924,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.666667
+   ],
+   "median": 6.666667,
+   "min": 6.666667,
+   "max": 6.666667,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    7190.003492,
+    7189.083925,
+    7191.184541,
+    7190.084162,
+    7188.250059,
+    7187.30013,
+    7188.783973
+   ],
+   "median": 7189.083925,
+   "min": 7187.30013,
+   "max": 7191.184541,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    3.341383
+   ],
+   "median": 3.341383,
+   "min": 3.341383,
+   "max": 3.341383,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    5.508523
+   ],
+   "median": 5.508523,
+   "min": 5.508523,
+   "max": 5.508523,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    6.594697
+   ],
+   "median": 6.594697,
+   "min": 6.594697,
+   "max": 6.594697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4832.329309,
+    4831.301728,
+    4832.622159,
+    4831.120739,
+    4831.383523,
+    4831.24053,
+    4832.653409
+   ],
+   "median": 4831.383523,
+   "min": 4831.120739,
+   "max": 4832.653409,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.19768
+   ],
+   "median": 2.19768,
+   "min": 2.19768,
+   "max": 2.19768,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.581439
+   ],
+   "median": 3.581439,
+   "min": 3.581439,
+   "max": 3.581439,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.212121
+   ],
+   "median": 4.212121,
+   "min": 4.212121,
+   "max": 4.212121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3976.421816,
+    3975.935843,
+    3977.48254,
+    3977.143999,
+    3976.726385,
+    3977.784742,
+    3977.767164
+   ],
+   "median": 3977.143999,
+   "min": 3975.935843,
+   "max": 3977.784742,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    2.196141
+   ],
+   "median": 2.196141,
+   "min": 2.196141,
+   "max": 2.196141,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    3.566288
+   ],
+   "median": 3.566288,
+   "min": 3.566288,
+   "max": 3.566288,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    4.155303
+   ],
+   "median": 4.155303,
+   "min": 4.155303,
+   "max": 4.155303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, near the boundary, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1565.690933,
+    1565.309659,
+    1567.663707,
+    1564.68099,
+    1567.476207,
+    1566.027817,
+    1566.62938
+   ],
+   "median": 1566.027817,
+   "min": 1564.68099,
+   "max": 1567.663707,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1369.237216,
+    1367.310902,
+    1365.560606,
+    1368.58428,
+    1366.757576,
+    1365.49491,
+    1364.737393
+   ],
+   "median": 1366.757576,
+   "min": 1364.737393,
+   "max": 1369.237216,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1563.607008,
+    1562.820904,
+    1562.689157,
+    1561.618726,
+    1561.596117,
+    1561.923769,
+    1562.499882
+   ],
+   "median": 1562.499882,
+   "min": 1561.596117,
+   "max": 1563.607008,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1185.371745,
+    1185.184896,
+    1185.809837,
+    1186.349077,
+    1186.208866,
+    1185.088127,
+    1185.493371
+   ],
+   "median": 1185.493371,
+   "min": 1185.088127,
+   "max": 1186.349077,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1528.17152,
+    1529.611861,
+    1531.09742,
+    1528.973485,
+    1531.278409,
+    1528.774503,
+    1530.526752
+   ],
+   "median": 1529.611861,
+   "min": 1528.17152,
+   "max": 1531.278409,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1371.351089,
+    1373.740057,
+    1372.880208,
+    1372.413648,
+    1368.564216,
+    1370.852865,
+    1370.246982
+   ],
+   "median": 1371.351089,
+   "min": 1368.564216,
+   "max": 1373.740057,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1344.501184,
+    1343.705256,
+    1347.497988,
+    1343.911458,
+    1343.84375,
+    1344.720999,
+    1347.491596
+   ],
+   "median": 1344.501184,
+   "min": 1343.705256,
+   "max": 1347.497988,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1188.253078,
+    1187.711944,
+    1188.106001,
+    1187.669744,
+    1187.84085,
+    1187.889915,
+    1187.828362
+   ],
+   "median": 1187.84085,
+   "min": 1187.669744,
+   "max": 1188.253078,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1771.980942,
+    1773.599432,
+    1769.471354,
+    1769.645715,
+    1770.626065,
+    1769.92152,
+    1769.970052
+   ],
+   "median": 1769.970052,
+   "min": 1769.471354,
+   "max": 1773.599432,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1447.60973,
+    1447.274207,
+    1447.106238,
+    1447.129972,
+    1447.376539,
+    1447.302557,
+    1447.477628
+   ],
+   "median": 1447.302557,
+   "min": 1447.106238,
+   "max": 1447.60973,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1429.375237,
+    1429.504616,
+    1429.678859,
+    1427.570668,
+    1427.366951,
+    1428.626302,
+    1428.681108
+   ],
+   "median": 1428.681108,
+   "min": 1427.366951,
+   "max": 1429.678859,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1212.882694,
+    1213.948686,
+    1214.284209,
+    1212.999763,
+    1212.381274,
+    1213.582209,
+    1212.833037
+   ],
+   "median": 1212.999763,
+   "min": 1212.381274,
+   "max": 1214.284209,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, a collapsed support, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4169.731771,
+    4169.079545,
+    4168.566051,
+    4167.272491,
+    4168.043205,
+    4168.286103,
+    4167.905895
+   ],
+   "median": 4168.286103,
+   "min": 4167.272491,
+   "max": 4169.731771,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.32339
+   ],
+   "median": 1.32339,
+   "min": 1.32339,
+   "max": 1.32339,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.789773
+   ],
+   "median": 2.789773,
+   "min": 2.789773,
+   "max": 2.789773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.409091
+   ],
+   "median": 3.409091,
+   "min": 3.409091,
+   "max": 3.409091,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3466.228989,
+    3466.827296,
+    3467.653527,
+    3467.339252,
+    3467.646188,
+    3468.02545,
+    3467.871804
+   ],
+   "median": 3467.646188,
+   "min": 3466.228989,
+   "max": 3468.02545,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.331262
+   ],
+   "median": 1.331262,
+   "min": 1.331262,
+   "max": 1.331262,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.803977
+   ],
+   "median": 2.803977,
+   "min": 2.803977,
+   "max": 2.803977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.386364
+   ],
+   "median": 3.386364,
+   "min": 3.386364,
+   "max": 3.386364,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3270.69117,
+    3270.110914,
+    3269.221354,
+    3268.74053,
+    3268.699574,
+    3269.200758,
+    3269.706558
+   ],
+   "median": 3269.221354,
+   "min": 3268.699574,
+   "max": 3270.69117,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124645
+   ],
+   "median": 1.124645,
+   "min": 1.124645,
+   "max": 1.124645,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.92803
+   ],
+   "median": 1.92803,
+   "min": 1.92803,
+   "max": 1.92803,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.219697
+   ],
+   "median": 2.219697,
+   "min": 2.219697,
+   "max": 2.219697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2381.662464,
+    2382.365767,
+    2384.646544,
+    2382.727154,
+    2382.610973,
+    2385.075462,
+    2385.201054
+   ],
+   "median": 2382.727154,
+   "min": 2381.662464,
+   "max": 2385.201054,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124704
+   ],
+   "median": 1.124704,
+   "min": 1.124704,
+   "max": 1.124704,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.932765
+   ],
+   "median": 1.932765,
+   "min": 1.932765,
+   "max": 1.932765,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.234848
+   ],
+   "median": 2.234848,
+   "min": 2.234848,
+   "max": 2.234848,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4045.504616,
+    4043.606652,
+    4046.734612,
+    4045.241241,
+    4045.575639,
+    4045.951941,
+    4045.966264
+   ],
+   "median": 4045.575639,
+   "min": 4043.606652,
+   "max": 4046.734612,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.32339
+   ],
+   "median": 1.32339,
+   "min": 1.32339,
+   "max": 1.32339,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.789773
+   ],
+   "median": 2.789773,
+   "min": 2.789773,
+   "max": 2.789773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.409091
+   ],
+   "median": 3.409091,
+   "min": 3.409091,
+   "max": 3.409091,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3470.407611,
+    3469.313802,
+    3470.520064,
+    3471.315459,
+    3470.71875,
+    3470.282375,
+    3468.563269
+   ],
+   "median": 3470.407611,
+   "min": 3468.563269,
+   "max": 3471.315459,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.331262
+   ],
+   "median": 1.331262,
+   "min": 1.331262,
+   "max": 1.331262,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.803977
+   ],
+   "median": 2.803977,
+   "min": 2.803977,
+   "max": 2.803977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.386364
+   ],
+   "median": 3.386364,
+   "min": 3.386364,
+   "max": 3.386364,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2703.860322,
+    2705.396307,
+    2706.252131,
+    2705.630919,
+    2705.484967,
+    2704.441643,
+    2706.025805
+   ],
+   "median": 2705.484967,
+   "min": 2703.860322,
+   "max": 2706.252131,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124645
+   ],
+   "median": 1.124645,
+   "min": 1.124645,
+   "max": 1.124645,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.92803
+   ],
+   "median": 1.92803,
+   "min": 1.92803,
+   "max": 1.92803,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.219697
+   ],
+   "median": 2.219697,
+   "min": 2.219697,
+   "max": 2.219697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2330.377308,
+    2332.671816,
+    2332.6991,
+    2328.753018,
+    2332.220052,
+    2334.747869,
+    2333.568537
+   ],
+   "median": 2332.671816,
+   "min": 2328.753018,
+   "max": 2334.747869,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124704
+   ],
+   "median": 1.124704,
+   "min": 1.124704,
+   "max": 1.124704,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.932765
+   ],
+   "median": 1.932765,
+   "min": 1.932765,
+   "max": 1.932765,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.234848
+   ],
+   "median": 2.234848,
+   "min": 2.234848,
+   "max": 2.234848,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4920.884115,
+    4920.613518,
+    4919.247869,
+    4919.584754,
+    4918.779356,
+    4918.605469,
+    4919.859375
+   ],
+   "median": 4919.584754,
+   "min": 4918.605469,
+   "max": 4920.884115,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.32339
+   ],
+   "median": 1.32339,
+   "min": 1.32339,
+   "max": 1.32339,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.789773
+   ],
+   "median": 2.789773,
+   "min": 2.789773,
+   "max": 2.789773,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.409091
+   ],
+   "median": 3.409091,
+   "min": 3.409091,
+   "max": 3.409091,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3838.359967,
+    3838.374231,
+    3837.908736,
+    3839.504439,
+    3839.428445,
+    3839.029001,
+    3841.721473
+   ],
+   "median": 3839.029001,
+   "min": 3837.908736,
+   "max": 3841.721473,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.331262
+   ],
+   "median": 1.331262,
+   "min": 1.331262,
+   "max": 1.331262,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    2.803977
+   ],
+   "median": 2.803977,
+   "min": 2.803977,
+   "max": 2.803977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    3.386364
+   ],
+   "median": 3.386364,
+   "min": 3.386364,
+   "max": 3.386364,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 1.5, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2914.520005,
+    2916.076349,
+    2914.333807,
+    2913.715672,
+    2914.801255,
+    2914.163234,
+    2913.325994
+   ],
+   "median": 2914.333807,
+   "min": 2913.325994,
+   "max": 2916.076349,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124645
+   ],
+   "median": 1.124645,
+   "min": 1.124645,
+   "max": 1.124645,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.92803
+   ],
+   "median": 1.92803,
+   "min": 1.92803,
+   "max": 1.92803,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.219697
+   ],
+   "median": 2.219697,
+   "min": 2.219697,
+   "max": 2.219697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 1 warpgroup a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2405.257812,
+    2406.066288,
+    2407.007457,
+    2405.177912,
+    2406.488045,
+    2406.547467,
+    2405.661636
+   ],
+   "median": 2406.066288,
+   "min": 2405.177912,
+   "max": 2407.007457,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the mean",
+   "unit": "steps",
+   "samples": [
+    1.124704
+   ],
+   "median": 1.124704,
+   "min": 1.124704,
+   "max": 1.124704,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a row, the most",
+   "unit": "steps",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a warp (its 16 rows' vote), the mean",
+   "unit": "steps",
+   "samples": [
+    1.932765
+   ],
+   "median": 1.932765,
+   "min": 1.932765,
+   "max": 1.932765,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: steps a block (its 4 warps' most), the mean",
+   "unit": "steps",
+   "samples": [
+    2.234848
+   ],
+   "median": 2.234848,
+   "min": 2.234848,
+   "max": 2.234848,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "alpha 2, five times the scale, 2 warpgroups a CTA, both rows interleaved, the closed form IEEE: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void newton_row::solve<(int)0, (int)2, (int)2>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 155,
+   "ops": {
+    "FADD": 520,
+    "FMNMX": 258,
+    "FFMA": 147,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "LOP3.LUT": 24,
+    "BRA": 23,
+    "MOV": 16,
+    "SHFL.BFLY": 16,
+    "IADD3": 15
+   }
+  },
+  "void newton_row::solve<(int)0, (int)1, (int)2>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 155,
+   "ops": {
+    "FADD": 520,
+    "FMNMX": 258,
+    "FFMA": 147,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "LOP3.LUT": 24,
+    "BRA": 23,
+    "IADD3": 16,
+    "MOV": 16,
+    "SHFL.BFLY": 16
+   }
+  },
+  "void newton_row::solve<(int)1, (int)2, (int)2>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 159,
+   "ops": {
+    "FADD": 535,
+    "FFMA": 290,
+    "FMNMX": 260,
+    "FMUL": 139,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "BRA": 30,
+    "LOP3.LUT": 25,
+    "MOV": 20,
+    "SHFL.BFLY": 20
+   }
+  },
+  "void newton_row::solve<(int)1, (int)1, (int)2>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 159,
+   "ops": {
+    "FADD": 535,
+    "FFMA": 290,
+    "FMNMX": 260,
+    "FMUL": 139,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "BRA": 30,
+    "LOP3.LUT": 25,
+    "MOV": 20,
+    "SHFL.BFLY": 20
+   }
+  },
+  "void newton_row::solve<(int)0, (int)2, (int)1>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 151,
+   "ops": {
+    "FADD": 520,
+    "FMNMX": 258,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FFMA": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 16,
+    "NOP": 9,
+    "LOP3.LUT": 7,
+    "FMUL": 6,
+    "ULDC.64": 5
+   }
+  },
+  "void newton_row::solve<(int)0, (int)1, (int)1>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 151,
+   "ops": {
+    "FADD": 520,
+    "FMNMX": 258,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FFMA": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 16,
+    "NOP": 9,
+    "LOP3.LUT": 7,
+    "FMUL": 6,
+    "ULDC.64": 5
+   }
+  },
+  "void newton_row::solve<(int)1, (int)2, (int)1>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 157,
+   "ops": {
+    "FADD": 535,
+    "FFMA": 264,
+    "FMNMX": 260,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 20,
+    "FSEL": 10,
+    "NOP": 8,
+    "LOP3.LUT": 7
+   }
+  },
+  "void newton_row::solve<(int)1, (int)1, (int)1>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 157,
+   "ops": {
+    "FADD": 535,
+    "FFMA": 264,
+    "FMNMX": 260,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 20,
+    "FSEL": 10,
+    "NOP": 8,
+    "LOP3.LUT": 7
+   }
+  },
+  "void newton_row::solve<(int)0, (int)2, (int)0>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 149,
+   "ops": {
+    "FADD": 518,
+    "FMNMX": 258,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FFMA": 128,
+    "FSETP.GE.AND": 126,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 16,
+    "NOP": 13,
+    "LOP3.LUT": 7,
+    "MOV": 7,
+    "FMUL": 6
+   }
+  },
+  "void newton_row::solve<(int)0, (int)1, (int)0>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 149,
+   "ops": {
+    "FADD": 518,
+    "FMNMX": 258,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FFMA": 128,
+    "FSETP.GE.AND": 126,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 16,
+    "NOP": 13,
+    "LOP3.LUT": 7,
+    "MOV": 7,
+    "FMUL": 6
+   }
+  },
+  "void newton_row::solve<(int)1, (int)2, (int)0>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 154,
+   "ops": {
+    "FADD": 531,
+    "FFMA": 264,
+    "FMNMX": 260,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 126,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 20,
+    "NOP": 11,
+    "LOP3.LUT": 7,
+    "FSEL": 6
+   }
+  },
+  "void newton_row::solve<(int)1, (int)1, (int)0>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 154,
+   "ops": {
+    "FADD": 531,
+    "FFMA": 264,
+    "FMNMX": 260,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 126,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 20,
+    "NOP": 11,
+    "LOP3.LUT": 7,
+    "FSEL": 6
+   }
+  }
+ },
+ "counters": {
+  "solve<1,1,0>": {
+   "hmma": 2112,
+   "imma": 0,
+   "inst": 3029934,
+   "alu": 999896,
+   "fma": 1850964,
+   "fmaheavy": 513448,
+   "xu": 17700,
+   "wavefronts": 40680,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 507732,
+   "elapsed": 35590.23,
+   "elapsed_sum": 4697910,
+   "busy_issue": 16.13,
+   "busy_alu": 10.64,
+   "busy_fma": 9.85,
+   "busy_fmaheavy": 5.47,
+   "stalls": {
+    "long_scoreboard": 36.37,
+    "short_scoreboard": 1.63,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 5.48,
+    "not_selected": 0,
+    "lg_throttle": 15.67,
+    "dispatch_stall": 1.72,
+    "branch_resolving": 0.16,
+    "no_instruction": 5.06,
+    "membar": 0,
+    "drain": 4.75,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.85,
+    "misc": 5.62
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1,2,0>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 6078810,
+   "alu": 2004984,
+   "fma": 3715260,
+   "fmaheavy": 1077073,
+   "xu": 35532,
+   "wavefronts": 81646,
+   "conflicts": 22,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1040549,
+   "elapsed": 69153.27,
+   "elapsed_sum": 9128232,
+   "busy_issue": 16.66,
+   "busy_alu": 10.98,
+   "busy_fma": 10.18,
+   "busy_fmaheavy": 5.91,
+   "stalls": {
+    "long_scoreboard": 39.22,
+    "short_scoreboard": 1.99,
+    "mio_throttle": 0.3,
+    "math_pipe_throttle": 1.11,
+    "barrier": 0,
+    "wait": 2.99,
+    "not_selected": 8.32,
+    "lg_throttle": 29.59,
+    "dispatch_stall": 2,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.28,
+    "membar": 0,
+    "drain": 2.64,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.37,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,1,0>": {
+   "hmma": 2112,
+   "imma": 0,
+   "inst": 1981089,
+   "alu": 795102,
+   "fma": 1037916,
+   "fmaheavy": 67005,
+   "xu": 4554,
+   "wavefronts": 23497,
+   "conflicts": 1,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 507116,
+   "elapsed": 31972.52,
+   "elapsed_sum": 4220372,
+   "busy_issue": 11.74,
+   "busy_alu": 9.42,
+   "busy_fma": 6.15,
+   "busy_fmaheavy": 0.8,
+   "stalls": {
+    "long_scoreboard": 35.07,
+    "short_scoreboard": 2.41,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 8.51,
+    "not_selected": 0,
+    "lg_throttle": 20.14,
+    "dispatch_stall": 0.03,
+    "branch_resolving": 0.16,
+    "no_instruction": 3.88,
+    "membar": 0,
+    "drain": 4.86,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.17,
+    "misc": 6.35
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,2,0>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 3958068,
+   "alu": 1587480,
+   "fma": 2074512,
+   "fmaheavy": 556676,
+   "xu": 9096,
+   "wavefronts": 46963,
+   "conflicts": 19,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1015329,
+   "elapsed": 59020.29,
+   "elapsed_sum": 7790678,
+   "busy_issue": 12.71,
+   "busy_alu": 10.19,
+   "busy_fma": 6.67,
+   "busy_fmaheavy": 3.59,
+   "stalls": {
+    "long_scoreboard": 32.21,
+    "short_scoreboard": 3.61,
+    "mio_throttle": 1.04,
+    "math_pipe_throttle": 0.61,
+    "barrier": 0,
+    "wait": 4.85,
+    "not_selected": 4.4,
+    "lg_throttle": 36.45,
+    "dispatch_stall": 0.25,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.17,
+    "membar": 0,
+    "drain": 2.77,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.42,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1,1,1>": {
+   "hmma": 2112,
+   "imma": 0,
+   "inst": 3062384,
+   "alu": 1020546,
+   "fma": 1862764,
+   "fmaheavy": 490176,
+   "xu": 17700,
+   "wavefronts": 40683,
+   "conflicts": 3,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 513091,
+   "elapsed": 34233.44,
+   "elapsed_sum": 4518814,
+   "busy_issue": 16.95,
+   "busy_alu": 11.29,
+   "busy_fma": 10.31,
+   "busy_fmaheavy": 5.43,
+   "stalls": {
+    "long_scoreboard": 40.52,
+    "short_scoreboard": 1.61,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 4.35,
+    "not_selected": 0,
+    "lg_throttle": 18.15,
+    "dispatch_stall": 0.68,
+    "branch_resolving": 0.16,
+    "no_instruction": 4.94,
+    "membar": 0,
+    "drain": 4.8,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.56,
+    "misc": 5.24
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1,2,1>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 6143952,
+   "alu": 2046438,
+   "fma": 3738948,
+   "fmaheavy": 1023440,
+   "xu": 35532,
+   "wavefronts": 81644,
+   "conflicts": 20,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1042986,
+   "elapsed": 63341.79,
+   "elapsed_sum": 8361116,
+   "busy_issue": 18.38,
+   "busy_alu": 12.24,
+   "busy_fma": 11.19,
+   "busy_fmaheavy": 6.13,
+   "stalls": {
+    "long_scoreboard": 38.07,
+    "short_scoreboard": 1.96,
+    "mio_throttle": 0.39,
+    "math_pipe_throttle": 1.1,
+    "barrier": 0,
+    "wait": 2.29,
+    "not_selected": 8.48,
+    "lg_throttle": 29.66,
+    "dispatch_stall": 0.72,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.32,
+    "membar": 0,
+    "drain": 2.61,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.38,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,1,1>": {
+   "hmma": 1584,
+   "imma": 0,
+   "inst": 1991946,
+   "alu": 801933,
+   "fma": 1042470,
+   "fmaheavy": 249809,
+   "xu": 4554,
+   "wavefronts": 23503,
+   "conflicts": 7,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 512289,
+   "elapsed": 31692.56,
+   "elapsed_sum": 4183418,
+   "busy_issue": 11.91,
+   "busy_alu": 9.58,
+   "busy_fma": 6.23,
+   "busy_fmaheavy": 2.99,
+   "stalls": {
+    "long_scoreboard": 37.59,
+    "short_scoreboard": 2.14,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 4.5,
+    "not_selected": 0,
+    "lg_throttle": 21.7,
+    "dispatch_stall": 0.04,
+    "branch_resolving": 0.17,
+    "no_instruction": 5.85,
+    "membar": 0,
+    "drain": 5.36,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.06,
+    "misc": 7.08
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,2,1>": {
+   "hmma": 3168,
+   "imma": 0,
+   "inst": 3979752,
+   "alu": 1601124,
+   "fma": 2083608,
+   "fmaheavy": 518028,
+   "xu": 9096,
+   "wavefronts": 46964,
+   "conflicts": 20,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1040031,
+   "elapsed": 58928.85,
+   "elapsed_sum": 7778608,
+   "busy_issue": 12.8,
+   "busy_alu": 10.29,
+   "busy_fma": 6.7,
+   "busy_fmaheavy": 3.34,
+   "stalls": {
+    "long_scoreboard": 29.86,
+    "short_scoreboard": 2.61,
+    "mio_throttle": 0.74,
+    "math_pipe_throttle": 1.02,
+    "barrier": 0,
+    "wait": 2.18,
+    "not_selected": 5.57,
+    "lg_throttle": 33.62,
+    "dispatch_stall": 0.05,
+    "branch_resolving": 0.08,
+    "no_instruction": 1.16,
+    "membar": 0,
+    "drain": 2.33,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.44,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1,1,2>": {
+   "hmma": 4911,
+   "imma": 0,
+   "inst": 3139221,
+   "alu": 1021914,
+   "fma": 1883496,
+   "fmaheavy": 573459,
+   "xu": 23600,
+   "wavefronts": 40693,
+   "conflicts": 13,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 514111,
+   "elapsed": 35546.14,
+   "elapsed_sum": 4692090,
+   "busy_issue": 16.73,
+   "busy_alu": 10.89,
+   "busy_fma": 10.04,
+   "busy_fmaheavy": 6.12,
+   "stalls": {
+    "long_scoreboard": 34.66,
+    "short_scoreboard": 2.32,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 8.27,
+    "not_selected": 0,
+    "lg_throttle": 14.78,
+    "dispatch_stall": 0.16,
+    "branch_resolving": 1.83,
+    "no_instruction": 4.8,
+    "membar": 0,
+    "drain": 4.41,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.53,
+    "misc": 5.5
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1,2,2>": {
+   "hmma": 9827,
+   "imma": 0,
+   "inst": 6298146,
+   "alu": 2049135,
+   "fma": 3780624,
+   "fmaheavy": 1190020,
+   "xu": 47376,
+   "wavefronts": 82006,
+   "conflicts": 382,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1050171,
+   "elapsed": 64550.95,
+   "elapsed_sum": 8520726,
+   "busy_issue": 18.49,
+   "busy_alu": 12.02,
+   "busy_fma": 11.1,
+   "busy_fmaheavy": 7,
+   "stalls": {
+    "long_scoreboard": 38.74,
+    "short_scoreboard": 2.17,
+    "mio_throttle": 0.44,
+    "math_pipe_throttle": 1.49,
+    "barrier": 0,
+    "wait": 4.42,
+    "not_selected": 7.35,
+    "lg_throttle": 29.44,
+    "dispatch_stall": 0.2,
+    "branch_resolving": 1.02,
+    "no_instruction": 1.72,
+    "membar": 0,
+    "drain": 2.55,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.37,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,1,2>": {
+   "hmma": 2112,
+   "imma": 0,
+   "inst": 2017521,
+   "alu": 799656,
+   "fma": 1051578,
+   "fmaheavy": 210724,
+   "xu": 9108,
+   "wavefronts": 23497,
+   "conflicts": 1,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 519882,
+   "elapsed": 31858.29,
+   "elapsed_sum": 4205294,
+   "busy_issue": 12,
+   "busy_alu": 9.51,
+   "busy_fma": 6.25,
+   "busy_fmaheavy": 2.51,
+   "stalls": {
+    "long_scoreboard": 38.36,
+    "short_scoreboard": 1.73,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 5.63,
+    "not_selected": 0,
+    "lg_throttle": 22.2,
+    "dispatch_stall": 0.04,
+    "branch_resolving": 0.57,
+    "no_instruction": 5.78,
+    "membar": 0,
+    "drain": 5.2,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.83,
+    "misc": 5.49
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<0,2,2>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 4030836,
+   "alu": 1596576,
+   "fma": 2101800,
+   "fmaheavy": 445353,
+   "xu": 18192,
+   "wavefronts": 46964,
+   "conflicts": 20,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1038927,
+   "elapsed": 56487.32,
+   "elapsed_sum": 7456326,
+   "busy_issue": 13.53,
+   "busy_alu": 10.71,
+   "busy_fma": 7.05,
+   "busy_fmaheavy": 3,
+   "stalls": {
+    "long_scoreboard": 35.36,
+    "short_scoreboard": 1.94,
+    "mio_throttle": 0.41,
+    "math_pipe_throttle": 1.25,
+    "barrier": 0,
+    "wait": 2.98,
+    "not_selected": 5.76,
+    "lg_throttle": 36.89,
+    "dispatch_stall": 0.05,
+    "branch_resolving": 0.32,
+    "no_instruction": 1.25,
+    "membar": 0,
+    "drain": 2.5,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.38,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

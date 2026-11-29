@@ -1,0 +1,20 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "lts__t_sector_op_read_hit_rate.pct": 19.49
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void pack<1>(long long *, const float *, unsigned int *, float, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void pack<1>(long long *, const float *, unsigned int *, float, int)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void pack<1>(long long *, const float *, unsigned int *, float, int)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum": 91,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 5292,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_atom.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 2112,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 2204,
+     "l1tex__m_xbar2l1tex_read_bytes_mem_lg_op_ld.sum": 8650752,
+     "lts__t_requests_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 270336,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 8718,
+     "sass__inst_executed_per_opcode": 328416,
+     "sm__cycles_elapsed.avg": 13291.71,
+     "sm__cycles_elapsed.sum": 1754506,
+     "sm__inst_executed_pipe_alu.sum": 264528,
+     "sm__inst_executed_pipe_fma.sum": 13728,
+     "sm__inst_executed_pipe_fmaheavy.sum": 13728,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0,
+     "sm__inst_executed_pipe_xu.sum": 0,
+     "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed": 7.54,
+     "sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_elapsed": 0.22,
+     "sm__pipe_fmaheavy_cycles_active.avg.pct_of_peak_sustained_elapsed": 0.44,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_access.sum": 0,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_bypass.sum": 0,
+     "sm__sass_inst_executed_op_shared_atom.sum": 0,
+     "sm__sass_inst_executed_op_shared_st.sum": 528,
+     "smsp__inst_executed.sum": 328416,
+     "smsp__issue_active.avg.pct_of_peak_sustained_elapsed": 4.72,
+     "smsp__warp_issue_stalled_barrier_per_warp_active.pct": 1.39,
+     "smsp__warp_issue_stalled_branch_resolving_per_warp_active.pct": 0.19,
+     "smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct": 0.07,
+     "smsp__warp_issue_stalled_drain_per_warp_active.pct": 0.33,
+     "smsp__warp_issue_stalled_imc_miss_per_warp_active.pct": 3.52,
+     "smsp__warp_issue_stalled_lg_throttle_per_warp_active.pct": 12.13,
+     "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": 51.61,
+     "smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_membar_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_misc_per_warp_active.pct": 8.6,
+     "smsp__warp_issue_stalled_no_instruction_per_warp_active.pct": 3.39,
+     "smsp__warp_issue_stalled_not_selected_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": 2.58,
+     "smsp__warp_issue_stalled_sleeping_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_wait_per_warp_active.pct": 8.96
+    },
+    "instances": {
+     "sass__inst_executed_per_opcode": {
+      "VOTE": 67584,
+      "FSETP": 67584,
+      "LOP3": 34848,
+      "SEL": 33792,
+      "LDG": 33792,
+      "LEA": 27984,
+      "ISETP": 18480,
+      "IMAD": 12672,
+      "SHF": 10032,
+      "STG": 3168,
+      "PRMT": 3168,
+      "ULDC": 2640,
+      "LDC": 1584,
+      "VIADD": 1056,
+      "UMOV": 1056,
+      "S2R": 1056,
+      "LDS": 1056,
+      "EXIT": 1056,
+      "CS2R": 1056,
+      "BRA": 1056,
+      "BAR": 1056,
+      "USHF": 528,
+      "ULEA": 528,
+      "UIADD3": 528,
+      "STS": 528,
+      "S2UR": 528
+     }
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

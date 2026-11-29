@@ -1,0 +1,304 @@
+{
+ "experiment": "mask_pack",
+ "question": "the producer writes a level-side's mask as 32-token words, a bit the u8 digit is nonzero, from the epilogue's registers: what does the packer cost a 64-token block of 256 digits laid in a `wgmma` m64n256 accumulator (a thread's `d[4 q + 2 j + i]` is row `16 w + g + 8 j`, column `8 q + 2 t + i`)?",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "256 columns, 10% of digits nonzero",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "256 columns, 50% of digits nonzero",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "256 columns, 100% of digits nonzero",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "256 columns, 10% of digits nonzero, the halves double-buffered",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "256 columns, 50% of digits nonzero, the halves double-buffered",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  },
+  {
+   "lab": "check",
+   "variant": "256 columns, 100% of digits nonzero, the halves double-buffered",
+   "ok": true,
+   "detail": "0 of 67584 mask words differ"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T19:28:35+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "256 columns, 10% of digits nonzero: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1129.925101,
+    1130.156132,
+    1130.554924,
+    1130.857481,
+    1132.152876,
+    1130.42732,
+    1130.229818
+   ],
+   "median": 1130.42732,
+   "min": 1129.925101,
+   "max": 1132.152876,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "256 columns, 50% of digits nonzero: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1130.165098,
+    1130.294656,
+    1130.902462,
+    1132.090939,
+    1130.350408,
+    1130.177912,
+    1130.87571
+   ],
+   "median": 1130.350408,
+   "min": 1130.165098,
+   "max": 1132.090939,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "256 columns, 100% of digits nonzero: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1130.551166,
+    1130.822029,
+    1131.939335,
+    1130.371449,
+    1130.275894,
+    1130.963838,
+    1132.093691
+   ],
+   "median": 1130.822029,
+   "min": 1130.275894,
+   "max": 1132.093691,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "256 columns, 10% of digits nonzero, the halves double-buffered: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1094.487275,
+    1096.097656,
+    1094.191347,
+    1095.655895,
+    1094.137133,
+    1095.775598,
+    1094.328421
+   ],
+   "median": 1094.487275,
+   "min": 1094.137133,
+   "max": 1096.097656,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "256 columns, 50% of digits nonzero, the halves double-buffered: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1095.843158,
+    1094.280451,
+    1094.92877,
+    1094.350408,
+    1095.829102,
+    1094.116241,
+    1095.183179
+   ],
+   "median": 1094.92877,
+   "min": 1094.116241,
+   "max": 1095.843158,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "256 columns, 100% of digits nonzero, the halves double-buffered: a 64-token block",
+   "unit": "cycles a block",
+   "samples": [
+    1094.234168,
+    1094.864317,
+    1094.118993,
+    1095.836293,
+    1094.094076,
+    1095.662731,
+    1094.140536
+   ],
+   "median": 1094.234168,
+   "min": 1094.094076,
+   "max": 1095.836293,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void mask_pack::pack<(int)2>(long long *, const float *, unsigned int *, float, int)": {
+   "regs": 163,
+   "ops": {
+    "FSETP.GT.AND": 128,
+    "VOTE.ANY": 128,
+    "LOP3.LUT": 64,
+    "LDG.E.64": 64,
+    "SEL": 64,
+    "LEA.HI": 48,
+    "ISETP.NE.AND": 33,
+    "IMAD": 15,
+    "SHF.R.U32.HI": 13,
+    "NOP": 11,
+    "PRMT": 6,
+    "SHF.R.S32.HI": 4
+   }
+  },
+  "void mask_pack::pack<(int)1>(long long *, const float *, unsigned int *, float, int)": {
+   "regs": 162,
+   "ops": {
+    "FSETP.GT.AND": 128,
+    "VOTE.ANY": 128,
+    "LOP3.LUT": 66,
+    "LDG.E.64": 64,
+    "SEL": 64,
+    "LEA.HI": 48,
+    "ISETP.NE.AND": 33,
+    "IMAD": 14,
+    "SHF.R.U32.HI": 13,
+    "NOP": 9,
+    "IMAD.SHL.U32": 6,
+    "PRMT": 6
+   }
+  }
+ },
+ "counters": {
+  "pack<1>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 328416,
+   "alu": 264528,
+   "fma": 13728,
+   "fmaheavy": 13728,
+   "xu": 0,
+   "wavefronts": 5310,
+   "conflicts": 105,
+   "load_wavefronts": 2112,
+   "stores": 528,
+   "store_wavefronts": 2187,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 8713,
+   "elapsed": 12992.17,
+   "elapsed_sum": 1714966,
+   "busy_issue": 4.83,
+   "busy_alu": 7.71,
+   "busy_fma": 0.22,
+   "busy_fmaheavy": 0.45,
+   "stalls": {
+    "long_scoreboard": 52.17,
+    "short_scoreboard": 2.52,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 1.33,
+    "wait": 8.92,
+    "not_selected": 0,
+    "lg_throttle": 12.34,
+    "dispatch_stall": 0.07,
+    "branch_resolving": 0.19,
+    "no_instruction": 3.6,
+    "membar": 0,
+    "drain": 0.33,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 2.85,
+    "misc": 8.68
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "pack<2>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 327360,
+   "alu": 264000,
+   "fma": 12144,
+   "fmaheavy": 12144,
+   "xu": 0,
+   "wavefronts": 5092,
+   "conflicts": 84,
+   "load_wavefronts": 2112,
+   "stores": 528,
+   "store_wavefronts": 2198,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 8650752,
+   "l2_read": 270336,
+   "red_requests": 0,
+   "l2_write": 8714,
+   "elapsed": 13335.64,
+   "elapsed_sum": 1760304,
+   "busy_issue": 4.69,
+   "busy_alu": 7.5,
+   "busy_fma": 0.19,
+   "busy_fmaheavy": 0.39,
+   "stalls": {
+    "long_scoreboard": 51.65,
+    "short_scoreboard": 2.35,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0.86,
+    "wait": 8.83,
+    "not_selected": 0,
+    "lg_throttle": 12.64,
+    "dispatch_stall": 0.1,
+    "branch_resolving": 0.18,
+    "no_instruction": 4.48,
+    "membar": 0,
+    "drain": 0.33,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 3.37,
+    "misc": 7.8
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "format": 2,
+ "key": "10b122a37a56896315548f66",
+ "label": "@fsla//measure/lab:carry_carve.run",
+ "ok": true,
+ "output": "20261129T184046Z-772263-22500115/output.json",
+ "parts": [
+  "profile/launch0.run.manifest.json",
+  "profile/launch1.run.manifest.json",
+  "profile/launch10.run.manifest.json",
+  "profile/launch11.run.manifest.json",
+  "profile/launch12.run.manifest.json",
+  "profile/launch13.run.manifest.json",
+  "profile/launch14.run.manifest.json",
+  "profile/launch15.run.manifest.json",
+  "profile/launch16.run.manifest.json",
+  "profile/launch17.run.manifest.json",
+  "profile/launch18.run.manifest.json",
+  "profile/launch19.run.manifest.json",
+  "profile/launch2.run.manifest.json",
+  "profile/launch20.run.manifest.json",
+  "profile/launch21.run.manifest.json",
+  "profile/launch22.run.manifest.json",
+  "profile/launch23.run.manifest.json",
+  "profile/launch3.run.manifest.json",
+  "profile/launch4.run.manifest.json",
+  "profile/launch5.run.manifest.json",
+  "profile/launch6.run.manifest.json",
+  "profile/launch7.run.manifest.json",
+  "profile/launch8.run.manifest.json",
+  "profile/launch9.run.manifest.json"
+ ],
+ "provenance": {
+  "binary": "1a154bbc5cc512925ef0f3de7322d4b828eb93213e09291fc5c87eb0f9765868",
+  "checkouts": {
+   "fsla": {
+    "branch": "t143-plan-idle",
+    "checkout": "t143-plan",
+    "diff_sha256": null,
+    "git_sha": "ee4f83f24af49323d4ed14ede89ede7f826429ff"
+   }
+  },
+  "device": "NVIDIA H100 80GB HBM3",
+  "driver": "580.196.07",
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {},
+  "run": "20261129T184046Z-772263-22500115",
+  "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0"
+ },
+ "run": "20261129T184046Z-772263-22500115",
+ "semantics": {
+  "arch": "sm_90a",
+  "experiment": "carry_carve",
+  "kind": "run"
+ },
+ "utc": "2026-11-29T18:41:20Z",
+ "wall_s": null
+}

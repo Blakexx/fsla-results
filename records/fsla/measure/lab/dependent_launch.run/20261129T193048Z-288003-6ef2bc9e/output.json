@@ -1,0 +1,300 @@
+{
+ "experiment": "dependent_launch",
+ "question": "the producer's launch is followed by the op's, which reads what it wrote. What does PROGRAMMATIC DEPENDENT LAUNCH save a pair of dependent kernels -- the second launched with the attribute, its prologue (what it reads that the first does not write) run while the first drains, then `griddepcontrol.wait` before it reads the first's outputs; the first `griddepcontrol.launch_dependents` at its top or after its writes -- against the two launched plainly?",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "two plain launches",
+   "ok": true,
+   "detail": "0 of 33792 folds differ"
+  },
+  {
+   "lab": "check",
+   "variant": "the second launched dependent (griddepcontrol)",
+   "ok": true,
+   "detail": "0 of 33792 folds differ"
+  },
+  {
+   "lab": "check",
+   "variant": "the second launched dependent, the first's trigger after its writes",
+   "ok": true,
+   "detail": "0 of 33792 folds differ"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T19:30:48+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "two plain launches: a pair",
+   "unit": "microseconds a pair",
+   "samples": [
+    7.837,
+    7.834,
+    7.8615,
+    7.8565,
+    7.8395,
+    7.846,
+    7.851
+   ],
+   "median": 7.846,
+   "min": 7.834,
+   "max": 7.8615,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the second launched dependent (griddepcontrol): a pair",
+   "unit": "microseconds a pair",
+   "samples": [
+    9.0405,
+    9.03,
+    9.0505,
+    9.046,
+    9.055,
+    9.044,
+    9.0255
+   ],
+   "median": 9.044,
+   "min": 9.0255,
+   "max": 9.055,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the second launched dependent, the first's trigger after its writes: a pair",
+   "unit": "microseconds a pair",
+   "samples": [
+    9.0595,
+    9.05,
+    9.0265,
+    9.05,
+    9.019,
+    9.068,
+    9.0305
+   ],
+   "median": 9.05,
+   "min": 9.019,
+   "max": 9.068,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void dependent_launch::first<(int)1>(uint4 *, unsigned int)": {
+   "regs": 38,
+   "ops": {
+    "VIADD": 32,
+    "IADD3": 31,
+    "STG.E.128": 16,
+    "NOP": 10,
+    "S2R": 2,
+    "ULDC.64": 2,
+    "LEA": 2,
+    "LDC": 1,
+    "HFMA2.MMA": 1,
+    "ULDC": 1,
+    "IMAD": 1,
+    "IMAD.WIDE.U32": 1
+   }
+  },
+  "void dependent_launch::first<(int)0>(uint4 *, unsigned int)": {
+   "regs": 38,
+   "ops": {
+    "VIADD": 32,
+    "IADD3": 31,
+    "STG.E.128": 16,
+    "NOP": 10,
+    "ULDC.64": 2,
+    "S2R": 2,
+    "LEA": 2,
+    "LDC": 1,
+    "HFMA2.MMA": 1,
+    "ULDC": 1,
+    "PREEXIT": 1,
+    "IMAD": 1
+   }
+  },
+  "dependent_launch::second(const uint4 *, const uint4 *, unsigned int *)": {
+   "regs": 47,
+   "ops": {
+    "LDG.E": 32,
+    "LOP3.LUT": 24,
+    "IMAD": 23,
+    "NOP": 11,
+    "LDG.E.128": 8,
+    "STS.128": 8,
+    "LDS": 8,
+    "LEA": 5,
+    "VIADD": 5,
+    "IADD3": 5,
+    "ULDC.64": 3,
+    "IMAD.WIDE.U32": 3
+   }
+  }
+ },
+ "counters": {
+  "first<0>": {
+   "hmma": 1056,
+   "imma": 0,
+   "inst": 98208,
+   "alu": 35904,
+   "fma": 35904,
+   "fmaheavy": 35904,
+   "xu": 0,
+   "wavefronts": 1056,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 270336,
+   "elapsed": 8516.23,
+   "elapsed_sum": 1124142,
+   "busy_issue": 2.3,
+   "busy_alu": 1.6,
+   "busy_fma": 0.82,
+   "busy_fmaheavy": 1.64,
+   "stalls": {
+    "long_scoreboard": 21.26,
+    "short_scoreboard": 0.58,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0.35,
+    "barrier": 0,
+    "wait": 0.87,
+    "not_selected": 0.59,
+    "lg_throttle": 13.89,
+    "dispatch_stall": 0.1,
+    "branch_resolving": 0.24,
+    "no_instruction": 12.35,
+    "membar": 0,
+    "drain": 45.57,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 3.49,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "second": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 147840,
+   "alu": 38016,
+   "fma": 35904,
+   "fmaheavy": 35904,
+   "xu": 0,
+   "wavefronts": 68772,
+   "conflicts": 25344,
+   "load_wavefronts": 33792,
+   "stores": 8448,
+   "store_wavefronts": 33792,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 12976128,
+   "l2_read": 405504,
+   "red_requests": 0,
+   "l2_write": 4224,
+   "elapsed": 14774.55,
+   "elapsed_sum": 1950240,
+   "busy_issue": 1.95,
+   "busy_alu": 0.97,
+   "busy_fma": 0.5,
+   "busy_fmaheavy": 1,
+   "stalls": {
+    "long_scoreboard": 77.32,
+    "short_scoreboard": 0.44,
+    "mio_throttle": 1.9,
+    "math_pipe_throttle": 0.02,
+    "barrier": 5.04,
+    "wait": 2.62,
+    "not_selected": 0.37,
+    "lg_throttle": 2.3,
+    "dispatch_stall": 0.06,
+    "branch_resolving": 0.08,
+    "no_instruction": 2.53,
+    "membar": 0,
+    "drain": 0.23,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.59,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "first<1>": {
+   "hmma": 1056,
+   "imma": 0,
+   "inst": 98208,
+   "alu": 35904,
+   "fma": 35904,
+   "fmaheavy": 35904,
+   "xu": 0,
+   "wavefronts": 1056,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 270336,
+   "elapsed": 8476.11,
+   "elapsed_sum": 1118846,
+   "busy_issue": 2.27,
+   "busy_alu": 1.6,
+   "busy_fma": 0.83,
+   "busy_fmaheavy": 1.65,
+   "stalls": {
+    "long_scoreboard": 21.17,
+    "short_scoreboard": 0.73,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0.32,
+    "barrier": 0,
+    "wait": 0.92,
+    "not_selected": 0.55,
+    "lg_throttle": 13.94,
+    "dispatch_stall": 0.06,
+    "branch_resolving": 0.24,
+    "no_instruction": 9.84,
+    "membar": 0,
+    "drain": 45.74,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 3.92,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

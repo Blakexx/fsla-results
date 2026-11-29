@@ -1,0 +1,516 @@
+{
+ "experiment": "carry_carve",
+ "question": "what does the carry's carve cost on the device, once a call: the planning launch's search (csrc/fsla/src/carry_plan/carry_plan_kernel.cuh's `search_cta`, the work function's search of csrc/fsla/src/common/plan/carry_work.h) over every budget-filling box of a cell, in cycles of its one CTA of 512 threads?",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) alt 64K, 8 read heads, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 8 read heads, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) dense 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) alt 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) sparse 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) alt 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 16K, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 256K, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  },
+  {
+   "lab": "check",
+   "variant": "design at d_v 32, the whole search",
+   "ok": true,
+   "detail": "the record's box, folds' half, both tiles, stream and output line the host's search's, its cycles within 1e-9"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "ee4f83f24af49323d4ed14ede89ede7f826429ff",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T18:40:46+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    14337.0,
+    14435.0,
+    14336.0,
+    14329.0,
+    14317.0,
+    14331.0,
+    14317.0
+   ],
+   "median": 14331.0,
+   "min": 14317.0,
+   "max": 14435.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) alt 64K, 8 read heads, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    15571.0,
+    15625.0,
+    15547.0,
+    15546.0,
+    15560.0,
+    15618.0,
+    15575.0
+   ],
+   "median": 15571.0,
+   "min": 15546.0,
+   "max": 15625.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    13410.0,
+    13353.0,
+    13402.0,
+    13354.0,
+    13350.0,
+    13336.0,
+    13348.0
+   ],
+   "median": 13353.0,
+   "min": 13336.0,
+   "max": 13410.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 8 read heads, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    15574.0,
+    15486.0,
+    15479.0,
+    15477.0,
+    15533.0,
+    15466.0,
+    15590.0
+   ],
+   "median": 15486.0,
+   "min": 15466.0,
+   "max": 15590.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) dense 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    10759.0,
+    10699.0,
+    10747.0,
+    10696.0,
+    10708.0,
+    10765.0,
+    10698.0
+   ],
+   "median": 10708.0,
+   "min": 10696.0,
+   "max": 10765.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) alt 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    16349.0,
+    16372.0,
+    16308.0,
+    16402.0,
+    16269.0,
+    16305.0,
+    16305.0
+   ],
+   "median": 16308.0,
+   "min": 16269.0,
+   "max": 16402.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) sparse 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    19924.0,
+    20034.0,
+    20088.0,
+    19993.0,
+    20105.0,
+    20001.0,
+    20011.0
+   ],
+   "median": 20011.0,
+   "min": 19924.0,
+   "max": 20105.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) alt 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    34141.0,
+    34220.0,
+    34253.0,
+    34379.0,
+    34379.0,
+    34283.0,
+    34230.0
+   ],
+   "median": 34253.0,
+   "min": 34141.0,
+   "max": 34379.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    36548.0,
+    36524.0,
+    36235.0,
+    36379.0,
+    36577.0,
+    36441.0,
+    36449.0
+   ],
+   "median": 36449.0,
+   "min": 36235.0,
+   "max": 36577.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 16K, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    14331.0,
+    14330.0,
+    14329.0,
+    14284.0,
+    14332.0,
+    14312.0,
+    14329.0
+   ],
+   "median": 14329.0,
+   "min": 14284.0,
+   "max": 14332.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 256K, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    14325.0,
+    14317.0,
+    14333.0,
+    14320.0,
+    14335.0,
+    14328.0,
+    14336.0
+   ],
+   "median": 14328.0,
+   "min": 14317.0,
+   "max": 14336.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at d_v 32, the whole search",
+   "unit": "cycles a call's carve",
+   "samples": [
+    14233.0,
+    14216.0,
+    14250.0,
+    14200.0,
+    14237.0,
+    14222.0,
+    14254.0
+   ],
+   "median": 14233.0,
+   "min": 14200.0,
+   "max": 14254.0,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void carry_carve::search<(int)4>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *, long long *)": {
+   "regs": 121,
+   "ops": {
+    "IMAD": 733,
+    "SEL": 466,
+    "FSEL": 354,
+    "IMAD.MOV.U32": 330,
+    "LDS.64": 244,
+    "IMAD.MOV": 226,
+    "SHF.R.U32.HI": 216,
+    "LOP3.LUT": 203,
+    "DMUL": 200,
+    "DADD": 183,
+    "VOTE.ANY": 175,
+    "LEA": 173
+   }
+  },
+  "void carry_carve::search<(int)3>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *, long long *)": {
+   "regs": 127,
+   "ops": {
+    "IMAD": 707,
+    "SEL": 373,
+    "FSEL": 330,
+    "IMAD.MOV.U32": 289,
+    "LDS.64": 224,
+    "IMAD.MOV": 218,
+    "SHF.R.U32.HI": 208,
+    "IMAD.IADD": 191,
+    "DMUL": 189,
+    "DADD": 181,
+    "VOTE.ANY": 175,
+    "LOP3.LUT": 174
+   }
+  },
+  "void carry_carve::search<(int)2>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *, long long *)": {
+   "regs": 115,
+   "ops": {
+    "IMAD": 680,
+    "FSEL": 306,
+    "SEL": 274,
+    "IMAD.MOV.U32": 239,
+    "LDS.64": 205,
+    "IMAD.MOV": 201,
+    "SHF.R.U32.HI": 200,
+    "DADD": 181,
+    "DMUL": 176,
+    "VOTE.ANY": 175,
+    "LEA": 153,
+    "IMAD.IADD": 149
+   }
+  }
+ },
+ "counters": {
+  "search<2>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 20745,
+   "alu": 8601,
+   "fma": 4584,
+   "fmaheavy": 4554,
+   "xu": 520,
+   "wavefronts": 2075,
+   "conflicts": 74,
+   "load_wavefronts": 822,
+   "stores": 333,
+   "store_wavefronts": 445,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 32,
+   "l2_read": 1,
+   "red_requests": 0,
+   "l2_write": 13,
+   "elapsed": 21996.88,
+   "elapsed_sum": 2903588,
+   "busy_issue": 0.18,
+   "busy_alu": 0.15,
+   "busy_fma": 0.04,
+   "busy_fmaheavy": 0.08,
+   "stalls": {
+    "long_scoreboard": 0.16,
+    "short_scoreboard": 4.3,
+    "mio_throttle": 0.56,
+    "math_pipe_throttle": 2.84,
+    "barrier": 44.36,
+    "wait": 12.1,
+    "not_selected": 4.83,
+    "lg_throttle": 0,
+    "dispatch_stall": 0.57,
+    "branch_resolving": 0.49,
+    "no_instruction": 21.54,
+    "membar": 0,
+    "drain": 0.26,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.53,
+    "misc": 0.03
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "search<3>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 28454,
+   "alu": 12261,
+   "fma": 6555,
+   "fmaheavy": 6508,
+   "xu": 859,
+   "wavefronts": 2428,
+   "conflicts": 52,
+   "load_wavefronts": 982,
+   "stores": 443,
+   "store_wavefronts": 625,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 32,
+   "l2_read": 1,
+   "red_requests": 0,
+   "l2_write": 16,
+   "elapsed": 24109.21,
+   "elapsed_sum": 3182416,
+   "busy_issue": 0.23,
+   "busy_alu": 0.19,
+   "busy_fma": 0.05,
+   "busy_fmaheavy": 0.11,
+   "stalls": {
+    "long_scoreboard": 0.13,
+    "short_scoreboard": 4.02,
+    "mio_throttle": 0.82,
+    "math_pipe_throttle": 4.2,
+    "barrier": 41.22,
+    "wait": 12.07,
+    "not_selected": 6.61,
+    "lg_throttle": 0.03,
+    "dispatch_stall": 1.07,
+    "branch_resolving": 0.37,
+    "no_instruction": 18.32,
+    "membar": 0,
+    "drain": 0.22,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.14,
+    "misc": 0.02
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "search<4>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 72673,
+   "alu": 33215,
+   "fma": 18129,
+   "fmaheavy": 17985,
+   "xu": 2056,
+   "wavefronts": 6739,
+   "conflicts": 229,
+   "load_wavefronts": 2743,
+   "stores": 1229,
+   "store_wavefronts": 1657,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 32,
+   "l2_read": 1,
+   "red_requests": 0,
+   "l2_write": 14,
+   "elapsed": 46665.02,
+   "elapsed_sum": 6159782,
+   "busy_issue": 0.3,
+   "busy_alu": 0.27,
+   "busy_fma": 0.08,
+   "busy_fmaheavy": 0.15,
+   "stalls": {
+    "long_scoreboard": 0.06,
+    "short_scoreboard": 4.33,
+    "mio_throttle": 0.92,
+    "math_pipe_throttle": 9.61,
+    "barrier": 24.54,
+    "wait": 13.95,
+    "not_selected": 13.12,
+    "lg_throttle": 0,
+    "dispatch_stall": 1.58,
+    "branch_resolving": 0.32,
+    "no_instruction": 20.71,
+    "membar": 0,
+    "drain": 0.12,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.59,
+    "misc": 0.01
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

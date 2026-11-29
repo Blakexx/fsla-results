@@ -1,0 +1,87 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 2112,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_atom.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 0,
+     "l1tex__m_xbar2l1tex_read_bytes_mem_lg_op_ld.sum": 2154319616,
+     "lts__t_requests_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 67230496,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 10612,
+     "sass__inst_executed_per_opcode": 43053120,
+     "sm__cycles_elapsed.avg": 968293.2,
+     "sm__cycles_elapsed.sum": 127814702,
+     "sm__inst_executed_pipe_alu.sum": 26087424,
+     "sm__inst_executed_pipe_fma.sum": 12391104,
+     "sm__inst_executed_pipe_fmaheavy.sum": 12391104,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0,
+     "sm__inst_executed_pipe_xu.sum": 0,
+     "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed": 10.21,
+     "sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_elapsed": 2.48,
+     "sm__pipe_fmaheavy_cycles_active.avg.pct_of_peak_sustained_elapsed": 4.96,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_access.sum": 0,
+     "sm__sass_data_bytes_mem_shared_op_ldgsts_cache_bypass.sum": 0,
+     "sm__sass_inst_executed_op_shared_atom.sum": 0,
+     "sm__sass_inst_executed_op_shared_st.sum": 0,
+     "smsp__inst_executed.sum": 43053120,
+     "smsp__issue_active.avg.pct_of_peak_sustained_elapsed": 8.42,
+     "smsp__warp_issue_stalled_barrier_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_branch_resolving_per_warp_active.pct": 0.04,
+     "smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct": 0.12,
+     "smsp__warp_issue_stalled_drain_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_imc_miss_per_warp_active.pct": 0.01,
+     "smsp__warp_issue_stalled_lg_throttle_per_warp_active.pct": 0.05,
+     "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": 95.79,
+     "smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct": 0.15,
+     "smsp__warp_issue_stalled_membar_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_misc_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_no_instruction_per_warp_active.pct": 0.06,
+     "smsp__warp_issue_stalled_not_selected_per_warp_active.pct": 0.17,
+     "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": 0.01,
+     "smsp__warp_issue_stalled_sleeping_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct": 0,
+     "smsp__warp_issue_stalled_wait_per_warp_active.pct": 1.26
+    },
+    "instances": {
+     "sass__inst_executed_per_opcode": {
+      "IMAD": 12391104,
+      "IADD3": 9195648,
+      "ISETP": 5803776,
+      "SEL": 5280000,
+      "LEA": 5263104,
+      "LDG": 4224000,
+      "SHF": 538560,
+      "BRA": 266112,
+      "USHF": 19008,
+      "UMOV": 19008,
+      "ULDC": 12672,
+      "ULOP3": 8448,
+      "STG": 6336,
+      "LDC": 6336,
+      "S2R": 4224,
+      "CS2R": 4224,
+      "BSYNC": 4224,
+      "LOP3": 2112,
+      "EXIT": 2112,
+      "BSSY": 2112
+     }
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

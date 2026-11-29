@@ -1,0 +1,1018 @@
+{
+ "experiment": "decode_step",
+ "question": "(no QUESTION in the header)",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "unchecked",
+   "variant": "LAUNCH, the step's shape and an empty body, 1 CTA, d_v 64",
+   "reason": "the launch alone: its body returns at once, so there is nothing to check"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "LAUNCH, the step's shape and an empty body, 128 CTAs, d_v 64",
+   "reason": "the launch alone: its body returns at once, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 64",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 32",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "DENSE, (256, 256), 64 heads, d_v 64",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "DENSE, (256, 256), 64 heads, d_v 32",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SCATTERED READS, (256, 256), 64 heads, d_v 64",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SCATTERED READS, (256, 256), 64 heads, d_v 32",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), one head, d_v 64",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), one head, d_v 32",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SETUP, (16, 16), one head, d_v 64",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SETUP, (16, 16), one head, d_v 32",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "DENSE, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "DENSE, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SCATTERED READS, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SCATTERED READS, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), one head, d_v 64, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "ALTERNATING 1/16, (256, 256), one head, d_v 32, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SETUP, (16, 16), one head, d_v 64, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  },
+  {
+   "lab": "check",
+   "variant": "SETUP, (16, 16), one head, d_v 32, every warp's phases stamped",
+   "ok": true,
+   "detail": "0 outputs and 0 written bytes differ"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "42bd040e1558deb2253c4d9d1c1bc6d1e683c458",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T18:32:50+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "LAUNCH, the step's shape and an empty body, 1 CTA, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    3.872,
+    3.072,
+    3.936,
+    3.072,
+    3.968,
+    4.128,
+    4.032
+   ],
+   "median": 3.936,
+   "min": 3.072,
+   "max": 4.128,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "LAUNCH, the step's shape and an empty body, 128 CTAs, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    3.936,
+    3.584,
+    3.296,
+    3.552,
+    3.936,
+    4.064,
+    3.616
+   ],
+   "median": 3.616,
+   "min": 3.296,
+   "max": 4.064,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    79.264,
+    79.328001,
+    80.480002,
+    79.264,
+    78.496002,
+    78.015998,
+    82.304001
+   ],
+   "median": 79.264,
+   "min": 78.015998,
+   "max": 82.304001,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 32",
+   "unit": "us a step",
+   "samples": [
+    55.968001,
+    56.191999,
+    55.615999,
+    56.768,
+    56.224,
+    56.639999,
+    56.480002
+   ],
+   "median": 56.224,
+   "min": 55.615999,
+   "max": 56.768,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "DENSE, (256, 256), 64 heads, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    603.103995,
+    599.456012,
+    601.952016,
+    603.583992,
+    600.000024,
+    598.335981,
+    600.992024
+   ],
+   "median": 600.992024,
+   "min": 598.335981,
+   "max": 603.583992,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "DENSE, (256, 256), 64 heads, d_v 32",
+   "unit": "us a step",
+   "samples": [
+    332.09601,
+    330.368012,
+    330.751985,
+    328.736007,
+    329.279989,
+    331.488013,
+    328.960001
+   ],
+   "median": 330.368012,
+   "min": 328.736007,
+   "max": 332.09601,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "SCATTERED READS, (256, 256), 64 heads, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    41.343998,
+    40.895998,
+    42.815998,
+    41.6,
+    42.367999,
+    41.184001,
+    42.272002
+   ],
+   "median": 41.6,
+   "min": 40.895998,
+   "max": 42.815998,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "SCATTERED READS, (256, 256), 64 heads, d_v 32",
+   "unit": "us a step",
+   "samples": [
+    37.312001,
+    38.400002,
+    37.856001,
+    38.336001,
+    38.272001,
+    38.240001,
+    38.144
+   ],
+   "median": 38.240001,
+   "min": 37.312001,
+   "max": 38.400002,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), one head, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    11.808,
+    10.976,
+    11.04,
+    11.104,
+    12.16,
+    11.264,
+    11.52
+   ],
+   "median": 11.264,
+   "min": 10.976,
+   "max": 12.16,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), one head, d_v 32",
+   "unit": "us a step",
+   "samples": [
+    11.264,
+    11.104,
+    11.2,
+    11.04,
+    10.816,
+    11.04,
+    11.232
+   ],
+   "median": 11.104,
+   "min": 10.816,
+   "max": 11.264,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "SETUP, (16, 16), one head, d_v 64",
+   "unit": "us a step",
+   "samples": [
+    9.504,
+    9.728,
+    8.576,
+    8.928,
+    8.896,
+    8.608,
+    8.576
+   ],
+   "median": 8.896,
+   "min": 8.576,
+   "max": 9.728,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "SETUP, (16, 16), one head, d_v 32",
+   "unit": "us a step",
+   "samples": [
+    9.728,
+    9.472,
+    9.92,
+    9.824,
+    9.28,
+    9.056,
+    8.832
+   ],
+   "median": 9.472,
+   "min": 8.832,
+   "max": 9.92,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    79.456002,
+    79.456002,
+    78.207999,
+    79.456002,
+    79.424001,
+    80.480002,
+    81.087999
+   ],
+   "median": 79.456002,
+   "min": 78.207999,
+   "max": 81.087999,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    56.607999,
+    56.32,
+    57.472002,
+    57.888001,
+    56.000002,
+    56.288,
+    57.023998
+   ],
+   "median": 56.607999,
+   "min": 56.000002,
+   "max": 57.888001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "DENSE, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    605.727971,
+    608.352005,
+    608.255982,
+    607.711971,
+    611.455977,
+    609.247983,
+    603.071988
+   ],
+   "median": 608.255982,
+   "min": 603.071988,
+   "max": 611.455977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "DENSE, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    328.480005,
+    327.392012,
+    327.935994,
+    327.199996,
+    325.919986,
+    330.751985,
+    326.272011
+   ],
+   "median": 327.392012,
+   "min": 325.919986,
+   "max": 330.751985,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "SCATTERED READS, (256, 256), 64 heads, d_v 64, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    41.919999,
+    41.855998,
+    41.824002,
+    40.991999,
+    41.471999,
+    41.919999,
+    42.528
+   ],
+   "median": 41.855998,
+   "min": 40.991999,
+   "max": 42.528,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "SCATTERED READS, (256, 256), 64 heads, d_v 32, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    38.079999,
+    38.304001,
+    37.184,
+    38.400002,
+    37.471998,
+    38.208,
+    37.632
+   ],
+   "median": 38.079999,
+   "min": 37.184,
+   "max": 38.400002,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), one head, d_v 64, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    11.712,
+    12.288,
+    11.68,
+    11.296,
+    11.808,
+    11.616,
+    11.04
+   ],
+   "median": 11.68,
+   "min": 11.04,
+   "max": 12.288,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "ALTERNATING 1/16, (256, 256), one head, d_v 32, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    11.392,
+    11.616,
+    10.752,
+    11.328,
+    11.872,
+    11.808,
+    10.784
+   ],
+   "median": 11.392,
+   "min": 10.752,
+   "max": 11.872,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "SETUP, (16, 16), one head, d_v 64, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    8.896,
+    8.8,
+    9.44,
+    10.016,
+    8.864,
+    9.408,
+    10.176
+   ],
+   "median": 9.408,
+   "min": 8.8,
+   "max": 10.176,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "SETUP, (16, 16), one head, d_v 32, every warp's phases stamped",
+   "unit": "us a step",
+   "samples": [
+    8.864,
+    9.824,
+    9.792,
+    9.024,
+    9.536,
+    9.632,
+    9.632
+   ],
+   "median": 9.632,
+   "min": 8.864,
+   "max": 9.824,
+   "unstable": true
+  }
+ ],
+ "kernels": {
+  "void decode_step::fill<(int)32>(unsigned char *, long long)": {
+   "regs": 32,
+   "ops": {
+    "IADD3": 46,
+    "IMAD.WIDE.U32": 35,
+    "IMAD": 34,
+    "STG.E.U8": 33,
+    "SHF.R.U32.HI": 32,
+    "STG.E.U16": 32,
+    "VIADD": 24,
+    "NOP": 14,
+    "LOP3.LUT": 4,
+    "IADD3.X": 3,
+    "S2R": 2,
+    "HFMA2.MMA": 2
+   }
+  },
+  "void decode_step::timed<(int)32, (int)2, (int)0>(fsla::decode::DecodeParams, long long *, unsigned long long *)": {
+   "regs": 112,
+   "ops": {
+    "LOP3.LUT": 111,
+    "LDS": 111,
+    "FADD": 81,
+    "IMAD": 79,
+    "SEL": 65,
+    "FFMA": 52,
+    "FMUL": 51,
+    "VIADD": 49,
+    "ISETP.NE.AND": 45,
+    "IMAD.IADD": 44,
+    "I2FP.F32.S32": 40,
+    "IMAD.MOV.U32": 39
+   }
+  },
+  "void decode_step::timed<(int)32, (int)2, (int)1>(fsla::decode::DecodeParams, long long *, unsigned long long *)": {
+   "regs": 116,
+   "ops": {
+    "LOP3.LUT": 117,
+    "LDS": 111,
+    "IMAD": 81,
+    "FADD": 81,
+    "SEL": 64,
+    "VIADD": 57,
+    "FFMA": 52,
+    "FMUL": 51,
+    "IMAD.MOV.U32": 47,
+    "IMAD.IADD": 44,
+    "ISETP.NE.AND": 40,
+    "PRMT": 40
+   }
+  },
+  "void decode_step::fill<(int)64>(unsigned char *, long long)": {
+   "regs": 32,
+   "ops": {
+    "STG.E.U8": 66,
+    "IADD3": 28,
+    "VIADD": 28,
+    "IMAD.WIDE.U32": 20,
+    "IMAD": 20,
+    "PRMT": 18,
+    "SHF.R.U32.HI": 16,
+    "STG.E.U16": 16,
+    "NOP": 12,
+    "IMAD.MOV.U32": 5,
+    "LOP3.LUT": 5,
+    "IMAD.X": 3
+   }
+  },
+  "void decode_step::timed<(int)64, (int)2, (int)0>(fsla::decode::DecodeParams, long long *, unsigned long long *)": {
+   "regs": 112,
+   "ops": {
+    "LOP3.LUT": 119,
+    "LDS": 113,
+    "IMAD": 83,
+    "FADD": 72,
+    "SEL": 65,
+    "FFMA": 61,
+    "FMUL": 53,
+    "VIADD": 48,
+    "ISETP.NE.AND": 48,
+    "IMAD.IADD": 46,
+    "I2FP.F32.S32": 44,
+    "BRA": 39
+   }
+  },
+  "void decode_step::timed<(int)64, (int)2, (int)1>(fsla::decode::DecodeParams, long long *, unsigned long long *)": {
+   "regs": 117,
+   "ops": {
+    "LOP3.LUT": 125,
+    "LDS": 113,
+    "IMAD": 85,
+    "FADD": 72,
+    "SEL": 64,
+    "FFMA": 61,
+    "VIADD": 56,
+    "FMUL": 53,
+    "IMAD.MOV.U32": 47,
+    "IMAD.IADD": 46,
+    "I2FP.F32.S32": 44,
+    "ISETP.NE.AND": 43
+   }
+  },
+  "void decode_step::launch_only<(int)64>(fsla::decode::DecodeParams, long long *, unsigned long long *)": {
+   "regs": 4,
+   "ops": {
+    "NOP": 13,
+    "LDC": 1,
+    "EXIT": 1,
+    "BRA": 1
+   }
+  }
+ },
+ "counters": {
+  "launch_only<64>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 32,
+   "alu": 0,
+   "fma": 0,
+   "fmaheavy": 0,
+   "xu": 0,
+   "wavefronts": 0,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 0,
+   "elapsed": 4495.74,
+   "elapsed_sum": 593438,
+   "busy_issue": 0,
+   "busy_alu": 0,
+   "busy_fma": 0,
+   "busy_fmaheavy": 0,
+   "stalls": {
+    "long_scoreboard": 0,
+    "short_scoreboard": 0,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 0.91,
+    "not_selected": 0,
+    "lg_throttle": 0,
+    "dispatch_stall": 0,
+    "branch_resolving": 2,
+    "no_instruction": 69.16,
+    "membar": 0,
+    "drain": 18.63,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "fill<64>": {
+   "hmma": 131072,
+   "imma": 0,
+   "inst": 79462400,
+   "alu": 29818880,
+   "fma": 30769152,
+   "fmaheavy": 30769152,
+   "xu": 0,
+   "wavefronts": 32768,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 537919071,
+   "elapsed": 16015578.76,
+   "elapsed_sum": 2114056396,
+   "busy_issue": 0.94,
+   "busy_alu": 0.71,
+   "busy_fma": 0.47,
+   "busy_fmaheavy": 0.94,
+   "stalls": {
+    "long_scoreboard": 9.93,
+    "short_scoreboard": 0.12,
+    "mio_throttle": 0.63,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 0.13,
+    "not_selected": 0.19,
+    "lg_throttle": 88.87,
+    "dispatch_stall": 0,
+    "branch_resolving": 0,
+    "no_instruction": 0,
+    "membar": 0,
+    "drain": 0.17,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "timed<64,2,0>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 28710656,
+   "alu": 12745280,
+   "fma": 9056128,
+   "fmaheavy": 6415884,
+   "xu": 902336,
+   "wavefronts": 4130493,
+   "conflicts": 239933,
+   "load_wavefronts": 2630733,
+   "stores": 418432,
+   "store_wavefronts": 555592,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 60903872,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 99270144,
+   "l2_read": 3102033,
+   "red_requests": 632,
+   "l2_write": 1706556,
+   "elapsed": 153754.03,
+   "elapsed_sum": 20295532,
+   "busy_issue": 35.39,
+   "busy_alu": 31.4,
+   "busy_fma": 11.37,
+   "busy_fmaheavy": 16.24,
+   "stalls": {
+    "long_scoreboard": 19.87,
+    "short_scoreboard": 23.86,
+    "mio_throttle": 5.61,
+    "math_pipe_throttle": 4.26,
+    "barrier": 3.39,
+    "wait": 19.29,
+    "not_selected": 7.62,
+    "lg_throttle": 0.91,
+    "dispatch_stall": 1.07,
+    "branch_resolving": 0.96,
+    "no_instruction": 0.8,
+    "membar": 1.86,
+    "drain": 0.03,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.7,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "fill<32>": {
+   "hmma": 163840,
+   "imma": 0,
+   "inst": 33816576,
+   "alu": 11993088,
+   "fma": 12255232,
+   "fmaheavy": 12255232,
+   "xu": 0,
+   "wavefronts": 32768,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 269266008,
+   "elapsed": 6300804.15,
+   "elapsed_sum": 831706148,
+   "busy_issue": 1.02,
+   "busy_alu": 0.72,
+   "busy_fma": 0.5,
+   "busy_fmaheavy": 1.01,
+   "stalls": {
+    "long_scoreboard": 6,
+    "short_scoreboard": 0.2,
+    "mio_throttle": 1.21,
+    "math_pipe_throttle": 0.01,
+    "barrier": 0,
+    "wait": 0.08,
+    "not_selected": 0.26,
+    "lg_throttle": 92.03,
+    "dispatch_stall": 0.02,
+    "branch_resolving": 0,
+    "no_instruction": 0,
+    "membar": 0,
+    "drain": 0.36,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "timed<32,2,0>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 16450048,
+   "alu": 7120640,
+   "fma": 5114176,
+   "fmaheavy": 3745386,
+   "xu": 455808,
+   "wavefronts": 2466338,
+   "conflicts": 110690,
+   "load_wavefronts": 1537452,
+   "stores": 270848,
+   "store_wavefronts": 351995,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 43298608,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 78343936,
+   "l2_read": 2445743,
+   "red_requests": 380,
+   "l2_write": 903404,
+   "elapsed": 111857.5,
+   "elapsed_sum": 14765190,
+   "busy_issue": 27.9,
+   "busy_alu": 24.11,
+   "busy_fma": 8.85,
+   "busy_fmaheavy": 13.07,
+   "stalls": {
+    "long_scoreboard": 33.65,
+    "short_scoreboard": 19.25,
+    "mio_throttle": 2.45,
+    "math_pipe_throttle": 2.99,
+    "barrier": 4.5,
+    "wait": 16.98,
+    "not_selected": 5.32,
+    "lg_throttle": 0.17,
+    "dispatch_stall": 0.85,
+    "branch_resolving": 0.98,
+    "no_instruction": 1.12,
+    "membar": 2.31,
+    "drain": 0.04,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.8,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "timed<64,2,1>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 28893568,
+   "alu": 12806336,
+   "fma": 9141120,
+   "fmaheavy": 6435785,
+   "xu": 902336,
+   "wavefronts": 4130954,
+   "conflicts": 240394,
+   "load_wavefronts": 2630478,
+   "stores": 418432,
+   "store_wavefronts": 557251,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 53601760,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 99270144,
+   "l2_read": 3102021,
+   "red_requests": 632,
+   "l2_write": 1726185,
+   "elapsed": 154963.3,
+   "elapsed_sum": 20455156,
+   "busy_issue": 35.36,
+   "busy_alu": 31.3,
+   "busy_fma": 11.41,
+   "busy_fmaheavy": 16.2,
+   "stalls": {
+    "long_scoreboard": 20.24,
+    "short_scoreboard": 24.16,
+    "mio_throttle": 5.35,
+    "math_pipe_throttle": 4.1,
+    "barrier": 3.49,
+    "wait": 19.09,
+    "not_selected": 7.39,
+    "lg_throttle": 0.78,
+    "dispatch_stall": 0.95,
+    "branch_resolving": 0.95,
+    "no_instruction": 0.82,
+    "membar": 1.72,
+    "drain": 0.06,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.58,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "timed<32,2,1>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 16615040,
+   "alu": 7184768,
+   "fma": 5178176,
+   "fmaheavy": 3739782,
+   "xu": 455808,
+   "wavefronts": 2466031,
+   "conflicts": 110383,
+   "load_wavefronts": 1536091,
+   "stores": 270848,
+   "store_wavefronts": 352485,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 35192720,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 78343936,
+   "l2_read": 2445785,
+   "red_requests": 380,
+   "l2_write": 922792,
+   "elapsed": 111484.38,
+   "elapsed_sum": 14715938,
+   "busy_issue": 28.3,
+   "busy_alu": 24.41,
+   "busy_fma": 9.02,
+   "busy_fmaheavy": 13.15,
+   "stalls": {
+    "long_scoreboard": 34,
+    "short_scoreboard": 19.57,
+    "mio_throttle": 2.35,
+    "math_pipe_throttle": 2.83,
+    "barrier": 4.54,
+    "wait": 16.33,
+    "not_selected": 5.4,
+    "lg_throttle": 0.2,
+    "dispatch_stall": 0.73,
+    "branch_resolving": 0.95,
+    "no_instruction": 0.95,
+    "membar": 2.33,
+    "drain": 0.09,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 1.22,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

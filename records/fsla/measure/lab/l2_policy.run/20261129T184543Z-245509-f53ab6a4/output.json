@@ -1,0 +1,31 @@
+{
+ "experiment": "l2_policy",
+ "question": "the producer streams what it reads once (its `x` tile, its outputs) beside what every CTA reuses (a write head's weights from L2). Does an L2 policy -- the stream's loads `evict_first`, the table's `evict_last` (`createpolicy` and the loads' `L2::cache_hint`) -- keep the table and save time, against plain loads?",
+ "arch": "sm_90a",
+ "git": {
+  "sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9",
+  "dirty": false
+ },
+ "date": "2026-11-29T18:45:43+00:00",
+ "metrics": [
+  "lts__t_sector_op_read_hit_rate.pct"
+ ],
+ "inputs": {},
+ "kernels": {
+  "fill(uint4 *, long long)": {
+   "lts__t_sector_op_read_hit_rate.pct": 61.52
+  },
+  "void kept<0, 16>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)": {
+   "lts__t_sector_op_read_hit_rate.pct": 23.99
+  },
+  "void kept<1, 16>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)": {
+   "lts__t_sector_op_read_hit_rate.pct": 39.08
+  },
+  "void kept<0, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)": {
+   "lts__t_sector_op_read_hit_rate.pct": 8.85
+  },
+  "void kept<1, 40>(long long *, const uint4 *, const uint4 *, unsigned int *, long long, int)": {
+   "lts__t_sector_op_read_hit_rate.pct": 19.49
+  }
+ }
+}

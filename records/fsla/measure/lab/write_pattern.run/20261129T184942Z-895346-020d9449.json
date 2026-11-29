@@ -1,0 +1,54 @@
+{
+ "format": 2,
+ "key": "40dc8a0e8bee2228f3a9f5de",
+ "label": "@fsla//measure/lab:write_pattern.run",
+ "ok": true,
+ "output": "20261129T184942Z-895346-020d9449/output.json",
+ "parts": [
+  "profile/launch0.run.manifest.json",
+  "profile/launch1.run.manifest.json",
+  "profile/launch10.run.manifest.json",
+  "profile/launch11.run.manifest.json",
+  "profile/launch12.run.manifest.json",
+  "profile/launch13.run.manifest.json",
+  "profile/launch14.run.manifest.json",
+  "profile/launch15.run.manifest.json",
+  "profile/launch16.run.manifest.json",
+  "profile/launch17.run.manifest.json",
+  "profile/launch18.run.manifest.json",
+  "profile/launch19.run.manifest.json",
+  "profile/launch2.run.manifest.json",
+  "profile/launch3.run.manifest.json",
+  "profile/launch4.run.manifest.json",
+  "profile/launch5.run.manifest.json",
+  "profile/launch6.run.manifest.json",
+  "profile/launch7.run.manifest.json",
+  "profile/launch8.run.manifest.json",
+  "profile/launch9.run.manifest.json"
+ ],
+ "provenance": {
+  "binary": "6657a1430d7cfdfabf5d8b4500660ee5068e3f78142eda5a00ba5578c0ce7906",
+  "checkouts": {
+   "fsla": {
+    "branch": "producer-kernel",
+    "checkout": "card",
+    "diff_sha256": null,
+    "git_sha": "2482189e2a2dda2dee3999e33c17f98491ca8ea9"
+   }
+  },
+  "device": "NVIDIA H100 80GB HBM3",
+  "driver": "580.196.07",
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {},
+  "run": "20261129T184942Z-895346-020d9449",
+  "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0"
+ },
+ "run": "20261129T184942Z-895346-020d9449",
+ "semantics": {
+  "arch": "sm_90a",
+  "experiment": "write_pattern",
+  "kind": "run"
+ },
+ "utc": "2026-11-29T18:56:49Z",
+ "wall_s": null
+}

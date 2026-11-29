@@ -1,0 +1,2221 @@
+{
+ "experiment": "carry_plan",
+ "question": "what does the planning launch cost a call -- the carve's search in CTA 0, the range words in its writers, one cooperative grid -- alone, and how much of it does the carry see when the carry is launched dependent on it (programmatic dependent launch: its CTAs enter and run their prologue before the plan's grid ends, each thread's wait holding its first read of the plan), eager and in a CUDA graph, against the same pair launched plainly?",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design: (256,256) alt 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the planning launch alone, 128 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design: (256,256) alt 64K, 1 read head, the planning launch's grid idle, 128 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the pair, eager, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the pair, eager, programmatic",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the pair, a graph, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the pair, a graph, programmatic",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the carry alone, eager, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design: (256,256) alt 64K, 1 read head, the carry alone, a graph, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) alt 64K, 8 read heads, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) alt 64K, 8 read heads, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) alt 64K, 8 read heads, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) alt 64K, 8 read heads, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 1 read head, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 8 read heads, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) sparse 64K, 8 read heads, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) sparse 64K, 8 read heads, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) sparse 64K, 8 read heads, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) dense 64K, 1 read head, the planning launch alone, 0 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) dense 64K, 1 read head, the planning launch's grid idle, 0 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(256,256) dense 64K, 1 read head, the planning launch alone, 0 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(256,256) dense 64K, 1 read head, the planning launch's grid idle, 0 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) alt 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(64,64,16) alt 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) alt 64K, 1 read head, the planning launch alone, 128 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(64,64,16) alt 64K, 1 read head, the planning launch's grid idle, 128 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) sparse 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(64,64,16) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(64,64,16) sparse 64K, 1 read head, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(64,64,16) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) alt 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(16,16,16,16) alt 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) alt 64K, 1 read head, the planning launch alone, 128 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(16,16,16,16) alt 64K, 1 read head, the planning launch's grid idle, 128 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, programmatic",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, programmatic",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, eager, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, a graph, plain",
+   "ok": true,
+   "detail": "0 carry threads that read another box than the host's search's, or stamps unwritten"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 16K, the planning launch alone, 32 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at 16K, the planning launch's grid idle, 32 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 16K, the planning launch alone, 32 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at 16K, the planning launch's grid idle, 32 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 256K, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at 256K, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design at 256K, the planning launch alone, 131 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at 256K, the planning launch's grid idle, 131 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design at d_v 32, the planning launch alone, 33 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at d_v 32, the planning launch's grid idle, 33 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  },
+  {
+   "lab": "check",
+   "variant": "design at d_v 32, the planning launch alone, 128 writers",
+   "ok": true,
+   "detail": "the record the host's search's (its cycles within 1e-9), 0 range words not the host's OR of the masks at its tiles, the flag words cleared"
+  },
+  {
+   "lab": "unchecked",
+   "variant": "design at d_v 32, the planning launch's grid idle, 128 writers",
+   "reason": "the launch's own cost: its kernel does nothing, so there is nothing to check"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "ee4f83f24af49323d4ed14ede89ede7f826429ff",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T18:41:20+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    21.439999,
+    19.52,
+    19.584,
+    18.751999,
+    18.784,
+    19.487999,
+    19.84
+   ],
+   "median": 19.52,
+   "min": 18.751999,
+   "max": 21.439999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.464,
+    5.184,
+    5.344,
+    5.216,
+    4.992,
+    5.536,
+    4.992
+   ],
+   "median": 5.216,
+   "min": 4.992,
+   "max": 6.464,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the planning launch alone, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    14.592,
+    15.904,
+    15.616,
+    15.584,
+    14.528,
+    16.319999,
+    15.424
+   ],
+   "median": 15.584,
+   "min": 14.528,
+   "max": 16.319999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the planning launch's grid idle, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.248,
+    6.464,
+    5.6,
+    5.568,
+    5.568,
+    5.44,
+    5.728
+   ],
+   "median": 5.568,
+   "min": 5.248,
+   "max": 6.464,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    20.563999,
+    20.471999,
+    20.571999,
+    20.695999,
+    20.671999,
+    20.508001,
+    20.568
+   ],
+   "median": 20.568,
+   "min": 20.471999,
+   "max": 20.695999,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    544.0,
+    544.0,
+    544.0,
+    544.0,
+    544.0,
+    512.0,
+    544.0
+   ],
+   "median": 544.0,
+   "min": 512.0,
+   "max": 544.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, programmatic: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    18.424001,
+    18.231999,
+    18.404,
+    18.300001,
+    18.42,
+    18.368,
+    18.347999
+   ],
+   "median": 18.368,
+   "min": 18.231999,
+   "max": 18.424001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, programmatic: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, eager, programmatic: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    13216.0,
+    13184.0,
+    13344.0,
+    13248.0,
+    13248.0,
+    13152.0,
+    13216.0
+   ],
+   "median": 13216.0,
+   "min": 13152.0,
+   "max": 13344.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    17.568,
+    17.588001,
+    17.564001,
+    17.495999,
+    17.56,
+    17.503999,
+    17.535999
+   ],
+   "median": 17.56,
+   "min": 17.495999,
+   "max": 17.588001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0
+   ],
+   "median": 448.0,
+   "min": 448.0,
+   "max": 448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, programmatic: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    16.492,
+    16.516,
+    16.376,
+    16.46,
+    16.403999,
+    16.46,
+    16.432
+   ],
+   "median": 16.46,
+   "min": 16.376,
+   "max": 16.516,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, programmatic: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the pair, a graph, programmatic: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    12832.0,
+    12832.0,
+    12672.0,
+    12736.0,
+    12704.0,
+    12736.0,
+    12672.0
+   ],
+   "median": 12736.0,
+   "min": 12672.0,
+   "max": 12832.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, eager, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    4.744,
+    4.844,
+    4.836,
+    4.848,
+    5.308,
+    4.804,
+    4.884
+   ],
+   "median": 4.844,
+   "min": 4.744,
+   "max": 5.308,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, eager, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, eager, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    544.0,
+    544.0,
+    512.0,
+    544.0,
+    544.0,
+    544.0,
+    544.0
+   ],
+   "median": 544.0,
+   "min": 512.0,
+   "max": 544.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, a graph, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    3.652,
+    3.584,
+    3.608,
+    3.616,
+    3.652,
+    3.604,
+    3.656
+   ],
+   "median": 3.616,
+   "min": 3.584,
+   "max": 3.656,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, a graph, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design: (256,256) alt 64K, 1 read head, the carry alone, a graph, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0
+   ],
+   "median": 448.0,
+   "min": 448.0,
+   "max": 448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) alt 64K, 8 read heads, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    63.840002,
+    61.983999,
+    62.656,
+    61.567999,
+    61.951999,
+    61.567999,
+    62.880002
+   ],
+   "median": 61.983999,
+   "min": 61.567999,
+   "max": 63.840002,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) alt 64K, 8 read heads, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.24,
+    5.44,
+    5.696,
+    5.888,
+    5.28,
+    5.952,
+    5.024
+   ],
+   "median": 5.696,
+   "min": 5.024,
+   "max": 6.24,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) alt 64K, 8 read heads, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    27.904,
+    28.448001,
+    28.224001,
+    28.352,
+    27.551999,
+    28.32,
+    28.096
+   ],
+   "median": 28.224001,
+   "min": 27.551999,
+   "max": 28.448001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) alt 64K, 8 read heads, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.792,
+    5.824,
+    5.312,
+    5.504,
+    5.248,
+    5.312,
+    6.144
+   ],
+   "median": 5.504,
+   "min": 5.248,
+   "max": 6.144,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    28.608,
+    28.511999,
+    28.672,
+    27.2,
+    28.16,
+    27.616,
+    28.576
+   ],
+   "median": 28.511999,
+   "min": 27.2,
+   "max": 28.672,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.888,
+    5.216,
+    5.28,
+    5.344,
+    4.928,
+    6.24,
+    5.152
+   ],
+   "median": 5.28,
+   "min": 4.928,
+   "max": 6.24,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 1 read head, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    18.144,
+    18.656,
+    18.719999,
+    19.136,
+    18.048,
+    19.231999,
+    18.336
+   ],
+   "median": 18.656,
+   "min": 18.048,
+   "max": 19.231999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.408,
+    6.048,
+    5.376,
+    4.864,
+    5.504,
+    5.184,
+    5.696
+   ],
+   "median": 5.408,
+   "min": 4.864,
+   "max": 6.048,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 8 read heads, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    95.904,
+    94.080001,
+    95.168002,
+    93.92,
+    95.200002,
+    95.008001,
+    95.008001
+   ],
+   "median": 95.008001,
+   "min": 93.92,
+   "max": 95.904,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 8 read heads, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.144,
+    5.408,
+    5.184,
+    12.896,
+    4.864,
+    6.08,
+    5.216
+   ],
+   "median": 5.408,
+   "min": 4.864,
+   "max": 12.896,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 8 read heads, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    40.192001,
+    40.16,
+    40.768001,
+    40.224001,
+    39.999999,
+    41.184001,
+    39.903998
+   ],
+   "median": 40.192001,
+   "min": 39.903998,
+   "max": 41.184001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) sparse 64K, 8 read heads, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.408,
+    5.6,
+    5.6,
+    5.472,
+    5.344,
+    5.184,
+    5.536
+   ],
+   "median": 5.472,
+   "min": 5.184,
+   "max": 5.6,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) dense 64K, 1 read head, the planning launch alone, 0 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    11.904,
+    11.552,
+    11.296,
+    10.912,
+    10.944,
+    10.944,
+    11.968
+   ],
+   "median": 11.296,
+   "min": 10.912,
+   "max": 11.968,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) dense 64K, 1 read head, the planning launch's grid idle, 0 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.176,
+    5.12,
+    5.056,
+    5.536,
+    4.64,
+    5.952,
+    4.896
+   ],
+   "median": 5.12,
+   "min": 4.64,
+   "max": 6.176,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) dense 64K, 1 read head, the planning launch alone, 0 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    10.72,
+    11.296,
+    10.912,
+    11.296,
+    10.656,
+    11.936,
+    10.752
+   ],
+   "median": 10.912,
+   "min": 10.656,
+   "max": 11.936,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(256,256) dense 64K, 1 read head, the planning launch's grid idle, 0 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    4.896,
+    5.536,
+    5.184,
+    5.344,
+    5.12,
+    5.12,
+    4.928
+   ],
+   "median": 5.12,
+   "min": 4.896,
+   "max": 5.536,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) alt 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    20.384001,
+    20.512,
+    21.024,
+    19.552,
+    19.904001,
+    19.872,
+    20.544
+   ],
+   "median": 20.384001,
+   "min": 19.552,
+   "max": 21.024,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) alt 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.368,
+    5.984,
+    5.28,
+    6.336,
+    4.96,
+    5.408,
+    5.472
+   ],
+   "median": 5.472,
+   "min": 4.96,
+   "max": 6.368,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) alt 64K, 1 read head, the planning launch alone, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    16.128,
+    15.872,
+    16.864,
+    16.704001,
+    15.84,
+    16.799999,
+    18.495999
+   ],
+   "median": 16.704001,
+   "min": 15.84,
+   "max": 18.495999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) alt 64K, 1 read head, the planning launch's grid idle, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.56,
+    6.432,
+    7.136,
+    6.272,
+    6.72,
+    6.4,
+    6.336
+   ],
+   "median": 6.432,
+   "min": 6.272,
+   "max": 7.136,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) sparse 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    36.063999,
+    30.624,
+    29.568,
+    30.112,
+    30.144,
+    29.568,
+    30.144
+   ],
+   "median": 30.144,
+   "min": 29.568,
+   "max": 36.063999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.312,
+    5.376,
+    4.896,
+    5.728,
+    4.8,
+    5.184,
+    4.928
+   ],
+   "median": 5.184,
+   "min": 4.8,
+   "max": 5.728,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) sparse 64K, 1 read head, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    21.312,
+    20.384001,
+    21.248,
+    20.544,
+    20.736,
+    21.376001,
+    20.479999
+   ],
+   "median": 20.736,
+   "min": 20.384001,
+   "max": 21.376001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(64,64,16) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.888,
+    5.632,
+    5.824,
+    5.024,
+    4.672,
+    5.952,
+    5.056
+   ],
+   "median": 5.632,
+   "min": 4.672,
+   "max": 5.952,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) alt 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    27.68,
+    28.063999,
+    28.352,
+    27.68,
+    27.616,
+    27.904,
+    27.616
+   ],
+   "median": 27.68,
+   "min": 27.616,
+   "max": 28.352,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) alt 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.184,
+    5.76,
+    5.216,
+    5.216,
+    4.928,
+    5.248,
+    5.92
+   ],
+   "median": 5.216,
+   "min": 4.928,
+   "max": 5.92,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) alt 64K, 1 read head, the planning launch alone, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    25.92,
+    24.831999,
+    25.472,
+    24.288001,
+    24.768,
+    24.800001,
+    25.216
+   ],
+   "median": 24.831999,
+   "min": 24.288001,
+   "max": 25.92,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) alt 64K, 1 read head, the planning launch's grid idle, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.792,
+    5.024,
+    5.44,
+    5.28,
+    4.928,
+    5.728,
+    4.768
+   ],
+   "median": 5.28,
+   "min": 4.768,
+   "max": 5.792,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    41.407999,
+    42.240001,
+    41.407999,
+    41.343998,
+    40.863998,
+    41.855998,
+    40.800001
+   ],
+   "median": 41.407999,
+   "min": 40.800001,
+   "max": 42.240001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.632,
+    5.952,
+    6.144,
+    4.928,
+    5.408,
+    5.792,
+    5.376
+   ],
+   "median": 5.632,
+   "min": 4.928,
+   "max": 6.144,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    31.04,
+    29.759999,
+    30.528,
+    29.856,
+    30.336,
+    30.112,
+    30.816
+   ],
+   "median": 30.336,
+   "min": 29.759999,
+   "max": 31.04,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.048,
+    4.96,
+    4.96,
+    4.928,
+    4.704,
+    6.176,
+    4.736
+   ],
+   "median": 4.96,
+   "min": 4.704,
+   "max": 6.176,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    42.463999,
+    42.596001,
+    42.612001,
+    42.688001,
+    42.587999,
+    42.764001,
+    42.523999
+   ],
+   "median": 42.596001,
+   "min": 42.463999,
+   "max": 42.764001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    544.0,
+    544.0,
+    544.0,
+    544.0,
+    544.0,
+    544.0
+   ],
+   "median": 544.0,
+   "min": 512.0,
+   "max": 544.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, programmatic: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    40.376,
+    40.272001,
+    40.387999,
+    40.367998,
+    40.380001,
+    40.367998,
+    40.212002
+   ],
+   "median": 40.367998,
+   "min": 40.212002,
+   "max": 40.387999,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, programmatic: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, eager, programmatic: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    35232.0,
+    35232.0,
+    35328.0,
+    35200.0,
+    35296.0,
+    35232.0,
+    35200.0
+   ],
+   "median": 35232.0,
+   "min": 35200.0,
+   "max": 35328.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    39.652001,
+    39.875999,
+    40.295999,
+    39.776001,
+    39.616,
+    39.779998,
+    39.487999
+   ],
+   "median": 39.776001,
+   "min": 39.487999,
+   "max": 40.295999,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0
+   ],
+   "median": 448.0,
+   "min": 448.0,
+   "max": 448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, programmatic: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    38.476001,
+    38.568001,
+    38.339999,
+    38.508002,
+    38.495999,
+    38.447998,
+    38.492002
+   ],
+   "median": 38.492002,
+   "min": 38.339999,
+   "max": 38.568001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, programmatic: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the pair, a graph, programmatic: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    34752.0,
+    34848.0,
+    34624.0,
+    34816.0,
+    34720.0,
+    34624.0,
+    34688.0
+   ],
+   "median": 34720.0,
+   "min": 34624.0,
+   "max": 34848.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, eager, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    4.8,
+    4.92,
+    4.8,
+    4.9,
+    4.824,
+    4.808,
+    4.828
+   ],
+   "median": 4.824,
+   "min": 4.8,
+   "max": 4.92,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, eager, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, eager, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    512.0,
+    512.0,
+    544.0,
+    512.0,
+    544.0,
+    512.0,
+    512.0
+   ],
+   "median": 512.0,
+   "min": 512.0,
+   "max": 544.0,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, a graph, plain: a pair's device span",
+   "unit": "microseconds",
+   "samples": [
+    3.54,
+    3.588,
+    3.568,
+    3.568,
+    3.564,
+    3.544,
+    3.568
+   ],
+   "median": 3.568,
+   "min": 3.54,
+   "max": 3.588,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, a graph, plain: the carry's prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0,
+    416.0
+   ],
+   "median": 416.0,
+   "min": 416.0,
+   "max": 416.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "(16,16,16,16) sparse 64K, 1 read head, the carry alone, a graph, plain: the carry's wait past its prologue",
+   "unit": "nanoseconds",
+   "samples": [
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0,
+    448.0
+   ],
+   "median": 448.0,
+   "min": 448.0,
+   "max": 448.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 16K, the planning launch alone, 32 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    15.52,
+    15.648,
+    15.488,
+    15.136,
+    15.392,
+    14.976,
+    15.136
+   ],
+   "median": 15.392,
+   "min": 14.976,
+   "max": 15.648,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 16K, the planning launch's grid idle, 32 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.176,
+    6.784,
+    6.432,
+    7.104,
+    6.016,
+    5.856,
+    5.856
+   ],
+   "median": 6.176,
+   "min": 5.856,
+   "max": 7.104,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at 16K, the planning launch alone, 32 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    15.36,
+    14.528,
+    15.072,
+    14.976,
+    14.72,
+    15.776001,
+    14.848
+   ],
+   "median": 14.976,
+   "min": 14.528,
+   "max": 15.776001,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at 16K, the planning launch's grid idle, 32 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.28,
+    5.536,
+    6.048,
+    15.36,
+    5.632,
+    5.344,
+    4.832
+   ],
+   "median": 5.536,
+   "min": 4.832,
+   "max": 15.36,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at 256K, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    33.888001,
+    34.015998,
+    34.304,
+    34.400001,
+    33.888001,
+    33.472002,
+    33.408001
+   ],
+   "median": 33.888001,
+   "min": 33.408001,
+   "max": 34.400001,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 256K, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.792,
+    5.92,
+    5.28,
+    5.728,
+    4.576,
+    5.472,
+    5.376
+   ],
+   "median": 5.472,
+   "min": 4.576,
+   "max": 5.92,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at 256K, the planning launch alone, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    20.447999,
+    19.487999,
+    19.616,
+    19.487999,
+    20.352,
+    19.936001,
+    19.743999
+   ],
+   "median": 19.743999,
+   "min": 19.487999,
+   "max": 20.447999,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "design at 256K, the planning launch's grid idle, 131 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    6.048,
+    5.216,
+    6.112,
+    5.44,
+    4.896,
+    5.728,
+    4.864
+   ],
+   "median": 5.44,
+   "min": 4.864,
+   "max": 6.112,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at d_v 32, the planning launch alone, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    19.776,
+    20.768,
+    20.544,
+    20.576,
+    19.36,
+    20.832,
+    19.648001
+   ],
+   "median": 20.544,
+   "min": 19.36,
+   "max": 20.832,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at d_v 32, the planning launch's grid idle, 33 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    5.952,
+    6.176,
+    5.44,
+    5.76,
+    4.896,
+    5.856,
+    6.048
+   ],
+   "median": 5.856,
+   "min": 4.896,
+   "max": 6.176,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at d_v 32, the planning launch alone, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    16.096,
+    15.264,
+    15.712,
+    15.488,
+    16.063999,
+    15.648,
+    16.287999
+   ],
+   "median": 15.712,
+   "min": 15.264,
+   "max": 16.287999,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "design at d_v 32, the planning launch's grid idle, 128 writers: its device span",
+   "unit": "microseconds",
+   "samples": [
+    7.872,
+    6.272,
+    6.944,
+    6.752,
+    6.4,
+    7.232,
+    5.184
+   ],
+   "median": 6.752,
+   "min": 5.184,
+   "max": 7.872,
+   "unstable": true
+  }
+ ],
+ "kernels": {
+  "carry_plan_lab::idle()": {
+   "regs": 4,
+   "ops": {
+    "NOP": 13,
+    "LDC": 1,
+    "EXIT": 1,
+    "BRA": 1
+   }
+  },
+  "carry_plan_lab::carry(fsla::carry::entry::CarryArgs)": {
+   "regs": 128,
+   "ops": {
+    "LDC.64": 16,
+    "LDG.E.STRONG.GPU": 12,
+    "LDG.E": 12,
+    "NOP": 10,
+    "LDG.E.64": 10,
+    "ISETP.EQ.AND": 9,
+    "ST.E.64": 9,
+    "BRA": 8,
+    "S2R": 7,
+    "PLOP3.LUT": 7,
+    "ISETP.NE.U32.AND": 7,
+    "ISETP.NE.AND.EX": 7
+   }
+  },
+  "void fsla::carry_plan::detail::carry_plan_kernel<denseref::arch::BuildTag<denseref::arch::Build{(int)900}>, (int)4>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *)": {
+   "regs": 127,
+   "ops": {
+    "IMAD": 816,
+    "SEL": 544,
+    "IMAD.MOV.U32": 381,
+    "FSEL": 360,
+    "LOP3.LUT": 281,
+    "SHF.R.U32.HI": 247,
+    "LDS.64": 244,
+    "IMAD.MOV": 239,
+    "ISETP.GE.AND": 227,
+    "DMUL": 203,
+    "VIADD": 193,
+    "LEA": 192
+   }
+  },
+  "void fsla::carry_plan::detail::carry_plan_kernel<denseref::arch::BuildTag<denseref::arch::Build{(int)900}>, (int)3>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *)": {
+   "regs": 127,
+   "ops": {
+    "IMAD": 759,
+    "SEL": 446,
+    "IMAD.MOV.U32": 334,
+    "FSEL": 330,
+    "SHF.R.U32.HI": 238,
+    "LOP3.LUT": 226,
+    "LDS.64": 224,
+    "ISETP.GE.AND": 223,
+    "IMAD.MOV": 222,
+    "IMAD.IADD": 211,
+    "DMUL": 189,
+    "LEA": 185
+   }
+  },
+  "void fsla::carry_plan::detail::carry_plan_kernel<denseref::arch::BuildTag<denseref::arch::Build{(int)900}>, (int)2>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *)": {
+   "regs": 113,
+   "ops": {
+    "IMAD": 733,
+    "SEL": 347,
+    "FSEL": 306,
+    "IMAD.MOV.U32": 286,
+    "SHF.R.U32.HI": 230,
+    "ISETP.GE.AND": 212,
+    "IMAD.MOV": 205,
+    "LDS.64": 205,
+    "LOP3.LUT": 182,
+    "VOTE.ANY": 181,
+    "DADD": 181,
+    "DMUL": 176
+   }
+  },
+  "void fsla::carry_plan::detail::carry_plan_kernel<denseref::arch::BuildTag<denseref::arch::Build{(int)900}>, (int)1>(fsla::carry_plan::detail::Args, const unsigned char *, unsigned char *)": {
+   "regs": 95,
+   "ops": {
+    "IMAD": 855,
+    "SEL": 295,
+    "FSEL": 281,
+    "IMAD.MOV.U32": 236,
+    "SHF.R.U32.HI": 230,
+    "ISETP.GE.AND": 200,
+    "IMAD.MOV": 198,
+    "LDS.64": 186,
+    "VOTE.ANY": 181,
+    "DADD": 178,
+    "DMUL": 164,
+    "LOP3.LUT": 156
+   }
+  }
+ },
+ "counters": {
+  "carry_plan_kernel<BuildTag<Build{900}>,2>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 1017058,
+   "alu": 522444,
+   "fma": 210744,
+   "fmaheavy": 210714,
+   "xu": 2568,
+   "wavefronts": 79820,
+   "conflicts": 100,
+   "load_wavefronts": 33590,
+   "stores": 33101,
+   "store_wavefronts": 33235,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 4232512,
+   "l2_read": 131565,
+   "red_requests": 0,
+   "l2_write": 32781,
+   "elapsed": 38153.52,
+   "elapsed_sum": 5036264,
+   "busy_issue": 5.07,
+   "busy_alu": 5.19,
+   "busy_fma": 1.05,
+   "busy_fmaheavy": 2.09,
+   "stalls": {
+    "long_scoreboard": 6.42,
+    "short_scoreboard": 3.46,
+    "mio_throttle": 2.31,
+    "math_pipe_throttle": 4.68,
+    "barrier": 56.17,
+    "wait": 9.13,
+    "not_selected": 6.38,
+    "lg_throttle": 0.14,
+    "dispatch_stall": 0.36,
+    "branch_resolving": 0.62,
+    "no_instruction": 2.69,
+    "membar": 0,
+    "drain": 0.02,
+    "sleeping": 0.96,
+    "tex_throttle": 0,
+    "imc_miss": 0.91,
+    "misc": 0.03
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "idle": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 1088,
+   "alu": 0,
+   "fma": 0,
+   "fmaheavy": 0,
+   "xu": 0,
+   "wavefronts": 0,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 0,
+   "l2_read": 0,
+   "red_requests": 0,
+   "l2_write": 0,
+   "elapsed": 4283.79,
+   "elapsed_sum": 565460,
+   "busy_issue": 0.05,
+   "busy_alu": 0,
+   "busy_fma": 0,
+   "busy_fmaheavy": 0,
+   "stalls": {
+    "long_scoreboard": 0,
+    "short_scoreboard": 0,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0,
+    "barrier": 0,
+    "wait": 1.38,
+    "not_selected": 0,
+    "lg_throttle": 0,
+    "dispatch_stall": 0,
+    "branch_resolving": 3.12,
+    "no_instruction": 67.8,
+    "membar": 0,
+    "drain": 32.3,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "carry": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 163940,
+   "alu": 79035,
+   "fma": 640,
+   "fmaheavy": 640,
+   "xu": 0,
+   "wavefronts": 7319,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 278528,
+   "l2_read": 2465,
+   "red_requests": 0,
+   "l2_write": 192,
+   "elapsed": 10133.44,
+   "elapsed_sum": 1337614,
+   "busy_issue": 3.2,
+   "busy_alu": 2.95,
+   "busy_fma": 0.02,
+   "busy_fmaheavy": 0.03,
+   "stalls": {
+    "long_scoreboard": 55.23,
+    "short_scoreboard": 18.72,
+    "mio_throttle": 0,
+    "math_pipe_throttle": 0.5,
+    "barrier": 11.94,
+    "wait": 4.86,
+    "not_selected": 0.84,
+    "lg_throttle": 0.3,
+    "dispatch_stall": 0,
+    "branch_resolving": 0.61,
+    "no_instruction": 7.61,
+    "membar": 0,
+    "drain": 0.12,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 2.43,
+    "misc": 0.02
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "carry_plan_kernel<BuildTag<Build{900}>,3>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 1027888,
+   "alu": 526587,
+   "fma": 212724,
+   "fmaheavy": 212676,
+   "xu": 2907,
+   "wavefronts": 105264,
+   "conflicts": 70,
+   "load_wavefronts": 9174,
+   "stores": 8635,
+   "store_wavefronts": 8835,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 1103520,
+   "l2_read": 33290,
+   "red_requests": 0,
+   "l2_write": 32776,
+   "elapsed": 44560.38,
+   "elapsed_sum": 5881970,
+   "busy_issue": 4.39,
+   "busy_alu": 4.48,
+   "busy_fma": 0.91,
+   "busy_fmaheavy": 1.81,
+   "stalls": {
+    "long_scoreboard": 4,
+    "short_scoreboard": 2.28,
+    "mio_throttle": 1.24,
+    "math_pipe_throttle": 4.09,
+    "barrier": 65.12,
+    "wait": 7.75,
+    "not_selected": 5.66,
+    "lg_throttle": 0.09,
+    "dispatch_stall": 0.23,
+    "branch_resolving": 0.64,
+    "no_instruction": 1.79,
+    "membar": 0,
+    "drain": 0.01,
+    "sleeping": 1.1,
+    "tex_throttle": 0,
+    "imc_miss": 0.88,
+    "misc": 0.03
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "carry_plan_kernel<BuildTag<Build{900}>,4>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 819510,
+   "alu": 420294,
+   "fma": 183199,
+   "fmaheavy": 183057,
+   "xu": 4158,
+   "wavefronts": 86435,
+   "conflicts": 231,
+   "load_wavefronts": 4791,
+   "stores": 3277,
+   "store_wavefronts": 3709,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 363552,
+   "l2_read": 9347,
+   "red_requests": 0,
+   "l2_write": 8198,
+   "elapsed": 63981.14,
+   "elapsed_sum": 8445510,
+   "busy_issue": 2.45,
+   "busy_alu": 2.49,
+   "busy_fma": 0.54,
+   "busy_fmaheavy": 1.09,
+   "stalls": {
+    "long_scoreboard": 3.71,
+    "short_scoreboard": 1.56,
+    "mio_throttle": 0.82,
+    "math_pipe_throttle": 2.4,
+    "barrier": 76.72,
+    "wait": 3.73,
+    "not_selected": 3.16,
+    "lg_throttle": 0.06,
+    "dispatch_stall": 0.13,
+    "branch_resolving": 0.58,
+    "no_instruction": 1.69,
+    "membar": 0,
+    "drain": 0.01,
+    "sleeping": 1.29,
+    "tex_throttle": 0,
+    "imc_miss": 0.56,
+    "misc": 0.04
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

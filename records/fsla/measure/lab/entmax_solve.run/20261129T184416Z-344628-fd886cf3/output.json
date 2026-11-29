@@ -1,0 +1,6024 @@
+{
+ "experiment": "entmax_solve",
+ "question": "(no QUESTION in the header)",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "Newton from -2, a second pass counts the support, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, the least member tests the support, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from -2, bracketed, the least member tests the support, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 4 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 8 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 16 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 32 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from the threshold of 8 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 8 candidates, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 16 bins' maxima, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 32 bins' maxima, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from 16 bins' maxima, steered by a half-precision pass, random",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 217312 nonzero digits against fp64's 217312; 0 capped; the threshold within 8.28e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, a second pass counts the support, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, the least member tests the support, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from -2, bracketed, the least member tests the support, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 4 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 8 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 16 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 32 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from the threshold of 8 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 8 candidates, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 16 bins' maxima, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 32 bins' maxima, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 1 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 211253 nonzero digits against fp64's 211253; 0 capped; the threshold within 2.02e-06 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, a second pass counts the support, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, the least member tests the support, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from -2, bracketed, the least member tests the support, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 4 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 8 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 16 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 32 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from the threshold of 8 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 8 candidates, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 16 bins' maxima, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 32 bins' maxima, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 16896 nonzero digits against fp64's 16896; 0 capped; the threshold within 0.00e+00 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, a second pass counts the support, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from -2, the least member tests the support, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from -2, bracketed, the least member tests the support, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 4 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Newton from the threshold of 8 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 16 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.79e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "support-first on 32 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.79e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "Halley from the threshold of 8 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 8 candidates, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 16 bins' maxima, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from the threshold of 32 bins' maxima, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  },
+  {
+   "lab": "check",
+   "variant": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale",
+   "ok": true,
+   "detail": "0 of 4325376 levels off fp64 past the stored values' clause; 0 digits differ from fp64's, 0 past its allowance; 0 mask bits differ, the density 40086 nonzero digits against fp64's 40086; 0 capped; the threshold within 2.48e-07 of fp64"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "42bd040e1558deb2253c4d9d1c1bc6d1e683c458",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T18:44:16+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    5895.109612,
+    5892.276456,
+    5895.966027,
+    5897.148378,
+    5899.012784,
+    5896.754853,
+    5899.51166
+   ],
+   "median": 5896.754853,
+   "min": 5892.276456,
+   "max": 5899.51166,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    4.299183
+   ],
+   "median": 4.299183,
+   "min": 4.299183,
+   "max": 4.299183,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    5.607955
+   ],
+   "median": 5.607955,
+   "min": 5.607955,
+   "max": 5.607955,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    6.007576
+   ],
+   "median": 6.007576,
+   "min": 6.007576,
+   "max": 6.007576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    5518.840909,
+    5517.714489,
+    5520.42371,
+    5517.096828,
+    5520.913471,
+    5519.084339,
+    5524.409979
+   ],
+   "median": 5519.084339,
+   "min": 5517.096828,
+   "max": 5524.409979,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    4.299953
+   ],
+   "median": 4.299953,
+   "min": 4.299953,
+   "max": 4.299953,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    5.607955
+   ],
+   "median": 5.607955,
+   "min": 5.607955,
+   "max": 5.607955,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    6.007576
+   ],
+   "median": 6.007576,
+   "min": 6.007576,
+   "max": 6.007576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4353.814631,
+    4353.79581,
+    4354.039832,
+    4352.214015,
+    4353.502131,
+    4354.255386,
+    4353.778587
+   ],
+   "median": 4353.79581,
+   "min": 4352.214015,
+   "max": 4354.255386,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    3.252131
+   ],
+   "median": 3.252131,
+   "min": 3.252131,
+   "max": 3.252131,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    4.153409
+   ],
+   "median": 4.153409,
+   "min": 4.153409,
+   "max": 4.153409,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    4.481061
+   ],
+   "median": 4.481061,
+   "min": 4.481061,
+   "max": 4.481061,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4063.564157,
+    4062.981238,
+    4063.516631,
+    4062.387725,
+    4062.262192,
+    4063.606475,
+    4063.589134
+   ],
+   "median": 4063.516631,
+   "min": 4062.262192,
+   "max": 4063.606475,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    2.640388
+   ],
+   "median": 2.640388,
+   "min": 2.640388,
+   "max": 2.640388,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    3.885417
+   ],
+   "median": 3.885417,
+   "min": 3.885417,
+   "max": 3.885417,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    4.140152
+   ],
+   "median": 4.140152,
+   "min": 4.140152,
+   "max": 4.140152,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3859.869141,
+    3860.23035,
+    3858.151397,
+    3857.756747,
+    3858.935073,
+    3855.674598,
+    3860.357481
+   ],
+   "median": 3858.935073,
+   "min": 3855.674598,
+   "max": 3860.357481,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.759292
+   ],
+   "median": 1.759292,
+   "min": 1.759292,
+   "max": 1.759292,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.941288
+   ],
+   "median": 2.941288,
+   "min": 2.941288,
+   "max": 2.941288,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.174242
+   ],
+   "median": 3.174242,
+   "min": 3.174242,
+   "max": 3.174242,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3935.496626,
+    3936.822325,
+    3935.314394,
+    3937.487571,
+    3936.345526,
+    3936.998047,
+    3936.555102
+   ],
+   "median": 3936.555102,
+   "min": 3935.314394,
+   "max": 3937.487571,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.133937
+   ],
+   "median": 1.133937,
+   "min": 1.133937,
+   "max": 1.133937,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.961174
+   ],
+   "median": 1.961174,
+   "min": 1.961174,
+   "max": 1.961174,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.280303
+   ],
+   "median": 2.280303,
+   "min": 2.280303,
+   "max": 2.280303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4463.786932,
+    4466.71005,
+    4452.988696,
+    4453.89317,
+    4475.51018,
+    4442.008878,
+    4463.859908
+   ],
+   "median": 4463.786932,
+   "min": 4442.008878,
+   "max": 4475.51018,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.879439
+   ],
+   "median": 0.879439,
+   "min": 0.879439,
+   "max": 0.879439,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    2.0
+   ],
+   "median": 2.0,
+   "min": 2.0,
+   "max": 2.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.903409
+   ],
+   "median": 0.903409,
+   "min": 0.903409,
+   "max": 0.903409,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.098485
+   ],
+   "median": 1.098485,
+   "min": 1.098485,
+   "max": 1.098485,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    2064.0
+   ],
+   "median": 2064.0,
+   "min": 2064.0,
+   "max": 2064.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3694.922644,
+    3696.778883,
+    3694.854818,
+    3697.52983,
+    3694.860085,
+    3694.118371,
+    3694.401456
+   ],
+   "median": 3694.860085,
+   "min": 3694.118371,
+   "max": 3697.52983,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.678208
+   ],
+   "median": 1.678208,
+   "min": 1.678208,
+   "max": 1.678208,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.556818
+   ],
+   "median": 2.556818,
+   "min": 2.556818,
+   "max": 2.556818,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.958333
+   ],
+   "median": 2.958333,
+   "min": 2.958333,
+   "max": 2.958333,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3600.940933,
+    3600.666548,
+    3595.235204,
+    3602.453125,
+    3602.280836,
+    3603.332801,
+    3599.928445
+   ],
+   "median": 3600.940933,
+   "min": 3595.235204,
+   "max": 3603.332801,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.646484
+   ],
+   "median": 1.646484,
+   "min": 1.646484,
+   "max": 1.646484,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.235795
+   ],
+   "median": 2.235795,
+   "min": 2.235795,
+   "max": 2.235795,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.643939
+   ],
+   "median": 2.643939,
+   "min": 2.643939,
+   "max": 2.643939,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3184.574811,
+    3181.981593,
+    3187.083393,
+    3185.080848,
+    3187.02326,
+    3187.025687,
+    3190.535215
+   ],
+   "median": 3187.02326,
+   "min": 3181.981593,
+   "max": 3190.535215,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.582268
+   ],
+   "median": 1.582268,
+   "min": 1.582268,
+   "max": 1.582268,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.159091
+   ],
+   "median": 2.159091,
+   "min": 2.159091,
+   "max": 2.159091,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.481061
+   ],
+   "median": 2.481061,
+   "min": 2.481061,
+   "max": 2.481061,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3329.394295,
+    3329.337654,
+    3328.722538,
+    3330.930812,
+    3329.027462,
+    3328.54871,
+    3329.338542
+   ],
+   "median": 3329.337654,
+   "min": 3328.54871,
+   "max": 3330.930812,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.343099
+   ],
+   "median": 1.343099,
+   "min": 1.343099,
+   "max": 1.343099,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.038826
+   ],
+   "median": 2.038826,
+   "min": 2.038826,
+   "max": 2.038826,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.155303
+   ],
+   "median": 2.155303,
+   "min": 2.155303,
+   "max": 2.155303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3510.015803,
+    3509.68602,
+    3510.723307,
+    3511.677912,
+    3509.709991,
+    3507.266572,
+    3513.082741
+   ],
+   "median": 3510.015803,
+   "min": 3507.266572,
+   "max": 3513.082741,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.014915
+   ],
+   "median": 1.014915,
+   "min": 1.014915,
+   "max": 1.014915,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.212121
+   ],
+   "median": 1.212121,
+   "min": 1.212121,
+   "max": 1.212121,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.617424
+   ],
+   "median": 1.617424,
+   "min": 1.617424,
+   "max": 1.617424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, random: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    6234.423414,
+    6234.449988,
+    6236.815223,
+    6236.224669,
+    6235.327829,
+    6235.702474,
+    6234.361683
+   ],
+   "median": 6235.327829,
+   "min": 6234.361683,
+   "max": 6236.815223,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    3.341383
+   ],
+   "median": 3.341383,
+   "min": 3.341383,
+   "max": 3.341383,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    5.508523
+   ],
+   "median": 5.508523,
+   "min": 5.508523,
+   "max": 5.508523,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    6.594697
+   ],
+   "median": 6.594697,
+   "min": 6.594697,
+   "max": 6.594697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    5806.330374,
+    5805.179214,
+    5805.860381,
+    5809.569425,
+    5806.248816,
+    5806.661991,
+    5804.889441
+   ],
+   "median": 5806.248816,
+   "min": 5804.889441,
+   "max": 5809.569425,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    3.341738
+   ],
+   "median": 3.341738,
+   "min": 3.341738,
+   "max": 3.341738,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    7.0
+   ],
+   "median": 7.0,
+   "min": 7.0,
+   "max": 7.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    5.50947
+   ],
+   "median": 5.50947,
+   "min": 5.50947,
+   "max": 5.50947,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    6.594697
+   ],
+   "median": 6.594697,
+   "min": 6.594697,
+   "max": 6.594697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4801.81907,
+    4800.666252,
+    4801.567768,
+    4801.894354,
+    4801.721768,
+    4802.965495,
+    4801.147313
+   ],
+   "median": 4801.721768,
+   "min": 4800.666252,
+   "max": 4802.965495,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    2.842211
+   ],
+   "median": 2.842211,
+   "min": 2.842211,
+   "max": 2.842211,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    4.672348
+   ],
+   "median": 4.672348,
+   "min": 4.672348,
+   "max": 4.672348,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    4.992424
+   ],
+   "median": 4.992424,
+   "min": 4.992424,
+   "max": 4.992424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4468.621271,
+    4467.585227,
+    4469.725201,
+    4468.180102,
+    4469.177083,
+    4468.713305,
+    4469.365234
+   ],
+   "median": 4468.713305,
+   "min": 4467.585227,
+   "max": 4469.725201,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.720407
+   ],
+   "median": 1.720407,
+   "min": 1.720407,
+   "max": 1.720407,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    6.0
+   ],
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    3.829545
+   ],
+   "median": 3.829545,
+   "min": 3.829545,
+   "max": 3.829545,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    4.863636
+   ],
+   "median": 4.863636,
+   "min": 4.863636,
+   "max": 4.863636,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4257.073864,
+    4256.835109,
+    4257.653172,
+    4259.596473,
+    4258.907611,
+    4257.969875,
+    4257.936316
+   ],
+   "median": 4257.936316,
+   "min": 4256.835109,
+   "max": 4259.596473,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.24343
+   ],
+   "median": 1.24343,
+   "min": 1.24343,
+   "max": 1.24343,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.841856
+   ],
+   "median": 2.841856,
+   "min": 2.841856,
+   "max": 2.841856,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.890152
+   ],
+   "median": 3.890152,
+   "min": 3.890152,
+   "max": 3.890152,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3910.324278,
+    3910.433653,
+    3908.383759,
+    3908.986802,
+    3908.605705,
+    3909.06179,
+    3909.343099
+   ],
+   "median": 3909.06179,
+   "min": 3908.383759,
+   "max": 3910.433653,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.032907
+   ],
+   "median": 1.032907,
+   "min": 1.032907,
+   "max": 1.032907,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.469697
+   ],
+   "median": 1.469697,
+   "min": 1.469697,
+   "max": 1.469697,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.371212
+   ],
+   "median": 2.371212,
+   "min": 2.371212,
+   "max": 2.371212,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    4172.632339,
+    4185.58647,
+    4175.287701,
+    4174.672822,
+    4171.509529,
+    4195.025036,
+    4170.225497
+   ],
+   "median": 4174.672822,
+   "min": 4170.225497,
+   "max": 4195.025036,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.972538
+   ],
+   "median": 0.972538,
+   "min": 0.972538,
+   "max": 0.972538,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.972538
+   ],
+   "median": 0.972538,
+   "min": 0.972538,
+   "max": 0.972538,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    464.0
+   ],
+   "median": 464.0,
+   "min": 464.0,
+   "max": 464.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3851.328125,
+    3852.87938,
+    3851.236861,
+    3852.76166,
+    3852.897431,
+    3851.60973,
+    3851.149029
+   ],
+   "median": 3851.60973,
+   "min": 3851.149029,
+   "max": 3852.897431,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.297881
+   ],
+   "median": 1.297881,
+   "min": 1.297881,
+   "max": 1.297881,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.838068
+   ],
+   "median": 2.838068,
+   "min": 2.838068,
+   "max": 2.838068,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.068182
+   ],
+   "median": 3.068182,
+   "min": 3.068182,
+   "max": 3.068182,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3134.541016,
+    3129.409979,
+    3129.335642,
+    3134.975911,
+    3130.64175,
+    3130.096709,
+    3130.882694
+   ],
+   "median": 3130.64175,
+   "min": 3129.335642,
+   "max": 3134.975911,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.17294
+   ],
+   "median": 1.17294,
+   "min": 1.17294,
+   "max": 1.17294,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.977273
+   ],
+   "median": 1.977273,
+   "min": 1.977273,
+   "max": 1.977273,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.117424
+   ],
+   "median": 2.117424,
+   "min": 2.117424,
+   "max": 2.117424,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2827.286518,
+    2830.053977,
+    2826.757872,
+    2829.43099,
+    2827.273674,
+    2825.111683,
+    2829.171046
+   ],
+   "median": 2827.286518,
+   "min": 2825.111683,
+   "max": 2830.053977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.142282
+   ],
+   "median": 1.142282,
+   "min": 1.142282,
+   "max": 1.142282,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.945076
+   ],
+   "median": 1.945076,
+   "min": 1.945076,
+   "max": 1.945076,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.132576
+   ],
+   "median": 2.132576,
+   "min": 2.132576,
+   "max": 2.132576,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3150.057292,
+    3150.961766,
+    3150.584458,
+    3149.583748,
+    3148.521484,
+    3149.64536,
+    3148.451468
+   ],
+   "median": 3149.64536,
+   "min": 3148.451468,
+   "max": 3150.961766,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.072798
+   ],
+   "median": 1.072798,
+   "min": 1.072798,
+   "max": 1.072798,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.713068
+   ],
+   "median": 1.713068,
+   "min": 1.713068,
+   "max": 1.713068,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.015152
+   ],
+   "median": 2.015152,
+   "min": 2.015152,
+   "max": 2.015152,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3576.727332,
+    3570.111624,
+    3574.216323,
+    3569.778646,
+    3570.784505,
+    3562.04214,
+    3565.759943
+   ],
+   "median": 3570.111624,
+   "min": 3562.04214,
+   "max": 3576.727332,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.033321
+   ],
+   "median": 1.033321,
+   "min": 1.033321,
+   "max": 1.033321,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    2.0
+   ],
+   "median": 2.0,
+   "min": 2.0,
+   "max": 2.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.413826
+   ],
+   "median": 1.413826,
+   "min": 1.413826,
+   "max": 1.413826,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.875
+   ],
+   "median": 1.875,
+   "min": 1.875,
+   "max": 1.875,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, near the boundary: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1359.336707,
+    1358.040187,
+    1358.39098,
+    1359.266217,
+    1359.717862,
+    1360.77326,
+    1357.972479
+   ],
+   "median": 1359.266217,
+   "min": 1357.972479,
+   "max": 1360.77326,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1301.606238,
+    1302.522195,
+    1303.374822,
+    1304.666134,
+    1303.554688,
+    1301.056226,
+    1304.692353
+   ],
+   "median": 1303.374822,
+   "min": 1301.056226,
+   "max": 1304.692353,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1344.045632,
+    1342.135121,
+    1344.261423,
+    1341.368075,
+    1341.315163,
+    1343.592448,
+    1340.999527
+   ],
+   "median": 1342.135121,
+   "min": 1340.999527,
+   "max": 1344.261423,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1439.165542,
+    1439.528646,
+    1437.06179,
+    1437.211056,
+    1440.718632,
+    1437.369555,
+    1439.459162
+   ],
+   "median": 1439.165542,
+   "min": 1437.06179,
+   "max": 1440.718632,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2013.522668,
+    2013.944957,
+    2012.582682,
+    2009.958156,
+    2015.478871,
+    2013.871271,
+    2014.48834
+   ],
+   "median": 2013.871271,
+   "min": 2009.958156,
+   "max": 2015.478871,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2052.091323,
+    2049.743786,
+    2049.032434,
+    2053.175249,
+    2049.960464,
+    2050.342685,
+    2050.898023
+   ],
+   "median": 2050.342685,
+   "min": 2049.032434,
+   "max": 2053.175249,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    16896.0
+   ],
+   "median": 16896.0,
+   "min": 16896.0,
+   "max": 16896.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3259.017874,
+    3259.530954,
+    3259.662524,
+    3258.024562,
+    3259.710938,
+    3259.446082,
+    3260.606652
+   ],
+   "median": 3259.530954,
+   "min": 3258.024562,
+   "max": 3260.606652,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    16896.0
+   ],
+   "median": 16896.0,
+   "min": 16896.0,
+   "max": 16896.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2057.42513,
+    2059.501302,
+    2058.147905,
+    2058.598071,
+    2060.046934,
+    2058.488518,
+    2055.654356
+   ],
+   "median": 2058.488518,
+   "min": 2055.654356,
+   "max": 2060.046934,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2082.632812,
+    2081.971295,
+    2083.897254,
+    2083.623875,
+    2084.227154,
+    2084.073568,
+    2087.786399
+   ],
+   "median": 2083.897254,
+   "min": 2081.971295,
+   "max": 2087.786399,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    1756.936671,
+    1756.181996,
+    1757.911932,
+    1756.099491,
+    1755.66643,
+    1752.539654,
+    1755.278587
+   ],
+   "median": 1756.099491,
+   "min": 1752.539654,
+   "max": 1757.911932,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2177.194721,
+    2174.951172,
+    2174.408262,
+    2175.738281,
+    2174.927083,
+    2175.573331,
+    2175.179096
+   ],
+   "median": 2175.179096,
+   "min": 2174.408262,
+   "max": 2177.194721,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2550.592744,
+    2547.402344,
+    2547.951705,
+    2551.42732,
+    2548.562973,
+    2548.085523,
+    2549.316229
+   ],
+   "median": 2548.562973,
+   "min": 2547.402344,
+   "max": 2551.42732,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, a collapsed support: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3438.959339,
+    3440.113991,
+    3441.498284,
+    3440.928208,
+    3440.416548,
+    3440.544567,
+    3440.736151
+   ],
+   "median": 3440.544567,
+   "min": 3438.959339,
+   "max": 3441.498284,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.331262
+   ],
+   "median": 1.331262,
+   "min": 1.331262,
+   "max": 1.331262,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.803977
+   ],
+   "median": 2.803977,
+   "min": 2.803977,
+   "max": 2.803977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.386364
+   ],
+   "median": 3.386364,
+   "min": 3.386364,
+   "max": 3.386364,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, a second pass counts the support, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3237.016868,
+    3237.718513,
+    3235.806345,
+    3235.260535,
+    3236.514915,
+    3236.103161,
+    3238.695135
+   ],
+   "median": 3236.514915,
+   "min": 3235.260535,
+   "max": 3238.695135,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.331262
+   ],
+   "median": 1.331262,
+   "min": 1.331262,
+   "max": 1.331262,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    5.0
+   ],
+   "median": 5.0,
+   "min": 5.0,
+   "max": 5.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.803977
+   ],
+   "median": 2.803977,
+   "min": 2.803977,
+   "max": 2.803977,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.386364
+   ],
+   "median": 3.386364,
+   "min": 3.386364,
+   "max": 3.386364,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from -2, the least member tests the support, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3147.356712,
+    3145.737985,
+    3145.056759,
+    3145.040956,
+    3145.957978,
+    3146.79581,
+    3145.920159
+   ],
+   "median": 3145.920159,
+   "min": 3145.040956,
+   "max": 3147.356712,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.319425
+   ],
+   "median": 1.319425,
+   "min": 1.319425,
+   "max": 1.319425,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    2.675189
+   ],
+   "median": 2.675189,
+   "min": 2.675189,
+   "max": 2.675189,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    3.162879
+   ],
+   "median": 3.162879,
+   "min": 3.162879,
+   "max": 3.162879,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from -2, bracketed, the least member tests the support, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2558.706913,
+    2558.529534,
+    2559.368667,
+    2560.526397,
+    2559.344401,
+    2558.886304,
+    2559.193655
+   ],
+   "median": 2559.193655,
+   "min": 2558.529534,
+   "max": 2560.526397,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.078303
+   ],
+   "median": 1.078303,
+   "min": 1.078303,
+   "max": 1.078303,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    4.0
+   ],
+   "median": 4.0,
+   "min": 4.0,
+   "max": 4.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.839015
+   ],
+   "median": 1.839015,
+   "min": 1.839015,
+   "max": 1.839015,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    2.488636
+   ],
+   "median": 2.488636,
+   "min": 2.488636,
+   "max": 2.488636,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 4 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2293.69401,
+    2287.952947,
+    2289.376598,
+    2291.08428,
+    2289.625118,
+    2290.377131,
+    2290.90915
+   ],
+   "median": 2290.377131,
+   "min": 2287.952947,
+   "max": 2293.69401,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.005208
+   ],
+   "median": 1.005208,
+   "min": 1.005208,
+   "max": 1.005208,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.081439
+   ],
+   "median": 1.081439,
+   "min": 1.081439,
+   "max": 1.081439,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.299242
+   ],
+   "median": 1.299242,
+   "min": 1.299242,
+   "max": 1.299242,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Newton from the threshold of 8 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2467.531072,
+    2467.310547,
+    2467.978989,
+    2465.03486,
+    2465.365649,
+    2466.51379,
+    2465.742365
+   ],
+   "median": 2466.51379,
+   "min": 2465.03486,
+   "max": 2467.978989,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.195076
+   ],
+   "median": 0.195076,
+   "min": 0.195076,
+   "max": 0.195076,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    1.0
+   ],
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.195076
+   ],
+   "median": 0.195076,
+   "min": 0.195076,
+   "max": 0.195076,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    0.590909
+   ],
+   "median": 0.590909,
+   "min": 0.590909,
+   "max": 0.590909,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    13600.0
+   ],
+   "median": 13600.0,
+   "min": 13600.0,
+   "max": 13600.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 16 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    3261.81901,
+    3265.288589,
+    3257.926077,
+    3261.775154,
+    3261.785334,
+    3264.01746,
+    3258.484908
+   ],
+   "median": 3261.785334,
+   "min": 3257.926077,
+   "max": 3265.288589,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    16896.0
+   ],
+   "median": 16896.0,
+   "min": 16896.0,
+   "max": 16896.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "support-first on 32 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2376.828658,
+    2375.021839,
+    2374.368371,
+    2372.458807,
+    2372.663885,
+    2371.782848,
+    2373.308357
+   ],
+   "median": 2373.308357,
+   "min": 2371.782848,
+   "max": 2376.828658,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.006096
+   ],
+   "median": 1.006096,
+   "min": 1.006096,
+   "max": 1.006096,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.095644
+   ],
+   "median": 1.095644,
+   "min": 1.095644,
+   "max": 1.095644,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.352273
+   ],
+   "median": 1.352273,
+   "min": 1.352273,
+   "max": 1.352273,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "Halley from the threshold of 8 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2441.290424,
+    2442.193004,
+    2443.770774,
+    2441.087654,
+    2442.72313,
+    2444.897372,
+    2442.573686
+   ],
+   "median": 2442.573686,
+   "min": 2441.087654,
+   "max": 2444.897372,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.005031
+   ],
+   "median": 1.005031,
+   "min": 1.005031,
+   "max": 1.005031,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    2.0
+   ],
+   "median": 2.0,
+   "min": 2.0,
+   "max": 2.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.078598
+   ],
+   "median": 1.078598,
+   "min": 1.078598,
+   "max": 1.078598,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.287879
+   ],
+   "median": 1.287879,
+   "min": 1.287879,
+   "max": 1.287879,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 8 candidates, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2358.072325,
+    2357.397431,
+    2354.711766,
+    2355.988696,
+    2355.819366,
+    2356.653646,
+    2357.675071
+   ],
+   "median": 2356.653646,
+   "min": 2354.711766,
+   "max": 2358.072325,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.016158
+   ],
+   "median": 1.016158,
+   "min": 1.016158,
+   "max": 1.016158,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.237689
+   ],
+   "median": 1.237689,
+   "min": 1.237689,
+   "max": 1.237689,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.651515
+   ],
+   "median": 1.651515,
+   "min": 1.651515,
+   "max": 1.651515,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 16 bins' maxima, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2737.990294,
+    2735.031783,
+    2734.848426,
+    2737.711293,
+    2738.481179,
+    2735.942649,
+    2735.924953
+   ],
+   "median": 2735.942649,
+   "min": 2734.848426,
+   "max": 2738.481179,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.008049
+   ],
+   "median": 1.008049,
+   "min": 1.008049,
+   "max": 1.008049,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    3.0
+   ],
+   "median": 3.0,
+   "min": 3.0,
+   "max": 3.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.121212
+   ],
+   "median": 1.121212,
+   "min": 1.121212,
+   "max": 1.121212,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.420455
+   ],
+   "median": 1.420455,
+   "min": 1.420455,
+   "max": 1.420455,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from the threshold of 32 bins' maxima, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: a 64-token block",
+   "unit": "cycles a block (the CTA's span over its blocks)",
+   "samples": [
+    2615.413589,
+    2614.325876,
+    2612.83866,
+    2615.687559,
+    2612.832682,
+    2613.324692,
+    2614.078362
+   ],
+   "median": 2614.078362,
+   "min": 2612.832682,
+   "max": 2615.687559,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: passes a token, the mean",
+   "unit": "passes",
+   "samples": [
+    1.000473
+   ],
+   "median": 1.000473,
+   "min": 1.000473,
+   "max": 1.000473,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: passes a token, the most",
+   "unit": "passes",
+   "samples": [
+    2.0
+   ],
+   "median": 2.0,
+   "min": 2.0,
+   "max": 2.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: passes a warp (its 16 tokens' vote), the mean",
+   "unit": "passes",
+   "samples": [
+    1.006629
+   ],
+   "median": 1.006629,
+   "min": 1.006629,
+   "max": 1.006629,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: passes a block (its 4 warps' most), the mean",
+   "unit": "passes",
+   "samples": [
+    1.026515
+   ],
+   "median": 1.026515,
+   "min": 1.026515,
+   "max": 1.026515,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: tokens settled with no pass",
+   "unit": "tokens",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: digits that differ from fp64's",
+   "unit": "digits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  },
+  {
+   "lab": "result",
+   "name": "the jump from 16 bins' maxima, steered by a half-precision pass, five times the scale: mask bits that differ from fp64's",
+   "unit": "bits",
+   "samples": [
+    0.0
+   ],
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "unstable": false
+  }
+ ],
+ "kernels": {
+  "void entmax_solve::solve<(int)11>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 212,
+   "ops": {
+    "FADD": 1061,
+    "FMNMX": 904,
+    "FFMA": 554,
+    "FSETP.GT.AND": 384,
+    "FMUL": 190,
+    "STG.E": 132,
+    "SHFL.BFLY": 106,
+    "HFMA2.MMA": 102,
+    "LDG.E.64": 64,
+    "F2FP.F16.F32.PACK_AB": 64,
+    "HFMA2.RELU": 64,
+    "HSET2.BF.GT.AND": 64
+   }
+  },
+  "void entmax_solve::solve<(int)10>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 202,
+   "ops": {
+    "FMNMX": 806,
+    "FADD": 805,
+    "FFMA": 456,
+    "FSETP.GT.AND": 256,
+    "FMUL": 180,
+    "STG.E": 132,
+    "SHFL.BFLY": 98,
+    "LDG.E.64": 64,
+    "FSEL": 42,
+    "FSETP.GEU.AND": 26,
+    "LOP3.LUT": 18,
+    "NOP": 14
+   }
+  },
+  "void entmax_solve::solve<(int)9>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 173,
+   "ops": {
+    "FADD": 753,
+    "FMNMX": 630,
+    "FFMA": 424,
+    "FSETP.GT.AND": 256,
+    "FMUL": 172,
+    "STG.E": 132,
+    "SHFL.BFLY": 74,
+    "LDG.E.64": 64,
+    "FSEL": 42,
+    "LOP3.LUT": 18,
+    "FSETP.GEU.AND": 18,
+    "NOP": 10
+   }
+  },
+  "void entmax_solve::solve<(int)8>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 163,
+   "ops": {
+    "FMNMX": 814,
+    "FADD": 727,
+    "FFMA": 408,
+    "FSETP.GT.AND": 256,
+    "FMUL": 168,
+    "STG.E": 132,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 62,
+    "FSEL": 42,
+    "LOP3.LUT": 19,
+    "FSETP.GEU.AND": 14,
+    "MOV": 11
+   }
+  },
+  "void entmax_solve::solve<(int)7>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 165,
+   "ops": {
+    "FMNMX": 682,
+    "FADD": 459,
+    "FFMA": 284,
+    "FMUL": 178,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 46,
+    "FSEL": 24,
+    "FSETP.GEU.AND": 16,
+    "NOP": 15,
+    "LOP3.LUT": 12
+   }
+  },
+  "void entmax_solve::solve<(int)6>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 255,
+   "ops": {
+    "FMNMX": 1678,
+    "FADD": 538,
+    "FFMA": 328,
+    "FMUL": 179,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "SHFL.BFLY": 82,
+    "LDG.E.64": 64,
+    "FSEL": 26,
+    "FSETP.GEU.AND": 26,
+    "LOP3.LUT": 11,
+    "IMAD.MOV.U32": 11
+   }
+  },
+  "void entmax_solve::solve<(int)5>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 255,
+   "ops": {
+    "FMNMX": 1094,
+    "FADD": 486,
+    "FFMA": 296,
+    "FMUL": 171,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 58,
+    "FSEL": 26,
+    "FSETP.GEU.AND": 18,
+    "IMAD.MOV.U32": 13,
+    "NOP": 12
+   }
+  },
+  "void entmax_solve::solve<(int)4>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 160,
+   "ops": {
+    "FMNMX": 678,
+    "FADD": 458,
+    "FFMA": 280,
+    "FMUL": 167,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 46,
+    "FSEL": 24,
+    "FSETP.GEU.AND": 14,
+    "NOP": 13,
+    "LOP3.LUT": 12
+   }
+  },
+  "void entmax_solve::solve<(int)3>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 160,
+   "ops": {
+    "FADD": 445,
+    "FMNMX": 406,
+    "FFMA": 272,
+    "FMUL": 165,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 40,
+    "FSEL": 24,
+    "FSETP.GEU.AND": 12,
+    "LOP3.LUT": 11,
+    "NOP": 11
+   }
+  },
+  "void entmax_solve::solve<(int)2>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 163,
+   "ops": {
+    "FADD": 410,
+    "FMNMX": 398,
+    "FFMA": 268,
+    "FMUL": 160,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 24,
+    "FSEL": 16,
+    "NOP": 12,
+    "FSETP.GEU.AND": 8,
+    "LOP3.LUT": 7
+   }
+  },
+  "void entmax_solve::solve<(int)1>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 160,
+   "ops": {
+    "FADD": 409,
+    "FMNMX": 394,
+    "FFMA": 264,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 24,
+    "FSEL": 16,
+    "NOP": 11,
+    "LOP3.LUT": 7,
+    "FSETP.GEU.AND": 6
+   }
+  },
+  "void entmax_solve::solve<(int)0>(long long *, const float *, float *, int *, float *, int)": {
+   "regs": 156,
+   "ops": {
+    "FADD": 535,
+    "FFMA": 264,
+    "FMNMX": 260,
+    "FMUL": 149,
+    "STG.E": 132,
+    "FSETP.GT.AND": 128,
+    "FSETP.GE.AND": 124,
+    "LDG.E.64": 64,
+    "SHFL.BFLY": 20,
+    "NOP": 12,
+    "FSEL": 10,
+    "LOP3.LUT": 7
+   }
+  }
+ },
+ "counters": {
+  "solve<0>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 6139728,
+   "alu": 2042214,
+   "fma": 3738948,
+   "fmaheavy": 1016503,
+   "xu": 35532,
+   "wavefronts": 81650,
+   "conflicts": 26,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1041597,
+   "elapsed": 65091.61,
+   "elapsed_sum": 8592092,
+   "busy_issue": 17.87,
+   "busy_alu": 11.88,
+   "busy_fma": 10.89,
+   "busy_fmaheavy": 5.93,
+   "stalls": {
+    "long_scoreboard": 40.83,
+    "short_scoreboard": 2.41,
+    "mio_throttle": 0.39,
+    "math_pipe_throttle": 1.19,
+    "barrier": 0,
+    "wait": 2.43,
+    "not_selected": 8.4,
+    "lg_throttle": 30.33,
+    "dispatch_stall": 0.19,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.65,
+    "membar": 0,
+    "drain": 2.59,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.95,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<1>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 5482386,
+   "alu": 2107356,
+   "fma": 2992776,
+   "fmaheavy": 815553,
+   "xu": 35532,
+   "wavefronts": 105378,
+   "conflicts": 66,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1034822,
+   "elapsed": 65845.2,
+   "elapsed_sum": 8691566,
+   "busy_issue": 15.78,
+   "busy_alu": 12.12,
+   "busy_fma": 8.61,
+   "busy_fmaheavy": 4.7,
+   "stalls": {
+    "long_scoreboard": 38.49,
+    "short_scoreboard": 3.07,
+    "mio_throttle": 0.57,
+    "math_pipe_throttle": 2.86,
+    "barrier": 0,
+    "wait": 2.74,
+    "not_selected": 6.54,
+    "lg_throttle": 30.57,
+    "dispatch_stall": 0.2,
+    "branch_resolving": 0.09,
+    "no_instruction": 2.02,
+    "membar": 0,
+    "drain": 2.63,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.36,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<2>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 4449456,
+   "alu": 1700502,
+   "fma": 2393256,
+   "fmaheavy": 658025,
+   "xu": 35088,
+   "wavefronts": 80817,
+   "conflicts": 81,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1058293,
+   "elapsed": 70111.24,
+   "elapsed_sum": 9254684,
+   "busy_issue": 12.03,
+   "busy_alu": 9.19,
+   "busy_fma": 6.47,
+   "busy_fmaheavy": 3.57,
+   "stalls": {
+    "long_scoreboard": 42.99,
+    "short_scoreboard": 2.09,
+    "mio_throttle": 0.49,
+    "math_pipe_throttle": 2.06,
+    "barrier": 0,
+    "wait": 2.03,
+    "not_selected": 5.04,
+    "lg_throttle": 34.78,
+    "dispatch_stall": 0.2,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.49,
+    "membar": 0,
+    "drain": 2.4,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.31,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<3>": {
+   "hmma": 4224,
+   "imma": 0,
+   "inst": 4241743,
+   "alu": 1607650,
+   "fma": 2264108,
+   "fmaheavy": 620757,
+   "xu": 28842,
+   "wavefronts": 100496,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1043666,
+   "elapsed": 64426.74,
+   "elapsed_sum": 8504330,
+   "busy_issue": 12.48,
+   "busy_alu": 9.45,
+   "busy_fma": 6.67,
+   "busy_fmaheavy": 3.67,
+   "stalls": {
+    "long_scoreboard": 42.55,
+    "short_scoreboard": 1.95,
+    "mio_throttle": 0.3,
+    "math_pipe_throttle": 1.85,
+    "barrier": 0,
+    "wait": 2.36,
+    "not_selected": 4.86,
+    "lg_throttle": 33.51,
+    "dispatch_stall": 0.14,
+    "branch_resolving": 0.08,
+    "no_instruction": 1.27,
+    "membar": 0,
+    "drain": 2.49,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.37,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<4>": {
+   "hmma": 3168,
+   "imma": 0,
+   "inst": 3801938,
+   "alu": 1584346,
+   "fma": 1865258,
+   "fmaheavy": 539461,
+   "xu": 22860,
+   "wavefronts": 90880,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1044202,
+   "elapsed": 63652.91,
+   "elapsed_sum": 8402184,
+   "busy_issue": 11.32,
+   "busy_alu": 9.43,
+   "busy_fma": 5.56,
+   "busy_fmaheavy": 3.23,
+   "stalls": {
+    "long_scoreboard": 42.45,
+    "short_scoreboard": 1.34,
+    "mio_throttle": 0.26,
+    "math_pipe_throttle": 1.93,
+    "barrier": 0,
+    "wait": 2.64,
+    "not_selected": 4.58,
+    "lg_throttle": 35.51,
+    "dispatch_stall": 0.16,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.57,
+    "membar": 0,
+    "drain": 2.59,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.4,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<5>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 3530687,
+   "alu": 1714219,
+   "fma": 1476323,
+   "fmaheavy": 446846,
+   "xu": 16650,
+   "wavefronts": 88094,
+   "conflicts": 46,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1057211,
+   "elapsed": 60957.48,
+   "elapsed_sum": 8046388,
+   "busy_issue": 10.98,
+   "busy_alu": 10.65,
+   "busy_fma": 4.6,
+   "busy_fmaheavy": 2.8,
+   "stalls": {
+    "long_scoreboard": 41.82,
+    "short_scoreboard": 2.27,
+    "mio_throttle": 0.4,
+    "math_pipe_throttle": 2.57,
+    "barrier": 0,
+    "wait": 3.58,
+    "not_selected": 4.77,
+    "lg_throttle": 31.65,
+    "dispatch_stall": 0.22,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.19,
+    "membar": 0,
+    "drain": 2.6,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.6,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<6>": {
+   "hmma": 0,
+   "imma": 0,
+   "inst": 3426984,
+   "alu": 2004210,
+   "fma": 1082976,
+   "fmaheavy": 321188,
+   "xu": 9948,
+   "wavefronts": 95580,
+   "conflicts": 60,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1057629,
+   "elapsed": 63066.94,
+   "elapsed_sum": 8324836,
+   "busy_issue": 10.3,
+   "busy_alu": 12.04,
+   "busy_fma": 3.26,
+   "busy_fmaheavy": 1.95,
+   "stalls": {
+    "long_scoreboard": 40.17,
+    "short_scoreboard": 2.55,
+    "mio_throttle": 0.48,
+    "math_pipe_throttle": 3.34,
+    "barrier": 0,
+    "wait": 4.62,
+    "not_selected": 5.02,
+    "lg_throttle": 31.73,
+    "dispatch_stall": 0.26,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.33,
+    "membar": 0,
+    "drain": 2.82,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.48,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<7>": {
+   "hmma": 3168,
+   "imma": 0,
+   "inst": 3573972,
+   "alu": 1496652,
+   "fma": 1728924,
+   "fmaheavy": 491909,
+   "xu": 25824,
+   "wavefronts": 84384,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1039509,
+   "elapsed": 58233.98,
+   "elapsed_sum": 7686886,
+   "busy_issue": 11.63,
+   "busy_alu": 9.74,
+   "busy_fma": 5.63,
+   "busy_fmaheavy": 3.22,
+   "stalls": {
+    "long_scoreboard": 44.33,
+    "short_scoreboard": 2.5,
+    "mio_throttle": 0.45,
+    "math_pipe_throttle": 1.97,
+    "barrier": 0,
+    "wait": 2.57,
+    "not_selected": 4.53,
+    "lg_throttle": 34.76,
+    "dispatch_stall": 0.21,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.11,
+    "membar": 0,
+    "drain": 2.78,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.46,
+    "misc": 0.01
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<8>": {
+   "hmma": 3168,
+   "imma": 0,
+   "inst": 3319740,
+   "alu": 1451991,
+   "fma": 1528884,
+   "fmaheavy": 403333,
+   "xu": 18390,
+   "wavefronts": 78960,
+   "conflicts": 0,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1051183,
+   "elapsed": 62452.45,
+   "elapsed_sum": 8243724,
+   "busy_issue": 10.08,
+   "busy_alu": 8.81,
+   "busy_fma": 4.65,
+   "busy_fmaheavy": 2.47,
+   "stalls": {
+    "long_scoreboard": 45.96,
+    "short_scoreboard": 2.14,
+    "mio_throttle": 0.38,
+    "math_pipe_throttle": 1.78,
+    "barrier": 0,
+    "wait": 2.71,
+    "not_selected": 3.83,
+    "lg_throttle": 35.91,
+    "dispatch_stall": 0.15,
+    "branch_resolving": 0.08,
+    "no_instruction": 1.32,
+    "membar": 0,
+    "drain": 2.48,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.48,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<9>": {
+   "hmma": 7393,
+   "imma": 0,
+   "inst": 3127487,
+   "alu": 1230551,
+   "fma": 1542144,
+   "fmaheavy": 415550,
+   "xu": 17904,
+   "wavefronts": 91485,
+   "conflicts": 93,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1063211,
+   "elapsed": 61616.08,
+   "elapsed_sum": 8133322,
+   "busy_issue": 9.62,
+   "busy_alu": 7.56,
+   "busy_fma": 4.75,
+   "busy_fmaheavy": 2.57,
+   "stalls": {
+    "long_scoreboard": 42.43,
+    "short_scoreboard": 1.62,
+    "mio_throttle": 0.49,
+    "math_pipe_throttle": 1.32,
+    "barrier": 0,
+    "wait": 2.22,
+    "not_selected": 3.41,
+    "lg_throttle": 34.54,
+    "dispatch_stall": 0.18,
+    "branch_resolving": 0.08,
+    "no_instruction": 1.22,
+    "membar": 0,
+    "drain": 2.4,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.44,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<10>": {
+   "hmma": 7391,
+   "imma": 0,
+   "inst": 3343197,
+   "alu": 1382312,
+   "fma": 1583924,
+   "fmaheavy": 396902,
+   "xu": 17142,
+   "wavefronts": 114817,
+   "conflicts": 113,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1059382,
+   "elapsed": 67856.89,
+   "elapsed_sum": 8957110,
+   "busy_issue": 9.34,
+   "busy_alu": 7.72,
+   "busy_fma": 4.43,
+   "busy_fmaheavy": 2.23,
+   "stalls": {
+    "long_scoreboard": 42.87,
+    "short_scoreboard": 1.07,
+    "mio_throttle": 0.27,
+    "math_pipe_throttle": 1.37,
+    "barrier": 0,
+    "wait": 2.22,
+    "not_selected": 3.49,
+    "lg_throttle": 35.5,
+    "dispatch_stall": 0.27,
+    "branch_resolving": 0.07,
+    "no_instruction": 1.28,
+    "membar": 0,
+    "drain": 2.18,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.45,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "solve<11>": {
+   "hmma": 106874,
+   "imma": 0,
+   "inst": 3020080,
+   "alu": 1198434,
+   "fma": 1361696,
+   "fmaheavy": 420807,
+   "xu": 20352,
+   "wavefronts": 92353,
+   "conflicts": 65,
+   "load_wavefronts": 0,
+   "stores": 0,
+   "store_wavefronts": 0,
+   "atomics": 0,
+   "atomic_wavefronts": 0,
+   "copy_bypass_bytes": 0,
+   "copy_access_bytes": 0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 17301504,
+   "l2_read": 540672,
+   "red_requests": 0,
+   "l2_write": 1071808,
+   "elapsed": 60813.47,
+   "elapsed_sum": 8027378,
+   "busy_issue": 9.42,
+   "busy_alu": 7.46,
+   "busy_fma": 4.77,
+   "busy_fmaheavy": 2.64,
+   "stalls": {
+    "long_scoreboard": 47.25,
+    "short_scoreboard": 2.26,
+    "mio_throttle": 0.63,
+    "math_pipe_throttle": 1.31,
+    "barrier": 0,
+    "wait": 2.35,
+    "not_selected": 3.15,
+    "lg_throttle": 35.35,
+    "dispatch_stall": 0.48,
+    "branch_resolving": 0.09,
+    "no_instruction": 1.91,
+    "membar": 0,
+    "drain": 2.53,
+    "sleeping": 0,
+    "tex_throttle": 0,
+    "imc_miss": 0.51,
+    "misc": 0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}

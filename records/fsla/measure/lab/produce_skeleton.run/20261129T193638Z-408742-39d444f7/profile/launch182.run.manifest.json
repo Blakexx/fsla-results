@@ -1,0 +1,21 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void skeleton<1, 1, 0>(Plan, unsigned long long *)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void skeleton<1, 1, 0>(Plan, unsigned long long *)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void skeleton<1, 1, 0>(Plan, unsigned long long *)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 37888,
+     "dram__bytes_write.sum": 0
+    }
+   },
+   "rules": {}
+  }
+ ]
+}
