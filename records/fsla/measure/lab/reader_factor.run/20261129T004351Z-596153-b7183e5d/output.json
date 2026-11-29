@@ -1,0 +1,208 @@
+{
+ "experiment": "reader_factor",
+ "question": "does the prefill readout's reader factor read the producer's scales head-major no slower than token-major? The owner ruled the scales' layout a free axis (2026-11-28: the fastest, where no consumer is slower); the producer writes them head-major `[B, H, T]` at ~36 us less than token-major `[B, T, H]` at its cell (`write_pattern`), and the readout (`fsla/ops/prefill.py`'s `reader_factor`) is the one built reader of a whole call's scales: each token's read levels' scales multiplied, into `[B H, T]`.",
+ "arch": "sm_90a",
+ "device": "NVIDIA H100 80GB HBM3",
+ "checks": [
+  {
+   "lab": "check",
+   "variant": "the reader factor at the cell, the scales token-major",
+   "ok": true,
+   "detail": "0 of 262144 factors differ"
+  },
+  {
+   "lab": "check",
+   "variant": "the reader factor at the cell, the scales head-major",
+   "ok": true,
+   "detail": "0 of 262144 factors differ"
+  }
+ ],
+ "driver": "580.196.07",
+ "toolkit": "Build cuda_13.5.r13.5/compiler.39125733_0",
+ "git": {
+  "sha": "ebe508bdbb7eeba0531b1c52df2088a041a3714d",
+  "dirty": false
+ },
+ "reps": 7,
+ "date": "2026-11-29T00:43:51+00:00",
+ "utilization_before": 0,
+ "inputs": {},
+ "results": [
+  {
+   "lab": "result",
+   "name": "the reader factor at the cell, the scales token-major",
+   "unit": "microseconds a launch",
+   "samples": [
+    8.064,
+    6.4,
+    6.24,
+    5.76,
+    6.208,
+    5.696,
+    5.856
+   ],
+   "median": 6.208,
+   "min": 5.696,
+   "max": 8.064,
+   "unstable": true
+  },
+  {
+   "lab": "result",
+   "name": "the reader factor at the cell, the scales head-major",
+   "unit": "microseconds a launch",
+   "samples": [
+    5.344,
+    5.12,
+    5.152,
+    6.784,
+    5.696,
+    5.408,
+    5.44
+   ],
+   "median": 5.408,
+   "min": 5.12,
+   "max": 6.784,
+   "unstable": true
+  }
+ ],
+ "kernels": {
+  "void reader_factor::factor<(int)1>(const float *, const float *, float *)": {
+   "regs": 12,
+   "ops": {
+    "NOP": 15,
+    "LDC.64": 3,
+    "IMAD.WIDE": 3,
+    "S2R": 2,
+    "LDG.E": 2,
+    "LDC": 1,
+    "ULDC.64": 1,
+    "LEA": 1,
+    "FMUL": 1,
+    "STG.E": 1,
+    "EXIT": 1,
+    "BRA": 1
+   }
+  },
+  "void reader_factor::factor<(int)0>(const float *, const float *, float *)": {
+   "regs": 12,
+   "ops": {
+    "NOP": 9,
+    "LDC.64": 3,
+    "IMAD.WIDE": 3,
+    "S2R": 2,
+    "LEA": 2,
+    "SHF.R.S32.HI": 2,
+    "LDG.E": 2,
+    "LDC": 1,
+    "ULDC.64": 1,
+    "LEA.HI": 1,
+    "LOP3.LUT": 1,
+    "IADD3": 1
+   }
+  }
+ },
+ "counters": {
+  "factor<0>": {
+   "hmma": 0.0,
+   "imma": 0.0,
+   "inst": 180224.0,
+   "alu": 57344.0,
+   "fma": 32768.0,
+   "fmaheavy": 25096.0,
+   "xu": 0.0,
+   "wavefronts": 8192.0,
+   "conflicts": 0.0,
+   "load_wavefronts": 0.0,
+   "stores": 0.0,
+   "store_wavefronts": 0.0,
+   "atomics": 0.0,
+   "atomic_wavefronts": 0.0,
+   "copy_bypass_bytes": 0.0,
+   "copy_access_bytes": 0.0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 7200768.0,
+   "l2_read": 169116.0,
+   "red_requests": 0.0,
+   "l2_write": 32768.0,
+   "elapsed": 7702.32,
+   "elapsed_sum": 1016706.0,
+   "busy_issue": 4.61,
+   "busy_alu": 2.82,
+   "busy_fma": 1.42,
+   "busy_fmaheavy": 2.44,
+   "stalls": {
+    "long_scoreboard": 67.56,
+    "short_scoreboard": 3.81,
+    "mio_throttle": 11.65,
+    "math_pipe_throttle": 0.19,
+    "barrier": 0.0,
+    "wait": 2.03,
+    "not_selected": 1.74,
+    "lg_throttle": 0.0,
+    "dispatch_stall": 0.95,
+    "branch_resolving": 0.3,
+    "no_instruction": 6.02,
+    "membar": 0.0,
+    "drain": 0.96,
+    "sleeping": 0.0,
+    "tex_throttle": 0.0,
+    "imc_miss": 1.23,
+    "misc": 0.0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  },
+  "factor<1>": {
+   "hmma": 0.0,
+   "imma": 0.0,
+   "inst": 131072.0,
+   "alu": 8192.0,
+   "fma": 32768.0,
+   "fmaheavy": 24703.0,
+   "xu": 0.0,
+   "wavefronts": 8192.0,
+   "conflicts": 0.0,
+   "load_wavefronts": 0.0,
+   "stores": 0.0,
+   "store_wavefronts": 0.0,
+   "atomics": 0.0,
+   "atomic_wavefronts": 0.0,
+   "copy_bypass_bytes": 0.0,
+   "copy_access_bytes": 0.0,
+   "global_reads": 0.0,
+   "global_fill_bytes": 2097152.0,
+   "l2_read": 65536.0,
+   "red_requests": 0.0,
+   "l2_write": 32768.0,
+   "elapsed": 6781.05,
+   "elapsed_sum": 895098.0,
+   "busy_issue": 3.8,
+   "busy_alu": 0.46,
+   "busy_fma": 1.6,
+   "busy_fmaheavy": 2.75,
+   "stalls": {
+    "long_scoreboard": 61.07,
+    "short_scoreboard": 2.58,
+    "mio_throttle": 17.95,
+    "math_pipe_throttle": 0.03,
+    "barrier": 0.0,
+    "wait": 2.56,
+    "not_selected": 2.21,
+    "lg_throttle": 0.0,
+    "dispatch_stall": 0.67,
+    "branch_resolving": 0.42,
+    "no_instruction": 8.71,
+    "membar": 0.0,
+    "drain": 1.14,
+    "sleeping": 0.0,
+    "tex_throttle": 0.0,
+    "imc_miss": 1.39,
+    "misc": 0.0
+   },
+   "uncollected": [
+    "l1tex__data_pipe_lsu_wavefronts_mem_lg_cmd_read.sum"
+   ]
+  }
+ }
+}
