@@ -1,7 +1,7 @@
 """fsla-results' root package: its checks and gate over the data (the tracked tree beside them: records/ holds no BUILD
 file, so its files are this package's), the records' index as a build output, and the store's command line."""
 
-load("@fsla_devtools//bazel:defs.bzl", "bazel_version_test", "hermetic_test", "results_index", "starlark_layout_test")
+load("@fsla_devtools//bazel:defs.bzl", "bazel_version_test", "hermetic_test", "results_index", "starlark_layout_test", "stub_test")
 load("@results_env//:flags.bzl", "VENV")
 load("//bazel:defs.bzl", "docrefs_test", "results_run", "tree_part", "tree_test")
 
@@ -50,6 +50,13 @@ bazel_version_test(
     version = ".bazelversion",
 )
 
+#: THE FRONT DOOR STUB (`bazel/bazel`) is fsla-devtools' own file, byte for byte: the pinned commit's
+stub_test(
+    name = "stub",
+    size = "small",
+    stub = "//bazel:bazel",
+)
+
 #: THE STARLARK LAYOUT LINT (fsla-devtools' `starlark_layout_test`): this tree's .bzl keep the standard layout
 starlark_layout_test(
     name = "starlark_layout",
@@ -71,6 +78,7 @@ hermetic_test(
         ":records",
         ":results",
         ":starlark_layout",
+        ":stub",
     ],
     sandbox = True,
     venv = VENV,
@@ -86,6 +94,7 @@ test_suite(
         ":hermetic",
         ":records",
         ":starlark_layout",
+        ":stub",
     ],
 )
 

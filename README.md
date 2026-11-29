@@ -58,7 +58,8 @@ The store's command line runs on this checkout's records by `--root`:
     bazel run //:results -- --root records verdict --reference LABEL
 
 Bazel is fsla's pinned bazelisk (a fsla checkout's `python3 tools/bootstrap.py` links it), run through this checkout's
-front door (`bazel/bazel`), which runs fsla-devtools' from the machine's fsla-devtools checkout.
+front door (`bazel/bazel`, fsla-devtools' stub byte for byte, which `//:stub` holds), which runs fsla-devtools' from the
+commit `MODULE.bazel` pins.
 
 ## Publishing
 
