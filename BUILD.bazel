@@ -41,7 +41,6 @@ docrefs_test(
     name = "docrefs",
     size = "small",
     data = "//:MODULE.bazel",
-    lock = "references.lock.json",
 )
 
 #: .bazelversion is the Bazel release fsla-devtools' shared pins are tested with

@@ -10,10 +10,10 @@
     "MODULE.bazel",
     "MODULE.bazel.lock",
     "README.md",
+    "README.md.refs",
     "bazel",
     "legacy_paths.json",
     "records",
-    "references.lock.json",
     "requirements.in",
     "requirements.lock"
   ],

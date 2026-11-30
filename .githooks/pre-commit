@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# fsla-results' commit gate, in the tree: `core.hooksPath` points a checkout here (per worktree). It runs
-# `bazel test //:gate` on the commit as git will write it (`fsla_devtools.graph.front_door`'s `commit_gate`, every FSLA
-# repository's), through this workspace's front door.
+# fsla-results' commit gate, in the tree: `core.hooksPath` points a checkout here (per worktree). It runs the content
+# tripwire over the staged diff (`fsla_devtools.tripwire`, through this workspace's front door), then the data's gate,
+# `bazel test //:gate` (the store's check over the records, the declarations, the doc references, the hermetic check):
+# no merge queue lands this repository's commits, so a commit is gated here.
 set -euo pipefail
 root="$(git rev-parse --show-toplevel)"
 "$root/bazel/bazel" --tripwire --staged
-exec "$root/bazel/bazel" --commit-gate
+cd "$root"
+exec bazel test //:gate
