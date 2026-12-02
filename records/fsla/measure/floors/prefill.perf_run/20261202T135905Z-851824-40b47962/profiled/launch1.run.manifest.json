@@ -1,0 +1,27 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void at::vectorized_elementwise_kernel<4, at::FillFunctor<float>, std::array<char *, 1>, 0>(int, T2, T3)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void at::vectorized_elementwise_kernel<4, at::FillFunctor<float>, std::array<char *, 1>, 0>(int, T2, T3)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void at::vectorized_elementwise_kernel<4, at::FillFunctor<float>, std::array<char *, 1>, 0>(int, T2, T3)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 4864,
+     "dram__bytes_write.sum": 512,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 0,
+     "lts__t_sectors_srcunit_tex.sum": 524288,
+     "sm__inst_executed.sum": 376832,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

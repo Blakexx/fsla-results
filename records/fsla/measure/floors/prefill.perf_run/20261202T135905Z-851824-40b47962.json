@@ -1,0 +1,55 @@
+{
+ "format": 2,
+ "key": "679cd7d7a96961f246d786d6",
+ "label": "@fsla//measure/floors:prefill.perf_run",
+ "ok": true,
+ "output": "20261202T135905Z-851824-40b47962/output.json",
+ "parts": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/launch1.run.manifest.json",
+  "profiled/launch2.run.manifest.json",
+  "profiled/launch3.run.manifest.json",
+  "profiled/launch4.run.manifest.json",
+  "profiled/launch5.run.manifest.json",
+  "profiled/launch6.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "stamped/launch0.run.manifest.json",
+  "stamped/launch1.run.manifest.json",
+  "stamped/launch2.run.manifest.json",
+  "stamped/launch3.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "stamped/records/launch1.record.json",
+  "stamped/records/launch2.record.json",
+  "stamped/records/launch3.record.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "fsla": {
+    "branch": "master",
+    "checkout": "fsla-standalone",
+    "diff_sha256": null,
+    "git_sha": "eeeb4feeccfa640da4b5099bd0487c6cb14eab01"
+   }
+  },
+  "host": "DESKTOP-MKIUJID",
+  "run": "20261202T135905Z-851824-40b47962"
+ },
+ "run": "20261202T135905Z-851824-40b47962",
+ "semantics": {
+  "arm": "prefill",
+  "cell": "carry-alt-k4-256x256-T65536",
+  "kind": "perf_run",
+  "rates": "h100-80gb-hbm3",
+  "reps": 20,
+  "work": "standard"
+ },
+ "utc": "2026-12-02T13:59:38Z",
+ "wall_s": null
+}

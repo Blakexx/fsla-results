@@ -1,0 +1,39 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: the figures are of scope cta0, the first of 512: the others are not measured",
+  "note: no window, so no period and no role's phases: scope 'cta0': no region begin recurs 5+ times on its first carrying lane",
+  "note: profile rules not run (no --profile)"
+ ],
+ "places": [
+  {
+   "place": "void intra::intra_kernel<fsla::BuildTag<fsla::Build{900}>, 64, 1024>(intra::Args)",
+   "kernel": true,
+   "figures": {
+    "health": {
+     "lanes": 12,
+     "roles": 3,
+     "stamps": 58,
+     "dropped": 0,
+     "findings": {},
+     "open_at_end": {
+      "lanes": 0,
+      "regions": 0
+     }
+    },
+    "launch": {
+     "cycles": 89164,
+     "ns": 49088,
+     "clock_ghz": 1.8164113428943938,
+     "grid_ns": 1191616,
+     "scopes": 512
+    },
+    "twin": {
+     "plain": 1215660.0,
+     "recorded": 1197000.0
+    }
+   },
+   "rules": {}
+  }
+ ]
+}
