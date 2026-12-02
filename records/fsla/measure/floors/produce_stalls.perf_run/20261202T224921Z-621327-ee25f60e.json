@@ -1,0 +1,50 @@
+{
+ "format": 2,
+ "key": "3cbc42847d809e6466aaa01c",
+ "label": "@fsla//measure/floors:produce_stalls.perf_run",
+ "ok": true,
+ "output": "20261202T224921Z-621327-ee25f60e/output.json",
+ "parts": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/launch1.run.manifest.json",
+  "profiled/launch2.run.manifest.json",
+  "profiled/launch3.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "profiled/source.0.csv",
+  "profiled/source.1.csv",
+  "profiled/source.2.csv",
+  "profiled/source.3.csv",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "stamped/launch0.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "fsla": {
+    "branch": null,
+    "checkout": "t363",
+    "diff_sha256": null,
+    "git_sha": "499ad50eea21ade1b1e6ec730bac30054eebf255"
+   }
+  },
+  "host": "DESKTOP-MKIUJID",
+  "run": "20261202T224921Z-621327-ee25f60e"
+ },
+ "run": "20261202T224921Z-621327-ee25f60e",
+ "semantics": {
+  "arm": "produce",
+  "cell": "layer-alt-entmax1.5-256x256-T65536-h4",
+  "kind": "perf_run",
+  "rates": "h100-80gb-hbm3",
+  "reps": 20,
+  "work": "produce"
+ },
+ "utc": "2026-12-02T22:55:49Z",
+ "wall_s": null
+}

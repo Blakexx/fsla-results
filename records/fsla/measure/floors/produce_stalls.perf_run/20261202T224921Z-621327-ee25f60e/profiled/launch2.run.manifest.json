@@ -1,0 +1,48 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule shared_wavefronts_excess not run on 'void at::vectorized_elementwise_kernel<4, at::FillFunctor<int>, std::array<char *, 1>, 0>(int, T2, T3)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void at::vectorized_elementwise_kernel<4, at::FillFunctor<int>, std::array<char *, 1>, 0>(int, T2, T3)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 4096,
+     "dram__bytes_write.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 0,
+     "lts__t_sectors_srcunit_tex.sum": 1,
+     "sm__inst_executed.sum": 120,
+     "sm__inst_executed_pipe_tensor_op_gmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {
+    "profiler_verdicts": {
+     "count": 2,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 48.26% (local): On average, each warp of this workload spends 10.2 cycles being stalled waiting to be selected to fetch an instruction or waiting on an instruction cache miss. A high number of warps not having an instruction fetched is typical for very short kernels with less than one full wave of work in the grid. Excessively jumping across large blocks of assembly code can also lead to more warps stalled for this reason, if this causes misses in the instruction cache. See also the related Branch Resolving state. This stall type represents about 48.3% of the total average of 21.1 cycles between issuing two instructions."
+      },
+      {
+       "where": "PCSamplingData",
+       "count": 1,
+       "what": "WRN: Sampling metrics were enabled, but no samples could be collected for this kernel."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

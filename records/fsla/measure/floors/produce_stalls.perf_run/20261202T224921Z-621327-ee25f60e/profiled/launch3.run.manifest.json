@@ -1,0 +1,43 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule shared_wavefronts_excess not run on 'void fsla::produce_kernel<fsla::BuildTag<fsla::Build{900}>, 0>(fsla::Plan)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void fsla::produce_kernel<fsla::BuildTag<fsla::Build{900}>, 0>(fsla::Plan)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 139046400,
+     "dram__bytes_write.sum": 302936320,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 37518911,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 14336,
+     "lts__t_sectors_srcunit_tex.sum": 59626044,
+     "sm__inst_executed.sum": 296464775,
+     "sm__inst_executed_pipe_tensor_op_gmma.sum": 4456448,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 4456448,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {
+    "profiler_verdicts": {
+     "count": 1,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 12.13% (global): This workload has uncoalesced global accesses resulting in a total of 1572864 excessive sectors (13% of the total 11687945 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

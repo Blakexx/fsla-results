@@ -1,0 +1,11 @@
+{
+ "launches": [
+  {
+   "kernel": "produce_kernel",
+   "begin_ns": 0,
+   "end_ns": 781952
+  }
+ ],
+ "span_ns": 781952,
+ "overlap_ns": []
+}

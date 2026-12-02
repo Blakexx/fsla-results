@@ -1,0 +1,153 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: the figures are of scope cta0, the first of 2048: the others are not measured",
+  "note: profile rules not run (no --profile)"
+ ],
+ "places": [
+  {
+   "place": "void fsla::produce_kernel<fsla::BuildTag<fsla::Build{900}>, 0>(fsla::Plan)",
+   "kernel": true,
+   "figures": {
+    "health": {
+     "lanes": 12,
+     "roles": 3,
+     "stamps": 854,
+     "dropped": 0,
+     "findings": {},
+     "open_at_end": {
+      "lanes": 0,
+      "regions": 0
+     }
+    },
+    "launch": {
+     "cycles": 117087,
+     "ns": 65120,
+     "clock_ghz": 1.7980190417690418,
+     "grid_ns": 781952,
+     "scopes": 2048
+    },
+    "window": {
+     "anchor": "phase.epilogue.begin",
+     "period": 15147.5,
+     "period_std": 3668.5,
+     "period_se": 2594.021226782849,
+     "windows": 2
+    },
+    "roles": {
+     "math 0": {
+      "period": 15175.125,
+      "work": 14457.25,
+      "work_share": 0.9544314243274468,
+      "waits": {
+       "count": 4.0,
+       "cycles": 717.875,
+       "cycles_se": 87.94640591007685,
+       "share": 0.0473923089618749,
+       "by_barrier": {
+        "full#": {
+         "count": 4.0,
+         "cycles": 717.875,
+         "share": 0.0473923089618749
+        }
+       }
+      },
+      "phases": {
+       "phase.epilogue": {
+        "cycles": 4424.125,
+        "cycles_se": 308.2101682496864,
+        "share": 0.2920696484568411,
+        "jitter": 435.875,
+        "held": 1.0
+       },
+       "phase.window": {
+        "cycles": 6821.0,
+        "cycles_se": 307.06111973025827,
+        "share": 0.45030533091269187,
+        "jitter": 434.25,
+        "held": 1.0
+       },
+       "phase.solve": {
+        "cycles": 7860.0,
+        "cycles_se": 0.0,
+        "share": 0.5188975078395774,
+        "jitter": 0.0,
+        "held": 0.5
+       }
+      }
+     },
+     "math 1": {
+      "period": 15229.125,
+      "work": 14538.875,
+      "work_share": 0.9598201023271167,
+      "waits": {
+       "count": 4.0,
+       "cycles": 690.25,
+       "cycles_se": 112.60675490395768,
+       "share": 0.04556857567255323,
+       "by_barrier": {
+        "full#": {
+         "count": 4.0,
+         "cycles": 690.25,
+         "share": 0.04556857567255323
+        }
+       }
+      },
+      "phases": {
+       "phase.epilogue": {
+        "cycles": 4523.875,
+        "cycles_se": 284.8756444705303,
+        "share": 0.2986548935467899,
+        "jitter": 402.875,
+        "held": 1.0
+       },
+       "phase.window": {
+        "cycles": 6875.875,
+        "cycles_se": 256.94492661366166,
+        "share": 0.45392804093084665,
+        "jitter": 363.375,
+        "held": 1.0
+       },
+       "phase.solve": {
+        "cycles": 7658.75,
+        "cycles_se": 0.0,
+        "share": 0.5056114870440667,
+        "jitter": 0.0,
+        "held": 0.5
+       }
+      }
+     },
+     "loader": {
+      "period": 15147.5,
+      "work": 12401.125,
+      "work_share": 0.8186912031688397,
+      "waits": {
+       "count": 0.5,
+       "cycles": 2746.375,
+       "cycles_se": 1941.9803861812043,
+       "share": 0.18130879683116025,
+       "by_barrier": {
+        "exit": {
+         "count": 0.125,
+         "cycles": 2599.125,
+         "share": 0.17158772074599768
+        },
+        "empty#": {
+         "count": 0.375,
+         "cycles": 147.25,
+         "share": 0.009721076085162568
+        }
+       }
+      },
+      "phases": {}
+     }
+    },
+    "twin": {
+     "plain": 664540,
+     "recorded": 787706
+    }
+   },
+   "rules": {}
+  }
+ ]
+}
