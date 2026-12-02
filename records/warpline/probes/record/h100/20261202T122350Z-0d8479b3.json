@@ -1,0 +1,53 @@
+{
+ "backfilled": {
+  "commit": "0d8479b39d285e0da7141b550ca91db6559f8de7",
+  "file": "workflows/c7074ef4/h100-recording-20261202d (GPU session 8: 8 locks at warpline 0d8479b, T339s probes; record_card --report: 0 invalid at every lock, clock evidence 2424 counts, 2 disagree)",
+  "machine_paths": []
+ },
+ "format": 2,
+ "key": "ab46b8c31970f6ccb2decd94",
+ "label": "@warpline//probes/record:h100",
+ "ok": true,
+ "output": "20261202T122350Z-0d8479b3/output.json",
+ "parts": [
+  "h100_0900/rates.json",
+  "h100_1050/rates.json",
+  "h100_1200/rates.json",
+  "h100_1350/rates.json",
+  "h100_1500/rates.json",
+  "h100_1650/rates.json",
+  "h100_1800/rates.json",
+  "h100_1980/rates.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "warpline": {
+    "branch": null,
+    "checkout": "warpline",
+    "diff_sha256": null,
+    "git_sha": "0d8479b39d285e0da7141b550ca91db6559f8de7"
+   }
+  },
+  "device": "NVIDIA H100 80GB HBM3",
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {}
+ },
+ "run": "20261202T122350Z-0d8479b3",
+ "semantics": {
+  "card": "NVIDIA H100 80GB HBM3",
+  "locks_mhz": [
+   900,
+   1050,
+   1200,
+   1350,
+   1500,
+   1650,
+   1800,
+   1980
+  ],
+  "measures": "a card's rates and costs by the probe at locked SM clocks",
+  "probe": "probes/sm90a.cu"
+ },
+ "utc": "2026-12-02T12:23:50Z",
+ "wall_s": null
+}
