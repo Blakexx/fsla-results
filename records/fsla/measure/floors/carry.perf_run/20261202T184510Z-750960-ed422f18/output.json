@@ -1,0 +1,28 @@
+{
+ "arm": "carry",
+ "cell": "carry-alt-k4-256x256-T65536",
+ "work": "carry",
+ "rates": "h100-80gb-hbm3",
+ "reps": 20,
+ "date": "2026-12-02T18:45:10+00:00",
+ "variant": "shipped",
+ "files": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/launch1.run.manifest.json",
+  "profiled/launch2.run.manifest.json",
+  "profiled/launch3.run.manifest.json",
+  "profiled/launch4.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "stamped/launch0.run.manifest.json",
+  "stamped/launch1.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "stamped/records/launch1.record.json",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ]
+}
