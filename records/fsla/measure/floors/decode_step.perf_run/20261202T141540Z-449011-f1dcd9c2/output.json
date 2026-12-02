@@ -1,0 +1,22 @@
+{
+ "arm": "decode_step",
+ "cell": "decode-alt-k4-256x256-carried-h4",
+ "work": "decode_step",
+ "rates": "h100-80gb-hbm3",
+ "reps": 20,
+ "date": "2026-12-02T14:15:40+00:00",
+ "variant": "shipped",
+ "files": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "stamped/launch0.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ]
+}
