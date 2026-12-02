@@ -1,0 +1,18 @@
+{
+ "launches": [
+  {
+   "kernel": "carry_plan_kernel",
+   "begin_ns": 0,
+   "end_ns": 26080
+  },
+  {
+   "kernel": "carry_cta_kernel",
+   "begin_ns": 7808,
+   "end_ns": 1104544
+  }
+ ],
+ "span_ns": 1104544,
+ "overlap_ns": [
+  18272
+ ]
+}

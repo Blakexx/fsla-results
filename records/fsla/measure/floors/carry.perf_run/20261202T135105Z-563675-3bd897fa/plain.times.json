@@ -1,0 +1,8 @@
+{
+ "DtoD#0": 7743.999999998778,
+ "carry_cta_kernel#0": 1107582.0,
+ "carry_plan_kernel#0": 26384.500000001935,
+ "vectorized_elementwise_kernel#0": 5120.0000000014825,
+ "vectorized_elementwise_kernel#1": 992.0000000001892,
+ "vectorized_elementwise_kernel#2": 3552.5000000016007
+}

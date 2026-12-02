@@ -1,0 +1,28 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void carry::carry_cta_kernel<fsla::BuildTag<fsla::Build{900}>, 2, 64, 1024, 1>(carry::CarryArgs)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void carry::carry_cta_kernel<fsla::BuildTag<fsla::Build{900}>, 2, 64, 1024, 1>(carry::CarryArgs)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void carry::carry_cta_kernel<fsla::BuildTag<fsla::Build{900}>, 2, 64, 1024, 1>(carry::CarryArgs)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 96164608,
+     "dram__bytes_write.sum": 18055936,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 48489659,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 12088184,
+     "lts__t_sectors_srcunit_tex.sum": 63048977,
+     "sm__inst_executed.sum": 442432784,
+     "sm__inst_executed_pipe_tensor_op_gmma.sum": 4087552,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 4087552,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

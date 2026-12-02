@@ -1,0 +1,44 @@
+{
+ "format": 2,
+ "key": "fc839eb3198e77af12e56661",
+ "label": "@fsla//measure/floors:carry_plan.perf_run",
+ "ok": true,
+ "output": "20261202T135035Z-312099-6eaaf10d/output.json",
+ "parts": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/launch1.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "stamped/launch0.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "fsla": {
+    "branch": "master",
+    "checkout": "fsla-standalone",
+    "diff_sha256": null,
+    "git_sha": "cd907b7573261167386f56d4b02524659fc9ac9b"
+   }
+  },
+  "host": "DESKTOP-MKIUJID",
+  "run": "20261202T135035Z-312099-6eaaf10d"
+ },
+ "run": "20261202T135035Z-312099-6eaaf10d",
+ "semantics": {
+  "arm": "carry_plan",
+  "cell": "carry-alt-k4-256x256-T65536",
+  "kind": "perf_run",
+  "rates": "h100-80gb-hbm3",
+  "reps": 20,
+  "work": "carry_plan"
+ },
+ "utc": "2026-12-02T13:51:03Z",
+ "wall_s": null
+}
