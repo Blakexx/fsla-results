@@ -9,14 +9,14 @@ writing a record, checking them, the index and its views, the verdict, the dashb
     records/<workspace>/<package>/<target>/<run>/          its output (`output.<ext>`) and its parts (a traced row)
 
 - **A label** is the target that produced a sample, `@<workspace>//<package>:<target>`, its folder its path: the
-  timing session `@fsla//measure:session_entmax`, an experiment's run `@fsla//measure/lab:<name>.run`, the oracle tier's
+  timing session `@fsla//measure:session_entmax`, the oracle tier's
   store `@fsla//measure:store_oracle_tier`, the devbox image's container check `@fsla//:container_check`; flash's
   reference times have a root of their own, `flash/`.
 - **A sample** is one execution, one file named by its run, written once (no lock, never rewritten): its semantics and
   their digest, the key, which a reader groups by; its output or its error; when, how long; its provenance (the
   checkouts and commits the tool names; the host); and its parts.
-- **A backfilled sample** is a file this repository kept as written before the store held it -- the lab's records,
-  each once a file of fsla's `measure/lab/results/` -- its bytes the output unchanged, its date and provenance what the
+- **A backfilled sample** is a file this repository kept as written before the store held it -- the lab's earlier records,
+  each once a file of fsla's lab results -- its bytes the output unchanged, its date and provenance what the
   file states, marked `backfilled` with the file's old path and the commit it was read at. **A migrated sample** is a
   sample of the store's earlier layout (a record a key under a location), re-filed at its producer's label, its output
   unchanged, marked `migrated` with the record it came from.
@@ -32,7 +32,7 @@ A tool writes a record through `fsla_devtools.results.Store`, at the checkout th
 `store.root`, its `records/` the backend. A measurement taken on a rented card comes back as a patch, applied here,
 checked by this repository's gate, committed and pushed from the desk -- a rented box never holds push credentials.
 fsla pins this repository at ONE commit (fsla-devtools' `environment.data` tag, by the commit's archive digest) and
-cites a record by its path inside it (`data:records/fsla/measure/lab/reg_trade.run/20261111T044002Z-68cff01d/output.json`, a
+cites a record by its path inside it (`data:records/fsla/measure/store_oracle_tier/20261127T081208Z-9bee8ede/output.json`, a
 sample's output), so a citation resolves to fixed content; moving the pin to a newer commit is how a new record becomes
 citable.
 
