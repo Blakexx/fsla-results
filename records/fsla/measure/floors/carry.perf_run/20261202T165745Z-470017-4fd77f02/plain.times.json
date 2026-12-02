@@ -1,0 +1,7 @@
+{
+ "carry_cta_kernel#0": 1231958.0000000005,
+ "carry_plan_kernel#0": 25871.000000001004,
+ "vectorized_elementwise_kernel#0": 5119.999999998981,
+ "vectorized_elementwise_kernel#1": 992.0000000001892,
+ "vectorized_elementwise_kernel#2": 3615.9999999981665
+}
