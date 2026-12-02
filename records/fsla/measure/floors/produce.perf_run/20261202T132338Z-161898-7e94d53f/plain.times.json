@@ -1,0 +1,6 @@
+{
+ "produce_kernel#0": 665010.4999999999,
+ "unrolled_elementwise_kernel#0": 1728.0000000000655,
+ "vectorized_elementwise_kernel#0": 1024.0000000012515,
+ "vectorized_elementwise_kernel#1": 1055.9999999991305
+}

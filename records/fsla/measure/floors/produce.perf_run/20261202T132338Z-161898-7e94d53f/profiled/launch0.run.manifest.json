@@ -1,0 +1,28 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule profiler_verdicts not run on 'void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)': its details page carries no rule results (a profile of metrics alone collects no section, whose rules they are)",
+  "note: profile rule shared_wavefronts_excess not run on 'void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 33536,
+     "dram__bytes_write.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 0,
+     "lts__t_sectors_srcunit_tex.sum": 2,
+     "sm__inst_executed.sum": 203,
+     "sm__inst_executed_pipe_tensor_op_gmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

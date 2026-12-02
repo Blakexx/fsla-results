@@ -1,0 +1,11 @@
+{
+ "launches": [
+  {
+   "kernel": "decode_step_kernel",
+   "begin_ns": 0,
+   "end_ns": 25248
+  }
+ ],
+ "span_ns": 25248,
+ "overlap_ns": []
+}

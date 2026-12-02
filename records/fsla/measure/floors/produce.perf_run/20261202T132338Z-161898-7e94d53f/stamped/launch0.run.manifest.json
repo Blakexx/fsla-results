@@ -1,0 +1,106 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: the figures are of scope cta0, the first of 2048: the others are not measured",
+  "note: waits not stamped for role math 0 (no barrier stamped on it): no waits, no work",
+  "note: waits not stamped for role math 1 (no barrier stamped on it): no waits, no work",
+  "note: waits not stamped for role loader (no barrier stamped on it): no waits, no work",
+  "note: profile rules not run (no --profile)"
+ ],
+ "places": [
+  {
+   "place": "void fsla::produce_kernel<fsla::BuildTag<fsla::Build{900}>, 0>(fsla::Plan)",
+   "kernel": true,
+   "figures": {
+    "health": {
+     "lanes": 12,
+     "roles": 3,
+     "stamps": 250,
+     "dropped": 0,
+     "findings": {},
+     "open_at_end": {
+      "lanes": 0,
+      "regions": 0
+     }
+    },
+    "launch": {
+     "cycles": 113104,
+     "ns": 63520,
+     "clock_ghz": 1.7806045340050378,
+     "grid_ns": 690976,
+     "scopes": 2048
+    },
+    "window": {
+     "anchor": "phase.epilogue.begin",
+     "period": 14264.5,
+     "period_std": 3949.5,
+     "period_se": 2792.7182322962694,
+     "windows": 2
+    },
+    "roles": {
+     "math 0": {
+      "period": 14285.5,
+      "phases": {
+       "phase.epilogue": {
+        "cycles": 4234.125,
+        "cycles_se": 150.70213274038292,
+        "share": 0.29682954186967647,
+        "jitter": 213.125,
+        "held": 1.0
+       },
+       "phase.window": {
+        "cycles": 6248.125,
+        "cycles_se": 140.0955310225847,
+        "share": 0.43801920852465914,
+        "jitter": 198.125,
+        "held": 1.0
+       },
+       "phase.solve": {
+        "cycles": 7606.5,
+        "cycles_se": 0.0,
+        "share": 0.5332468716043325,
+        "jitter": 0.0,
+        "held": 0.5
+       }
+      }
+     },
+     "math 1": {
+      "period": 14343.5,
+      "phases": {
+       "phase.epilogue": {
+        "cycles": 4292.25,
+        "cycles_se": 111.36931803688122,
+        "share": 0.3009043429492797,
+        "jitter": 157.5,
+        "held": 1.0
+       },
+       "phase.window": {
+        "cycles": 6081.75,
+        "cycles_se": 194.80791821689382,
+        "share": 0.42635563812261207,
+        "jitter": 275.5,
+        "held": 1.0
+       },
+       "phase.solve": {
+        "cycles": 7939.0,
+        "cycles_se": 0.0,
+        "share": 0.5565564863822777,
+        "jitter": 0.0,
+        "held": 0.5
+       }
+      }
+     },
+     "loader": {
+      "period": 14264.5,
+      "phases": {}
+     }
+    },
+    "twin": {
+     "plain": 665010,
+     "recorded": 696018
+    }
+   },
+   "rules": {}
+  }
+ ]
+}
