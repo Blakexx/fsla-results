@@ -1,0 +1,52 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: no record given: the run's figures are not measured",
+  "note: profile rule shared_wavefronts_excess not run on 'void decode_step_kernel<BuildTag<Build{900}>, 64, 2, 1>(DecodeParams)': the profile has no source page"
+ ],
+ "places": [
+  {
+   "place": "void decode_step_kernel<BuildTag<Build{900}>, 64, 2, 1>(DecodeParams)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 1637376,
+     "dram__bytes_write.sum": 0,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum": 102152,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum": 78728,
+     "lts__t_sectors_srcunit_tex.sum": 96825,
+     "sm__inst_executed.sum": 1754483,
+     "sm__inst_executed_pipe_tensor_op_hmma.sum": 0,
+     "sm__inst_executed_pipe_tensor_op_imma.sum": 0
+    }
+   },
+   "rules": {
+    "profiler_verdicts": {
+     "count": 3,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 39.81% (local): On average, each warp of this workload spends 7.0 cycles being stalled waiting for sibling warps at a CTA barrier. A high number of warps waiting at a barrier is commonly caused by diverging code paths before a barrier. This causes some warps to wait a long time until other warps reach the synchronization point. Whenever possible, try to divide up the work into blocks of uniform workloads. If the block size is 512 threads or greater, consider splitting it into smaller groups. This can increase eligible warps without affecting occupancy, unless shared memory becomes a new occupancy limiter. Also, try to identify which barrier instruction causes the most stalls, and optimize the code executed before that synchronization point first. Barriers themselves are cheap when all warps arrive uniformly; most samples accumulate on faster warps waiting for stragglers. In tensor workflows, barrier/group stalls can correspond to expected synchronization phases. This stall type represents about 39.8% of the total average of 17.5 cycles between issuing two instructions."
+      },
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 10.36% (global): This workload has uncoalesced global accesses resulting in a total of 25338 excessive sectors (23% of the total 112122 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      },
+      {
+       "where": "UncoalescedSharedAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 6.938% (global): This workload has uncoalesced shared accesses resulting in a total of 45384 excessive wavefronts (20% of the total 221863 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations. The CUDA Best Practices Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c-ab) has an example on optimizing shared memory accesses."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

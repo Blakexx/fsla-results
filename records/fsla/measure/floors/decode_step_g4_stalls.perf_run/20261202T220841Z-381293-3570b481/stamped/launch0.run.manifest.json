@@ -1,0 +1,41 @@
+{
+ "format": "warpline-run-manifest/1",
+ "said": [
+  "note: the figures are of scope cta0, the first of 132: the others are not measured",
+  "note: no window, so no period and no role's phases: scope 'cta0': no region begin recurs 5+ times on its first carrying lane",
+  "note: profile rules not run (no --profile)"
+ ],
+ "places": [
+  {
+   "place": "void decode_step_kernel<BuildTag<Build{900}>, 64, 2, 4>(DecodeParams)",
+   "kernel": true,
+   "figures": {
+    "health": {
+     "lanes": 16,
+     "roles": 1,
+     "stamps": 644,
+     "dropped": 0,
+     "findings": {
+      "region_gap": 2112
+     },
+     "open_at_end": {
+      "lanes": 0,
+      "regions": 0
+     }
+    },
+    "launch": {
+     "cycles": 31508,
+     "ns": 17216,
+     "clock_ghz": 1.8301579925650557,
+     "grid_ns": 20160,
+     "scopes": 132
+    },
+    "twin": {
+     "plain": 20656,
+     "recorded": 21600
+    }
+   },
+   "rules": {}
+  }
+ ]
+}

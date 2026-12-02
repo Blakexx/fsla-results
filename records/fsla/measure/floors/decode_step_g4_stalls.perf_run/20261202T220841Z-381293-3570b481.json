@@ -1,0 +1,44 @@
+{
+ "format": 2,
+ "key": "26560ff77c1617b37bd4824f",
+ "label": "@fsla//measure/floors:decode_step_g4_stalls.perf_run",
+ "ok": true,
+ "output": "20261202T220841Z-381293-3570b481/output.json",
+ "parts": [
+  "plain.times.json",
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "profiled/source.0.csv",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "stamped/launch0.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "fsla": {
+    "branch": "t364-decode-profile",
+    "checkout": "t364",
+    "diff_sha256": null,
+    "git_sha": "fd20a7261d7e700311ed0f982648abb4403deabb"
+   }
+  },
+  "host": "DESKTOP-MKIUJID",
+  "run": "20261202T220841Z-381293-3570b481"
+ },
+ "run": "20261202T220841Z-381293-3570b481",
+ "semantics": {
+  "arm": "decode_step",
+  "cell": "decode-alt-k4-256x256-q4-carried-h4",
+  "kind": "perf_run",
+  "rates": "h100-80gb-hbm3",
+  "reps": 20,
+  "work": "decode_step"
+ },
+ "utc": "2026-12-02T22:09:49Z",
+ "wall_s": null
+}
