@@ -11,7 +11,7 @@ bazel_dep(name = "bazel_skylib", version = "1.9.2")
 bazel_dep(name = "fsla_devtools", version = "0.1.0")
 git_override(
     module_name = "fsla_devtools",
-    commit = "7ac74d4aba1a0918f502687bfc2f86c21fc3d237",
+    commit = "737b241116a51c3503bd70856c5a394121d03769",
     remote = "https://github.com/Blakexx/fsla-devtools.git",
 )
 
