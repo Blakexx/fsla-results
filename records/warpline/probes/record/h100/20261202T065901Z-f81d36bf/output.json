@@ -1,0 +1,27 @@
+{
+ "card": "NVIDIA H100 80GB HBM3",
+ "commit": "f81d36bf2e9b11a11d7991f391c638552749067e",
+ "format": "warpline-recording/1",
+ "label": "@warpline//probes/record:h100",
+ "locks_mhz": [
+  900,
+  1050,
+  1200,
+  1350,
+  1500,
+  1650,
+  1800,
+  1980
+ ],
+ "probe": "probes/sm90a.cu",
+ "tables": {
+  "1050": "h100_1050/rates.json",
+  "1200": "h100_1200/rates.json",
+  "1350": "h100_1350/rates.json",
+  "1500": "h100_1500/rates.json",
+  "1650": "h100_1650/rates.json",
+  "1800": "h100_1800/rates.json",
+  "1980": "h100_1980/rates.json",
+  "900": "h100_0900/rates.json"
+ }
+}
