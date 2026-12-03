@@ -38,7 +38,7 @@ citable.
 
 ## The gate and the index
 
-    bazel test //:gate        every sample consistent, every path declared, every citation read, the graph hermetic
+    bazel test --config=gate //...   every sample consistent, every path declared, every citation read, the graph hermetic
     bazel build //:index      the records' SQLite index and views: a build output, never a file beside the records
 
 The gate is the store's own check over `records/` (`python3 -m fsla_devtools.results --root records check`: every
