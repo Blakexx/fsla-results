@@ -12,7 +12,7 @@ bazel_dep(name = "fsla_devtools", version = "0.1.0")
 git_override(
     module_name = "fsla_devtools",
     commit = "03ff3b28c5aa852a3165fccd3b1bc9e8e23ce55d",
-    remote = "https://github.com/Blakexx/fsla-devtools.git",
+    remote = "https://github.com/fsla-org/fsla-devtools.git",
 )
 
 #: the graph's actions' interpreter (fsla-devtools' `python` tag's `interpreter`): rules_python's hermetic CPython at the
