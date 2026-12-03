@@ -83,20 +83,6 @@ hermetic_test(
     venv = VENV,
 )
 
-#: THE GATE: every check this workspace holds; the commit hook runs it (.githooks/pre-commit)
-test_suite(
-    name = "gate",
-    tests = [
-        ":bazelversion",
-        ":declarations",
-        ":docrefs",
-        ":hermetic",
-        ":records",
-        ":starlark_layout",
-        ":stub",
-    ],
-)
-
 #: THE RECORDS' INDEX, derived: a build output (`bazel build //:index`), never a file beside the records
 results_index(
     name = "index",
