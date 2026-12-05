@@ -1,0 +1,49 @@
+{
+ "arm": "carry_plan",
+ "cell": "carry-alt-k4-256x256-T65536",
+ "work": "carry_plan",
+ "rates": "h100-80gb-hbm3",
+ "reps": 20,
+ "date": "2026-12-05T02:35:15+00:00",
+ "variant": "shipped",
+ "pieces": [
+  {
+   "piece": "timed",
+   "host": "localhost",
+   "devices": [
+    {
+     "name": "NVIDIA H100 80GB HBM3",
+     "driver": "580.196.07",
+     "sm_clock_mhz": 1830
+    }
+   ],
+   "date": "2026-12-05T02:35:50+00:00"
+  },
+  {
+   "piece": "profiled:shipped",
+   "host": "localhost",
+   "devices": [
+    {
+     "name": "NVIDIA H100 80GB HBM3",
+     "driver": "580.196.07",
+     "sm_clock_mhz": 1830
+    }
+   ],
+   "date": "2026-12-05T02:35:15+00:00"
+  }
+ ],
+ "files": [
+  "profiled/details.csv",
+  "profiled/launch0.run.manifest.json",
+  "profiled/launch1.run.manifest.json",
+  "profiled/ncu-version.txt",
+  "profiled/profile.ncu-repz",
+  "plain.times.json",
+  "stamped/launch0.run.manifest.json",
+  "stamped/records/launch0.record.json",
+  "stamped.call.json",
+  "stamped.launches.json",
+  "static/shipped/sass_gate.sm_90a.manifest.json",
+  "static/stamped/sass_gate.sm_90a.manifest.json"
+ ]
+}
